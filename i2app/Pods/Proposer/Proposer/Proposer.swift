@@ -33,9 +33,9 @@ public enum PrivateResource {
         case .photos:
             return PHPhotoLibrary.authorizationStatus() == .notDetermined
         case .camera:
-            return AVCaptureDevice.authorizationStatus(forMediaType: AVMediaTypeVideo) == .notDetermined
+            return AVCaptureDevice.authorizationStatus(for: AVMediaType.video) == .notDetermined
         case .microphone:
-            return AVAudioSession.sharedInstance().recordPermission() == .undetermined
+            return AVAudioSession.sharedInstance().recordPermission == .undetermined
         case .contacts:
             return ABAddressBookGetAuthorizationStatus() == .notDetermined
         case .reminders:
@@ -54,9 +54,9 @@ public enum PrivateResource {
         case .photos:
             return PHPhotoLibrary.authorizationStatus() == .authorized
         case .camera:
-            return AVCaptureDevice.authorizationStatus(forMediaType: AVMediaTypeVideo) == .authorized
+            return AVCaptureDevice.authorizationStatus(for: AVMediaType.video) == .authorized
         case .microphone:
-            return AVAudioSession.sharedInstance().recordPermission() == .granted
+            return AVAudioSession.sharedInstance().recordPermission == .granted
         case .contacts:
             return ABAddressBookGetAuthorizationStatus() == .authorized
         case .reminders:
@@ -114,7 +114,7 @@ private func proposeToAccessPhotos(agreed successAction: @escaping ProposerActio
 }
 
 private func proposeToAccessCamera(agreed successAction: @escaping ProposerAction, rejected failureAction: @escaping ProposerAction) {
-    AVCaptureDevice.requestAccess(forMediaType: AVMediaTypeVideo) { granted in
+    AVCaptureDevice.requestAccess(for: AVMediaType.video) { granted in
         DispatchQueue.main.async {
             granted ? successAction() : failureAction()
         }
@@ -311,17 +311,17 @@ private class NotificationMan: NSObject {
         super.init()
 
         self.finish = finish
-        NotificationCenter.default.addObserver(self, selector: #selector(requestingNotifications), name: .UIApplicationWillResignActive, object: nil)
+        NotificationCenter.default.addObserver(self, selector: #selector(requestingNotifications), name: UIApplication.willResignActiveNotification, object: nil)
     }
 
     @objc private func requestingNotifications() {
-        NotificationCenter.default.removeObserver(self, name: .UIApplicationWillResignActive, object: nil)
-        NotificationCenter.default.addObserver(self, selector: #selector(finishedRequestingNotifications), name: .UIApplicationDidBecomeActive, object: nil)
+        NotificationCenter.default.removeObserver(self, name: UIApplication.willResignActiveNotification, object: nil)
+        NotificationCenter.default.addObserver(self, selector: #selector(finishedRequestingNotifications), name: UIApplication.didBecomeActiveNotification, object: nil)
     }
 
     @objc private func finishedRequestingNotifications() {
-        NotificationCenter.default.removeObserver(self, name: .UIApplicationWillResignActive, object: nil)
-        NotificationCenter.default.removeObserver(self, name: .UIApplicationDidBecomeActive, object: nil)
+        NotificationCenter.default.removeObserver(self, name: UIApplication.willResignActiveNotification, object: nil)
+        NotificationCenter.default.removeObserver(self, name: UIApplication.didBecomeActiveNotification, object: nil)
         UserDefaults.standard.set(true, forKey: askedForNotificationPermissionKey)
         DispatchQueue.main.asyncAfter(deadline: DispatchTime.now() + 0.1) { [weak self] in
             self?.finish?()

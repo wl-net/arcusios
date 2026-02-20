@@ -12,9 +12,9 @@
     "path": "."
   },
   "platforms": {
-    "ios": "8.0"
+    "ios": "10.0"
   },
-  "swift_versions": "3.2",
+  "swift_versions": "4.2",
   "source_files": [
     "Cornea/Classes/**/*",
     "Cornea/Classes/**/**/*"
@@ -28,9 +28,7 @@
     "Foundation"
   ],
   "dependencies": {
-    "PromiseKit/Promise": [
-
-    ],
+    "PromiseKit/Promise": [],
     "CocoaLumberjack/Swift": [
       "~> 3.0"
     ],
@@ -38,17 +36,13 @@
       "4.0"
     ],
     "Starscream": [
-      "3.0.6"
+      "3.1.1"
     ],
-    "RxSwift": [
-
-    ],
+    "RxSwift": [],
     "RxSwiftExt": [
-      "2.5.1"
+      "3.4.0"
     ],
-    "RxReachability": [
-
-    ]
+    "RxReachability": []
   },
-  "swift_version": "3.2"
+  "swift_version": "4.2"
 }
