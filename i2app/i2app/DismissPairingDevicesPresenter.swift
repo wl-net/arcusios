@@ -68,7 +68,7 @@ extension DismissPairingDevicesPresenter {
           completion(false)
         }
       })
-      .addDisposableTo(disposeBag)
+      .disposed(by: disposeBag)
   }
 
 }

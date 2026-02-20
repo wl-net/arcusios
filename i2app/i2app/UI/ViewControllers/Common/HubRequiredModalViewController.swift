@@ -33,7 +33,7 @@ class HubRequiredModalViewController: UIViewController {
   weak var delegate: HubRequiredModalDelegate?
 
   // MARK: View LifeCycle
-  class func create(_ delegate: HubRequiredModalDelegate) -> HubRequiredModalViewController {
+  @objc class func create(_ delegate: HubRequiredModalDelegate) -> HubRequiredModalViewController {
     let storyboard: UIStoryboard = UIStoryboard(name: "Common", bundle:nil)
     let viewController: HubRequiredModalViewController? =
       storyboard

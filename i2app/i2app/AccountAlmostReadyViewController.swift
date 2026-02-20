@@ -78,7 +78,7 @@ ArcusLogoutPresenter {
 
 fileprivate extension NSMutableAttributedString {
   @discardableResult func addText(_ text: String, font: UIFont) -> NSMutableAttributedString {
-    let attrs: [String :AnyObject] = [NSFontAttributeName: font]
+    let attrs: [NSAttributedString.Key: Any] = [.font: font]
     self.append(NSMutableAttributedString(string: text, attributes:attrs))
     return self
   }

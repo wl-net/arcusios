@@ -37,7 +37,7 @@ class AccountCreationCreateViewController: UIViewController {
     super.viewDidLoad()
     
     if let titleFont = UIFont(name: "AvenirNext-Regular", size: 18) {
-      UINavigationBar.appearance().titleTextAttributes = [NSFontAttributeName: titleFont]
+      UINavigationBar.appearance().titleTextAttributes = [NSAttributedString.Key.font: titleFont]
     }
   }
   

@@ -126,7 +126,7 @@ public class LawnNGardenSubsystemStopWateringRequest: ClientMessage, ArcusClient
   
 }
 
-public class LawnNGardenSubsystemStopWateringResponse: SessionEvent {
+@objcMembers public class LawnNGardenSubsystemStopWateringResponse: SessionEvent {
   
 }
 
@@ -189,7 +189,7 @@ public class LawnNGardenSubsystemSwitchScheduleModeRequest: ClientMessage, Arcus
   
 }
 
-public class LawnNGardenSubsystemSwitchScheduleModeResponse: SessionEvent {
+@objcMembers public class LawnNGardenSubsystemSwitchScheduleModeResponse: SessionEvent {
   
 }
 
@@ -236,7 +236,7 @@ public class LawnNGardenSubsystemEnableSchedulingRequest: ClientMessage, ArcusCl
   
 }
 
-public class LawnNGardenSubsystemEnableSchedulingResponse: SessionEvent {
+@objcMembers public class LawnNGardenSubsystemEnableSchedulingResponse: SessionEvent {
   
 }
 
@@ -283,7 +283,7 @@ public class LawnNGardenSubsystemDisableSchedulingRequest: ClientMessage, ArcusC
   
 }
 
-public class LawnNGardenSubsystemDisableSchedulingResponse: SessionEvent {
+@objcMembers public class LawnNGardenSubsystemDisableSchedulingResponse: SessionEvent {
   
 }
 
@@ -338,7 +338,7 @@ public class LawnNGardenSubsystemSkipRequest: ClientMessage, ArcusClientRequest 
   
 }
 
-public class LawnNGardenSubsystemSkipResponse: SessionEvent {
+@objcMembers public class LawnNGardenSubsystemSkipResponse: SessionEvent {
   
 }
 
@@ -385,7 +385,7 @@ public class LawnNGardenSubsystemCancelSkipRequest: ClientMessage, ArcusClientRe
   
 }
 
-public class LawnNGardenSubsystemCancelSkipResponse: SessionEvent {
+@objcMembers public class LawnNGardenSubsystemCancelSkipResponse: SessionEvent {
   
 }
 
@@ -449,7 +449,7 @@ public class LawnNGardenSubsystemConfigureIntervalScheduleRequest: ClientMessage
   
 }
 
-public class LawnNGardenSubsystemConfigureIntervalScheduleResponse: SessionEvent {
+@objcMembers public class LawnNGardenSubsystemConfigureIntervalScheduleResponse: SessionEvent {
   
 }
 
@@ -520,7 +520,7 @@ public class LawnNGardenSubsystemCreateWeeklyEventRequest: ClientMessage, ArcusC
   
 }
 
-public class LawnNGardenSubsystemCreateWeeklyEventResponse: SessionEvent {
+@objcMembers public class LawnNGardenSubsystemCreateWeeklyEventResponse: SessionEvent {
   
 }
 
@@ -618,7 +618,7 @@ public class LawnNGardenSubsystemUpdateWeeklyEventRequest: ClientMessage, ArcusC
   
 }
 
-public class LawnNGardenSubsystemUpdateWeeklyEventResponse: SessionEvent {
+@objcMembers public class LawnNGardenSubsystemUpdateWeeklyEventResponse: SessionEvent {
   
 }
 
@@ -692,7 +692,7 @@ public class LawnNGardenSubsystemRemoveWeeklyEventRequest: ClientMessage, ArcusC
   
 }
 
-public class LawnNGardenSubsystemRemoveWeeklyEventResponse: SessionEvent {
+@objcMembers public class LawnNGardenSubsystemRemoveWeeklyEventResponse: SessionEvent {
   
 }
 
@@ -770,7 +770,7 @@ public class LawnNGardenSubsystemCreateScheduleEventRequest: ClientMessage, Arcu
   
 }
 
-public class LawnNGardenSubsystemCreateScheduleEventResponse: SessionEvent {
+@objcMembers public class LawnNGardenSubsystemCreateScheduleEventResponse: SessionEvent {
   
 }
 
@@ -856,7 +856,7 @@ public class LawnNGardenSubsystemUpdateScheduleEventRequest: ClientMessage, Arcu
   
 }
 
-public class LawnNGardenSubsystemUpdateScheduleEventResponse: SessionEvent {
+@objcMembers public class LawnNGardenSubsystemUpdateScheduleEventResponse: SessionEvent {
   
 }
 
@@ -926,7 +926,7 @@ public class LawnNGardenSubsystemRemoveScheduleEventRequest: ClientMessage, Arcu
   
 }
 
-public class LawnNGardenSubsystemRemoveScheduleEventResponse: SessionEvent {
+@objcMembers public class LawnNGardenSubsystemRemoveScheduleEventResponse: SessionEvent {
   
 }
 
@@ -989,7 +989,7 @@ public class LawnNGardenSubsystemSyncScheduleRequest: ClientMessage, ArcusClient
   
 }
 
-public class LawnNGardenSubsystemSyncScheduleResponse: SessionEvent {
+@objcMembers public class LawnNGardenSubsystemSyncScheduleResponse: SessionEvent {
   
 }
 
@@ -1060,7 +1060,7 @@ public class LawnNGardenSubsystemSyncScheduleEventRequest: ClientMessage, ArcusC
   
 }
 
-public class LawnNGardenSubsystemSyncScheduleEventResponse: SessionEvent {
+@objcMembers public class LawnNGardenSubsystemSyncScheduleEventResponse: SessionEvent {
   
 }
 

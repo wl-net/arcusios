@@ -23,23 +23,23 @@
 import Foundation
 
 extension Model {
-  open var name: String {
+  @objc open var name: String {
     return getName()
   }
 
-  open var tags: [AnyObject]? {
+  @objc open var tags: [AnyObject]? {
     return getTags()
   }
 
-  open var caps: [String]? {
+  @objc open var caps: [String]? {
     return getCapabilities()
   }
 
-  open var instances: [String: AnyObject]? {
+  @objc open var instances: [String: AnyObject]? {
     return getInstances()
   }
 
-  open var type: String? {
+  @objc open var type: String? {
     return getType()
   }
 }

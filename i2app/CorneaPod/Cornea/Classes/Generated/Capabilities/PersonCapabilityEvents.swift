@@ -267,7 +267,7 @@ public class PersonSetSecurityAnswersRequest: ClientMessage, ArcusClientRequest 
   
 }
 
-public class PersonSetSecurityAnswersResponse: SessionEvent {
+@objcMembers public class PersonSetSecurityAnswersResponse: SessionEvent {
   
 }
 
@@ -301,7 +301,7 @@ public class PersonGetSecurityAnswersRequest: ClientMessage, ArcusClientRequest 
   
 }
 
-public class PersonGetSecurityAnswersResponse: SessionEvent {
+@objcMembers public class PersonGetSecurityAnswersResponse: SessionEvent {
   
   
   /** A map where the key is the identifier for the security question and the value is the user&#x27;s answer */
@@ -449,7 +449,7 @@ public class PersonAddMobileDeviceRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class PersonAddMobileDeviceResponse: SessionEvent {
+@objcMembers public class PersonAddMobileDeviceResponse: SessionEvent {
   
 }
 
@@ -496,7 +496,7 @@ public class PersonRemoveMobileDeviceRequest: ClientMessage, ArcusClientRequest 
   
 }
 
-public class PersonRemoveMobileDeviceResponse: SessionEvent {
+@objcMembers public class PersonRemoveMobileDeviceResponse: SessionEvent {
   
 }
 
@@ -530,7 +530,7 @@ public class PersonListMobileDevicesRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class PersonListMobileDevicesResponse: SessionEvent {
+@objcMembers public class PersonListMobileDevicesResponse: SessionEvent {
   
   
   /** The list of mobile devices associated with this person */
@@ -590,7 +590,7 @@ public class PersonListHistoryEntriesRequest: ClientMessage, ArcusClientRequest 
   
 }
 
-public class PersonListHistoryEntriesResponse: SessionEvent {
+@objcMembers public class PersonListHistoryEntriesResponse: SessionEvent {
   
   
   /** The token to use for getting the next page, if null there is no next page */
@@ -633,7 +633,7 @@ public class PersonDeleteRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class PersonDeleteResponse: SessionEvent {
+@objcMembers public class PersonDeleteResponse: SessionEvent {
   
 }
 
@@ -680,7 +680,7 @@ public class PersonRemoveFromPlaceRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class PersonRemoveFromPlaceResponse: SessionEvent {
+@objcMembers public class PersonRemoveFromPlaceResponse: SessionEvent {
   
 }
 
@@ -736,7 +736,7 @@ public class PersonChangePinRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class PersonChangePinResponse: SessionEvent {
+@objcMembers public class PersonChangePinResponse: SessionEvent {
   
   
   /** True if the pin was successfully changed, false otherwise */
@@ -797,7 +797,7 @@ public class PersonChangePinV2Request: ClientMessage, ArcusClientRequest {
   
 }
 
-public class PersonChangePinV2Response: SessionEvent {
+@objcMembers public class PersonChangePinV2Response: SessionEvent {
   
   
   /** True if the pin was successfully changed, false otherwise */
@@ -857,7 +857,7 @@ public class PersonVerifyPinRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class PersonVerifyPinResponse: SessionEvent {
+@objcMembers public class PersonVerifyPinResponse: SessionEvent {
   
   
   /** True if the pin successfully matches current pin, false otherwise */
@@ -917,7 +917,7 @@ public class PersonAcceptInvitationRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class PersonAcceptInvitationResponse: SessionEvent {
+@objcMembers public class PersonAcceptInvitationResponse: SessionEvent {
   
 }
 
@@ -980,7 +980,7 @@ public class PersonRejectInvitationRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class PersonRejectInvitationResponse: SessionEvent {
+@objcMembers public class PersonRejectInvitationResponse: SessionEvent {
   
 }
 
@@ -1014,7 +1014,7 @@ public class PersonPendingInvitationsRequest: ClientMessage, ArcusClientRequest 
   
 }
 
-public class PersonPendingInvitationsResponse: SessionEvent {
+@objcMembers public class PersonPendingInvitationsResponse: SessionEvent {
   
   
   /** The list of all pending invitations that could be associated with this user or empty */
@@ -1068,7 +1068,7 @@ public class PersonPromoteToAccountRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class PersonPromoteToAccountResponse: SessionEvent {
+@objcMembers public class PersonPromoteToAccountResponse: SessionEvent {
   
   
   /** The instance of AccountModel created for the new registration */
@@ -1111,7 +1111,7 @@ public class PersonDeleteLoginRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class PersonDeleteLoginResponse: SessionEvent {
+@objcMembers public class PersonDeleteLoginResponse: SessionEvent {
   
 }
 
@@ -1145,7 +1145,7 @@ public class PersonListAvailablePlacesRequest: ClientMessage, ArcusClientRequest
   
 }
 
-public class PersonListAvailablePlacesResponse: SessionEvent {
+@objcMembers public class PersonListAvailablePlacesResponse: SessionEvent {
   
   
   /** The places this person has access to */
@@ -1203,7 +1203,7 @@ public class PersonAcceptPolicyRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class PersonAcceptPolicyResponse: SessionEvent {
+@objcMembers public class PersonAcceptPolicyResponse: SessionEvent {
   
 }
 
@@ -1256,7 +1256,7 @@ public class PersonRejectPolicyRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class PersonRejectPolicyResponse: SessionEvent {
+@objcMembers public class PersonRejectPolicyResponse: SessionEvent {
   
 }
 
@@ -1310,7 +1310,7 @@ public class PersonSendVerificationEmailRequest: ClientMessage, ArcusClientReque
   
 }
 
-public class PersonSendVerificationEmailResponse: SessionEvent {
+@objcMembers public class PersonSendVerificationEmailResponse: SessionEvent {
   
 }
 
@@ -1358,7 +1358,7 @@ public class PersonVerifyEmailRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class PersonVerifyEmailResponse: SessionEvent {
+@objcMembers public class PersonVerifyEmailResponse: SessionEvent {
   
 }
 

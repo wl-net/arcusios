@@ -96,7 +96,7 @@ public class DeviceListHistoryEntriesRequest: ClientMessage, ArcusClientRequest 
   
 }
 
-public class DeviceListHistoryEntriesResponse: SessionEvent {
+@objcMembers public class DeviceListHistoryEntriesResponse: SessionEvent {
   
   
   /** The token to use for getting the next page, if null there is no next page */
@@ -152,7 +152,7 @@ public class DeviceRemoveRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class DeviceRemoveResponse: SessionEvent {
+@objcMembers public class DeviceRemoveResponse: SessionEvent {
   
   
   /** The mode of removal. */
@@ -208,7 +208,7 @@ public class DeviceForceRemoveRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class DeviceForceRemoveResponse: SessionEvent {
+@objcMembers public class DeviceForceRemoveResponse: SessionEvent {
   
 }
 

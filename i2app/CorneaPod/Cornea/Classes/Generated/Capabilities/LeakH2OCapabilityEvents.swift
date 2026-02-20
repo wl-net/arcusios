@@ -81,7 +81,7 @@ public class LeakH2OLeakh2oRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class LeakH2OLeakh2oResponse: SessionEvent {
+@objcMembers public class LeakH2OLeakh2oResponse: SessionEvent {
   
 }
 

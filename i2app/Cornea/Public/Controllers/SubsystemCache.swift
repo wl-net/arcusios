@@ -40,7 +40,7 @@ fileprivate class SubystemInitializer: AlarmSubsystemController {
   }
 }
 
-class SubsystemCache: NSObject, SubsystemController {
+@objcMembers class SubsystemCache: NSObject, SubsystemController {
   static let sharedInstance = SubsystemCache()
   private var subsystems: [SubsystemModel]?
 

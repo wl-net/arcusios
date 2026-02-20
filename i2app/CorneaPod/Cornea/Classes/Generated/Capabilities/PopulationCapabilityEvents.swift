@@ -51,7 +51,7 @@ public class PopulationGetPopulationsRequest: ClientMessage, ArcusClientRequest 
   
 }
 
-public class PopulationGetPopulationsResponse: SessionEvent {
+@objcMembers public class PopulationGetPopulationsResponse: SessionEvent {
   
   
   /**  */

@@ -33,15 +33,15 @@ extension CBPeripheral {
    - Returns: `RxCBPeripheralDelegateProxy` wrapper for `CBPeripheralDelegateProxy`
    */
   public func rxDelegateProxy() -> RxCBPeripheralDelegateProxy {
-    return RxCBPeripheralDelegateProxy(parentObject: self)
+    return RxCBPeripheralDelegateProxy(peripheral: self)
   }
 }
 
 extension Reactive where Base: CBPeripheral {
   // MARK: - Properties
   
-  public var delegate: DelegateProxy {
-    return RxCBPeripheralDelegateProxy.proxyForObject(base)
+  public var delegate: DelegateProxy<CBPeripheral, CBPeripheralDelegate> {
+    return RxCBPeripheralDelegateProxy.proxy(for: base)
   }
   
   // - seealso: `CBPeripheralDelegate`
@@ -69,7 +69,7 @@ extension Reactive where Base: CBPeripheral {
             let invalidatedServices = params[1] as? [CBService] else {
               return .ignore
           }
-          return .map(peripheral, invalidatedServices)
+          return .map((peripheral, invalidatedServices))
       }
     }
   }
@@ -84,7 +84,7 @@ extension Reactive where Base: CBPeripheral {
             let RSSI = params[1] as? NSNumber else {
               return .ignore
           }
-          return .map(peripheral, RSSI, params[2] as? Error)
+          return .map((peripheral, RSSI, params[2] as? Error))
       }
     }
   }
@@ -99,7 +99,7 @@ extension Reactive where Base: CBPeripheral {
             return .ignore
             
           }
-          return .map(peripheral, params[1] as? Error)
+          return .map((peripheral, params[1] as? Error))
       }
     }
   }
@@ -112,7 +112,7 @@ extension Reactive where Base: CBPeripheral {
           guard let service = params[1] as? CBService else {
             return .ignore
           }
-          return .map(source, service, params[2] as? Error)
+          return .map((source, service, params[2] as? Error))
       }
     }
   }
@@ -125,32 +125,32 @@ extension Reactive where Base: CBPeripheral {
           guard let service = params[1] as? CBService else {
             return .ignore
           }
-          return .map(source, service, params[2] as? Error)
+          return .map((source, service, params[2] as? Error))
       }
     }
   }
   
   // - seealso: `CBPeripheralDelegate`
   public var didUpdateValueForCharacteristic: Observable<(peripheral: CBPeripheral, characteristic: CBCharacteristic, error: Error?)> {
-    let proxy = RxCBPeripheralDelegateProxy.proxyForObject(base)
+    let proxy = RxCBPeripheralDelegateProxy.proxy(for: base)
     return proxy.didUpdateValueForCharacteristicPublishSubject
   }
   
   // - seealso: `CBPeripheralDelegate`
   public var didUpdateValueForDescriptor: Observable<(peripheral: CBPeripheral, descriptor: CBDescriptor, error: Error?)> {
-    let proxy = RxCBPeripheralDelegateProxy.proxyForObject(base)
+    let proxy = RxCBPeripheralDelegateProxy.proxy(for: base)
     return proxy.didUpdateValueForDescriptorPublishSubject
   }
   
   // - seealso: `CBPeripheralDelegate`
   public var didWriteValueForCharacteristic: Observable<(peripheral: CBPeripheral, characteristic: CBCharacteristic, error: Error?)> {
-    let proxy = RxCBPeripheralDelegateProxy.proxyForObject(base)
+    let proxy = RxCBPeripheralDelegateProxy.proxy(for: base)
     return proxy.didWriteValueForCharacteristicPublishSubject
   }
   
   // - seealso: `CBPeripheralDelegate`
   public var didWriteValueForDescriptor: Observable<(peripheral: CBPeripheral, descriptor: CBDescriptor, error: Error?)> {
-    let proxy = RxCBPeripheralDelegateProxy.proxyForObject(base)
+    let proxy = RxCBPeripheralDelegateProxy.proxy(for: base)
     return proxy.didWriteValueForDescriptorPublishSubject
   }
   
@@ -163,7 +163,7 @@ extension Reactive where Base: CBPeripheral {
           guard let characteristic = params[1] as? CBCharacteristic else {
             return .ignore
           }
-          return .map(source, characteristic, params[2] as? Error)
+          return .map((source, characteristic, params[2] as? Error))
       }
     }
   }
@@ -177,7 +177,7 @@ extension Reactive where Base: CBPeripheral {
           guard let descriptor = params[1] as? CBDescriptor else {
             return .ignore
           }
-          return .map(source, descriptor, params[2] as? Error)
+          return .map((source, descriptor, params[2] as? Error))
       }
     }
   }

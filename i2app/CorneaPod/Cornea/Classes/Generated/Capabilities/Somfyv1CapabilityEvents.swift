@@ -84,7 +84,7 @@ public class Somfyv1GoToOpenRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class Somfyv1GoToOpenResponse: SessionEvent {
+@objcMembers public class Somfyv1GoToOpenResponse: SessionEvent {
   
 }
 
@@ -118,7 +118,7 @@ public class Somfyv1GoToClosedRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class Somfyv1GoToClosedResponse: SessionEvent {
+@objcMembers public class Somfyv1GoToClosedResponse: SessionEvent {
   
 }
 
@@ -152,7 +152,7 @@ public class Somfyv1GoToFavoriteRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class Somfyv1GoToFavoriteResponse: SessionEvent {
+@objcMembers public class Somfyv1GoToFavoriteResponse: SessionEvent {
   
 }
 

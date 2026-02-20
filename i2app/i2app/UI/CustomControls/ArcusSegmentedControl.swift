@@ -97,11 +97,11 @@ let arcusKerningValue: Float = 2
 
     //Remove border and highlighting for cells
     setDividerImage(blank,
-                    forLeftSegmentState: UIControlState(),
-                    rightSegmentState: UIControlState(),
+                    forLeftSegmentState: UIControl.State(),
+                    rightSegmentState: UIControl.State(),
                     barMetrics: .default)
     setBackgroundImage(blank,
-                       for: UIControlState(),
+                       for: UIControl.State(),
                        barMetrics: .default)
 
     updateAllCaps()
@@ -118,14 +118,14 @@ let arcusKerningValue: Float = 2
     if wideSpacing {
       kern = arcusKerningValue
     }
-    let attributes: [AnyHashable : Any]? = FontData
+    let attributes: [NSAttributedString.Key : Any]? = FontData
       .getFontWithSize(fontSize,
                        bold: boldFont,
                        kerning: kern,
                        color: textColor)
-    setTitleTextAttributes(attributes, for: UIControlState())
+    setTitleTextAttributes(attributes, for: UIControl.State())
 
-    let selectedAttributes: [AnyHashable : Any]? = FontData
+    let selectedAttributes: [NSAttributedString.Key : Any]? = FontData
       .getFontWithSize(fontSize,
                        bold: boldFont,
                        kerning: kern,

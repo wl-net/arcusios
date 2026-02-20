@@ -161,7 +161,7 @@ public class AlarmIncidentVerifyRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class AlarmIncidentVerifyResponse: SessionEvent {
+@objcMembers public class AlarmIncidentVerifyResponse: SessionEvent {
   
 }
 
@@ -195,7 +195,7 @@ public class AlarmIncidentCancelRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class AlarmIncidentCancelResponse: SessionEvent {
+@objcMembers public class AlarmIncidentCancelResponse: SessionEvent {
   
   
   /** An enum value representing the current state of the alarm     CANCELLED - The alarm is fully silenced and cancelled, no further information is needed     CLEARING - The alarm is silenced but some devices may still be making noise */
@@ -288,7 +288,7 @@ public class AlarmIncidentListHistoryEntriesRequest: ClientMessage, ArcusClientR
   
 }
 
-public class AlarmIncidentListHistoryEntriesResponse: SessionEvent {
+@objcMembers public class AlarmIncidentListHistoryEntriesResponse: SessionEvent {
   
   
   /** The token to use for getting the next page, if null there is no next page */

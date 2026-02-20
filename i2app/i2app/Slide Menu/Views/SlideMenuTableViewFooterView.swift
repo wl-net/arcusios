@@ -52,7 +52,7 @@ class SlideMenuTableViewFooterView: UIView, NibConfigurable {
   }
   
   func setupLogoutButton() {
-    if let attributes: [String: Any] = FontData.getFontWithSize(9.0, bold: true, kerning: 2.0, color: UIColor.black) as? [String: Any] {
+    if let attributes: [NSAttributedString.Key: Any] = FontData.getFontWithSize(9.0, bold: true, kerning: 2.0, color: UIColor.black) {
       let logoutString = NSLocalizedString("Log Out", comment: "").uppercased()
       let logoutTitle: NSAttributedString = NSAttributedString(string: logoutString, attributes: attributes)
       logoutButton.setAttributedTitle(logoutTitle, for: .normal)

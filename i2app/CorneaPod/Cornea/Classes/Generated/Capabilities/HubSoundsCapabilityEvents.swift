@@ -123,7 +123,7 @@ public class HubSoundsPlayToneRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubSoundsPlayToneResponse: SessionEvent {
+@objcMembers public class HubSoundsPlayToneResponse: SessionEvent {
   
 }
 
@@ -157,7 +157,7 @@ public class HubSoundsQuietRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubSoundsQuietResponse: SessionEvent {
+@objcMembers public class HubSoundsQuietResponse: SessionEvent {
   
 }
 

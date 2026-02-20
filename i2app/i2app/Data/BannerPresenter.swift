@@ -23,7 +23,7 @@
 import Foundation
 import Cornea
 
-class Banner: NSObject {
+@objcMembers class Banner: NSObject {
     var tag: Int = -1
 
     var priority: Int = -1
@@ -44,7 +44,7 @@ class Banner: NSObject {
     func removeAllBanners()
 }
 
-class BannerPresenter: NSObject {
+@objcMembers class BannerPresenter: NSObject {
     fileprivate weak var callback: BannerPresenterCallback?
 
     fileprivate var banners: [Banner] = [Banner]()

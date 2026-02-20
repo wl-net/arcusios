@@ -24,7 +24,7 @@ import Foundation
 
 extension UIViewController {
 
-  func keyboardToolbar(_ previousSelector: Selector,
+  @objc func keyboardToolbar(_ previousSelector: Selector,
                        nextSelector: Selector,
                        doneSelector: Selector) -> UIToolbar {
     let toolbar = UIToolbar.init(frame: CGRect(x: 0, y: 0, width: view.frame.size.width, height: 44))
@@ -54,7 +54,7 @@ extension UIViewController {
     return toolbar
   }
 
-  func keyboardToolbar(_ doneSelector: Selector) -> UIToolbar {
+  @objc func keyboardToolbar(_ doneSelector: Selector) -> UIToolbar {
     let toolbar = UIToolbar.init(frame: CGRect(x: 0, y: 0, width: view.frame.size.height, height: 44))
 
     let flex = UIBarButtonItem.init(barButtonSystemItem: .flexibleSpace,

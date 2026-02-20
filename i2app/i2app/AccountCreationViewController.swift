@@ -125,22 +125,22 @@ ScrollViewKeyboardAnimatable {
     paragraph.alignment = .center
 
     // Underline attributes for tos and privacy range.
-    let underlineAttribute = [NSUnderlineStyleAttributeName: NSUnderlineStyle.styleSingle.rawValue]
+    let underlineAttribute: [NSAttributedString.Key: Any] = [NSAttributedString.Key.underlineStyle: NSUnderlineStyle.single.rawValue]
     let font = infoTextView.font
 
     // Create attributed string
     let attributedString: NSMutableAttributedString =
       NSMutableAttributedString(string: infoTextView.text,
-                                attributes: [NSFontAttributeName: font!,
-                                             NSParagraphStyleAttributeName: paragraph])
+                                attributes: [NSAttributedString.Key.font: font!,
+                                             NSAttributedString.Key.paragraphStyle: paragraph])
 
     // Add tos link attributes.
-    attributedString.addAttribute(NSLinkAttributeName,
+    attributedString.addAttribute(NSAttributedString.Key.link,
                                   value: Constants.termsOfServiceLinkKey,
                                   range: tosRange)
 
     // Add privacy link attributes.
-    attributedString.addAttribute(NSLinkAttributeName,
+    attributedString.addAttribute(NSAttributedString.Key.link,
                                   value: Constants.privacyStatementLinkKey,
                                   range: privacyRange)
 

@@ -125,7 +125,7 @@ public class SupportAgentLogEntryCreateAgentLogEntryRequest: ClientMessage, Arcu
   
 }
 
-public class SupportAgentLogEntryCreateAgentLogEntryResponse: SessionEvent {
+@objcMembers public class SupportAgentLogEntryCreateAgentLogEntryResponse: SessionEvent {
   
 }
 
@@ -188,7 +188,7 @@ public class SupportAgentLogEntryListAgentLogEntriesRequest: ClientMessage, Arcu
   
 }
 
-public class SupportAgentLogEntryListAgentLogEntriesResponse: SessionEvent {
+@objcMembers public class SupportAgentLogEntryListAgentLogEntriesResponse: SessionEvent {
   
   
   /** The list of audit logs */

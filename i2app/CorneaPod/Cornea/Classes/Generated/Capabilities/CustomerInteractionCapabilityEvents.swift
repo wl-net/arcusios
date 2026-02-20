@@ -153,7 +153,7 @@ public class CustomerInteractionCreateInteractionRequest: ClientMessage, ArcusCl
   
 }
 
-public class CustomerInteractionCreateInteractionResponse: SessionEvent {
+@objcMembers public class CustomerInteractionCreateInteractionResponse: SessionEvent {
   
 }
 
@@ -273,7 +273,7 @@ public class CustomerInteractionUpdateInteractionRequest: ClientMessage, ArcusCl
   
 }
 
-public class CustomerInteractionUpdateInteractionResponse: SessionEvent {
+@objcMembers public class CustomerInteractionUpdateInteractionResponse: SessionEvent {
   
 }
 
@@ -344,7 +344,7 @@ public class CustomerInteractionListInteractionsRequest: ClientMessage, ArcusCli
   
 }
 
-public class CustomerInteractionListInteractionsResponse: SessionEvent {
+@objcMembers public class CustomerInteractionListInteractionsResponse: SessionEvent {
   
   
   /** The list of customer interactions */
@@ -428,7 +428,7 @@ public class CustomerInteractionListInteractionsForTimeframeRequest: ClientMessa
   
 }
 
-public class CustomerInteractionListInteractionsForTimeframeResponse: SessionEvent {
+@objcMembers public class CustomerInteractionListInteractionsForTimeframeResponse: SessionEvent {
   
   
   /** The token to use for getting the next page, if null there is no next page */

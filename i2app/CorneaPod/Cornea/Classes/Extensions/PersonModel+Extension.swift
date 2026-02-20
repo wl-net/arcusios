@@ -61,9 +61,8 @@ extension PersonModel {
   }
 
   public var hasPin: Bool {
-    if let hasPinNum: NSNumber = PersonCapabilityLegacy.getHasPin(self),
-      let personHasPin: Bool = hasPinNum.boolValue {
-      return personHasPin
+    if let hasPinNum: NSNumber = PersonCapabilityLegacy.getHasPin(self) {
+      return hasPinNum.boolValue
     }
     return false
   }

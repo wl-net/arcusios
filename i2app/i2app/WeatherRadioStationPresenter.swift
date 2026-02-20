@@ -102,7 +102,7 @@ extension WeatherRadioStationPresenter {
         self?.updateStations()
       })
     
-    disposable.addDisposableTo(disposeBag)
+    disposable.disposed(by: disposeBag)
   }
   
   func weatherRadioStationFetchData() {

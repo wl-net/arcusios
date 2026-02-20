@@ -68,18 +68,18 @@ class AlarmEventViewModel: AlarmTrackerStateViewModel {
   }
 
   fileprivate func formatTimerText(_ seconds: Int) -> NSAttributedString {
-    let attributes: [String: AnyObject] =
-      [NSFontAttributeName: UIFont(name: "Avenir Next", size: 36)!,
-       NSForegroundColorAttributeName: UIColor(red: 255,
+    let attributes: [NSAttributedString.Key: Any] =
+      [.font: UIFont(name: "Avenir Next", size: 36)!,
+       .foregroundColor: UIColor(red: 255,
         green: 255,
         blue: 255,
         alpha: 0.7)]
 
-    let subAttributes: [String: AnyObject] =
-      [NSFontAttributeName: UIFont(name: "Avenir Next", size: 18)!,
-       NSForegroundColorAttributeName: UIColor(
+    let subAttributes: [NSAttributedString.Key: Any] =
+      [.font: UIFont(name: "Avenir Next", size: 18)!,
+       .foregroundColor: UIColor(
         red: 255, green: 255, blue: 255, alpha: 0.7),
-       NSBaselineOffsetAttributeName: 7.0 as AnyObject]
+       .baselineOffset: 7.0]
 
     let time = NSMutableAttributedString(string: "\(seconds)", attributes: attributes)
     let sub = NSAttributedString(string: "s", attributes:subAttributes)

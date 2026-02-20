@@ -24,7 +24,7 @@ import Foundation
 import Cornea
 import UIKit
 
-final class Appearance: NSObject {
+@objcMembers final class Appearance: NSObject {
 
   // MARK: - Colors
   static let black = UIColor(red: 0.000, green: 0.000, blue: 0.000, alpha: 1.000)

@@ -71,7 +71,7 @@ public class PairingDeviceServiceCreateMockRequest: ClientMessage, ArcusClientRe
   
 }
 
-public class PairingDeviceServiceCreateMockResponse: SessionEvent {
+@objcMembers public class PairingDeviceServiceCreateMockResponse: SessionEvent {
   
   
   /** The PairingDevice that was created. */

@@ -47,16 +47,16 @@ open class ZWaveHealStartViewController: UIViewController {
 
     titleLabel
       .attributedText = NSAttributedString(string: title,
-                                           attributes: [NSFontAttributeName: UIFont(name: "AvenirNext-Medium",
+                                           attributes: [NSAttributedString.Key.font: UIFont(name: "AvenirNext-Medium",
                                                                                     size: 18.0)!,
-                                                        NSKernAttributeName: 0.0,
-                                                        NSForegroundColorAttributeName: UIColor.white])
+                                                        NSAttributedString.Key.kern: 0.0,
+                                                        NSAttributedString.Key.foregroundColor: UIColor.white])
 
     descriptionLabel
       .attributedText = NSAttributedString(string: description,
-                                           attributes: [NSFontAttributeName: UIFont(name: "AvenirNext-Medium",
+                                           attributes: [NSAttributedString.Key.font: UIFont(name: "AvenirNext-Medium",
                                                                                     size: 14.0)!,
-                                                        NSKernAttributeName: 0.0])
+                                                        NSAttributedString.Key.kern: 0.0])
   }
 
   fileprivate func configureNavBar() {

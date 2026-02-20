@@ -24,7 +24,7 @@ import Foundation
 import Cornea
 import PromiseKit
 
-@objc class ValidateAddressController: NSObject {
+@objcMembers class ValidateAddressController: NSObject {
   class func verifyAddress(_ placeId: String,
                            street: String,
                            city: String,

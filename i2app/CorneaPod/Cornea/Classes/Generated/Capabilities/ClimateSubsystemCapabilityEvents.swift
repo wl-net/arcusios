@@ -77,7 +77,7 @@ public class ClimateSubsystemEnableSchedulerRequest: ClientMessage, ArcusClientR
   
 }
 
-public class ClimateSubsystemEnableSchedulerResponse: SessionEvent {
+@objcMembers public class ClimateSubsystemEnableSchedulerResponse: SessionEvent {
   
 }
 
@@ -124,7 +124,7 @@ public class ClimateSubsystemDisableSchedulerRequest: ClientMessage, ArcusClient
   
 }
 
-public class ClimateSubsystemDisableSchedulerResponse: SessionEvent {
+@objcMembers public class ClimateSubsystemDisableSchedulerResponse: SessionEvent {
   
 }
 

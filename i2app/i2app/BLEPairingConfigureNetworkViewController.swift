@@ -143,7 +143,7 @@ class BLEPairingConfigureNetworkViewController: UIViewController, ArcusBLEConfig
 
   private func bindBLEAvailability() {
     isBLEAvailableSegueObserver = bleClient.isBLEAvailable()
-      .shareReplay(1)
+      .share(replay: 1, scope: .whileConnected)
       .filter { available in
         return available == false
       }
@@ -216,7 +216,7 @@ class BLEPairingConfigureNetworkViewController: UIViewController, ArcusBLEConfig
    */
   private func bindShowPasswordSwitch() {
     showHideKeySwitch.rx.value
-      .shareReplay(1)
+      .share(replay: 1, scope: .whileConnected)
       .map {
         !$0
       }

@@ -25,7 +25,7 @@
 import Foundation
 import Cornea
 
-@objc class HaloColorSelectionViewController: ArcusNormalColorTempSelectionViewController {
+@objcMembers class HaloColorSelectionViewController: ArcusNormalColorTempSelectionViewController {
   override class func create() -> HaloColorSelectionViewController {
     let storyboard: UIStoryboard = UIStoryboard(name: "ColorSelection", bundle:nil)
     return (storyboard

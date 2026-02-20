@@ -84,7 +84,7 @@ public class BridgeStartPairingRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class BridgeStartPairingResponse: SessionEvent {
+@objcMembers public class BridgeStartPairingResponse: SessionEvent {
   
 }
 
@@ -118,7 +118,7 @@ public class BridgeStopPairingRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class BridgeStopPairingResponse: SessionEvent {
+@objcMembers public class BridgeStopPairingResponse: SessionEvent {
   
 }
 

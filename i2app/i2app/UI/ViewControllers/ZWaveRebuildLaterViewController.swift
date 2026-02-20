@@ -50,9 +50,9 @@ open class ZWaveRebuildLaterViewController: UIViewController {
 
     rebuildLaterLabel
       .attributedText = NSAttributedString(string:  rebuildLater,
-                                           attributes:[NSFontAttributeName: UIFont(name: "AvenirNext-Medium",
+                                           attributes:[NSAttributedString.Key.font: UIFont(name: "AvenirNext-Medium",
                                                                                    size: 14.0)!,
-                                                       NSKernAttributeName: 0.0])
+                                                       NSAttributedString.Key.kern: 0.0])
   }
 
   fileprivate func configureNavBar() {

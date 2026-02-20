@@ -100,7 +100,7 @@ public class HubZwaveFactoryResetRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubZwaveFactoryResetResponse: SessionEvent {
+@objcMembers public class HubZwaveFactoryResetResponse: SessionEvent {
   
 }
 
@@ -153,7 +153,7 @@ public class HubZwaveResetRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubZwaveResetResponse: SessionEvent {
+@objcMembers public class HubZwaveResetResponse: SessionEvent {
   
   
   /** True if the reset was initiated, false otherwise. */
@@ -192,7 +192,7 @@ public class HubZwaveForcePrimaryRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubZwaveForcePrimaryResponse: SessionEvent {
+@objcMembers public class HubZwaveForcePrimaryResponse: SessionEvent {
   
 }
 
@@ -226,7 +226,7 @@ public class HubZwaveForceSecondaryRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubZwaveForceSecondaryResponse: SessionEvent {
+@objcMembers public class HubZwaveForceSecondaryResponse: SessionEvent {
   
 }
 
@@ -260,7 +260,7 @@ public class HubZwaveNetworkInformationRequest: ClientMessage, ArcusClientReques
   
 }
 
-public class HubZwaveNetworkInformationResponse: SessionEvent {
+@objcMembers public class HubZwaveNetworkInformationResponse: SessionEvent {
   
   
   /** The current metrics per node. */
@@ -341,7 +341,7 @@ public class HubZwaveHealRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubZwaveHealResponse: SessionEvent {
+@objcMembers public class HubZwaveHealResponse: SessionEvent {
   
 }
 
@@ -375,7 +375,7 @@ public class HubZwaveCancelHealRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubZwaveCancelHealResponse: SessionEvent {
+@objcMembers public class HubZwaveCancelHealResponse: SessionEvent {
   
 }
 
@@ -422,7 +422,7 @@ public class HubZwaveRemoveZombieRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubZwaveRemoveZombieResponse: SessionEvent {
+@objcMembers public class HubZwaveRemoveZombieResponse: SessionEvent {
   
 }
 
@@ -477,7 +477,7 @@ public class HubZwaveAssociateRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubZwaveAssociateResponse: SessionEvent {
+@objcMembers public class HubZwaveAssociateResponse: SessionEvent {
   
 }
 
@@ -524,7 +524,7 @@ public class HubZwaveAssignReturnRoutesRequest: ClientMessage, ArcusClientReques
   
 }
 
-public class HubZwaveAssignReturnRoutesResponse: SessionEvent {
+@objcMembers public class HubZwaveAssignReturnRoutesResponse: SessionEvent {
   
 }
 

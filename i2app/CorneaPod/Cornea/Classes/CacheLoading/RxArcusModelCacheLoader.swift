@@ -89,7 +89,7 @@ ArcusPairingSubsystemCapability {
 
           _ = self?.loadCache(place, account: account)
       })
-      .addDisposableTo(disposeBag)
+      .disposed(by: disposeBag)
   }
 
   public func loadCache(_ place: PlaceModel, account: AccountModel) -> Observable<CacheLoadingStatus> {
@@ -123,7 +123,7 @@ ArcusPairingSubsystemCapability {
           guard let event = event as? AlarmSubsystemListIncidentsResponse else { return }
           self?.processFetchAlarmResponse(event)
       })
-      .addDisposableTo(disposeBag)
+      .disposed(by: disposeBag)
   }
 
   public func fetchDeviceModels(_ place: PlaceModel) {
@@ -134,7 +134,7 @@ ArcusPairingSubsystemCapability {
           guard let event = event as? PlaceListDevicesResponse else { return }
           self?.processFetchDeviceResponse(event)
       })
-      .addDisposableTo(disposeBag)
+      .disposed(by: disposeBag)
   }
 
   public func fetchPairingDeviceModels(_ subsystem: SubsystemModel) {
@@ -145,7 +145,7 @@ ArcusPairingSubsystemCapability {
           guard let event = event as? PairingSubsystemListPairingDevicesResponse else { return }
           self?.processFetchPairingDeviceResponse(event)
       })
-      .addDisposableTo(disposeBag)
+      .disposed(by: disposeBag)
   }
 
   public func fetchHubModel(_ place: PlaceModel) {
@@ -156,7 +156,7 @@ ArcusPairingSubsystemCapability {
           guard let event = event as? PlaceGetHubResponse else { return }
           self?.processFetchHubResponse(event)
       })
-      .addDisposableTo(disposeBag)
+      .disposed(by: disposeBag)
   }
 
   public func fetchPersonModels(_ place: PlaceModel) {
@@ -167,7 +167,7 @@ ArcusPairingSubsystemCapability {
           guard let event = event as? PlaceListPersonsResponse else { return }
           self?.processFetchPersonResponse(event)
       })
-      .addDisposableTo(disposeBag)
+      .disposed(by: disposeBag)
   }
 
   public func fetchPlaceModels(_ account: AccountModel) {
@@ -178,7 +178,7 @@ ArcusPairingSubsystemCapability {
           guard let event = event as? AccountListPlacesResponse else { return }
           self?.processFetchPlaceResponse(event)
       })
-      .addDisposableTo(disposeBag)
+      .disposed(by: disposeBag)
   }
 
   public func fetchProductModels(_ place: PlaceModel) {
@@ -189,7 +189,7 @@ ArcusPairingSubsystemCapability {
           guard let event = event as? ProductCatalogServiceGetProductsResponse else { return }
           self?.processFetchProductResponse(event)
       })
-      .addDisposableTo(disposeBag)
+      .disposed(by: disposeBag)
   }
 
   public func fetchRuleModels(_ place: PlaceModel) {
@@ -200,7 +200,7 @@ ArcusPairingSubsystemCapability {
           guard let event = event as? RuleServiceListRulesResponse else { return }
           self?.processFetchRuleResponse(event)
       })
-      .addDisposableTo(disposeBag)
+      .disposed(by: disposeBag)
   }
 
   public func fetchSceneModels(_ place: PlaceModel) {
@@ -211,7 +211,7 @@ ArcusPairingSubsystemCapability {
           guard let event = event as? SceneServiceListScenesResponse else { return }
           self?.processFetchSceneResponse(event)
       })
-      .addDisposableTo(disposeBag)
+      .disposed(by: disposeBag)
   }
 
   public func fetchSchedulerModels(_ place: PlaceModel) {
@@ -222,7 +222,7 @@ ArcusPairingSubsystemCapability {
           guard let event = event as? SchedulerServiceListSchedulersResponse else { return }
           self?.processFetchSchedulerResponse(event)
       })
-      .addDisposableTo(disposeBag)
+      .disposed(by: disposeBag)
   }
 
   public func fetchSubsystemModels(_ place: PlaceModel) {
@@ -234,7 +234,7 @@ ArcusPairingSubsystemCapability {
           guard let event = event as? SubsystemServiceListSubsystemsResponse else { return }
           self?.processFetchSubsystemResponse(event)
       })
-      .addDisposableTo(disposeBag)
+      .disposed(by: disposeBag)
   }
 
   // MARK: Private Methods

@@ -73,7 +73,7 @@ public class BridgeServiceRegisterDeviceRequest: ClientMessage, ArcusClientReque
   
 }
 
-public class BridgeServiceRegisterDeviceResponse: SessionEvent {
+@objcMembers public class BridgeServiceRegisterDeviceResponse: SessionEvent {
   
 }
 
@@ -135,7 +135,7 @@ public class BridgeServiceRemoveDeviceRequest: ClientMessage, ArcusClientRequest
   
 }
 
-public class BridgeServiceRemoveDeviceResponse: SessionEvent {
+@objcMembers public class BridgeServiceRemoveDeviceResponse: SessionEvent {
   
 }
 

@@ -66,7 +66,7 @@ public class CameraPTZGotoHomeRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class CameraPTZGotoHomeResponse: SessionEvent {
+@objcMembers public class CameraPTZGotoHomeResponse: SessionEvent {
   
 }
 
@@ -129,7 +129,7 @@ public class CameraPTZGotoAbsoluteRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class CameraPTZGotoAbsoluteResponse: SessionEvent {
+@objcMembers public class CameraPTZGotoAbsoluteResponse: SessionEvent {
   
 }
 
@@ -192,7 +192,7 @@ public class CameraPTZGotoRelativeRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class CameraPTZGotoRelativeResponse: SessionEvent {
+@objcMembers public class CameraPTZGotoRelativeResponse: SessionEvent {
   
 }
 

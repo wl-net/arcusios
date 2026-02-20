@@ -43,7 +43,7 @@ class BLEViewModel: ArcusBLEViewModel {
 
     if macAddress == nil, name.count > 12 {
       let index = name.index(name.endIndex, offsetBy: -12)
-      self.macAddress = name.substring(from: index)
+      self.macAddress = String(name[index...])
     }
   }
 }

@@ -77,7 +77,7 @@ public class RuleServiceListRuleTemplatesRequest: ClientMessage, ArcusClientRequ
   
 }
 
-public class RuleServiceListRuleTemplatesResponse: SessionEvent {
+@objcMembers public class RuleServiceListRuleTemplatesResponse: SessionEvent {
   
   
   /** The rule templates */
@@ -128,7 +128,7 @@ public class RuleServiceListRulesRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class RuleServiceListRulesResponse: SessionEvent {
+@objcMembers public class RuleServiceListRulesResponse: SessionEvent {
   
   
   /** The rules */
@@ -179,7 +179,7 @@ public class RuleServiceGetCategoriesRequest: ClientMessage, ArcusClientRequest 
   
 }
 
-public class RuleServiceGetCategoriesResponse: SessionEvent {
+@objcMembers public class RuleServiceGetCategoriesResponse: SessionEvent {
   
   
   /**  */
@@ -238,7 +238,7 @@ public class RuleServiceGetRuleTemplatesByCategoryRequest: ClientMessage, ArcusC
   
 }
 
-public class RuleServiceGetRuleTemplatesByCategoryResponse: SessionEvent {
+@objcMembers public class RuleServiceGetRuleTemplatesByCategoryResponse: SessionEvent {
   
   
   /** The rule templates that are members of the given category */

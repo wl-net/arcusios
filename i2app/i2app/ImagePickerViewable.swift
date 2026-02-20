@@ -75,17 +75,17 @@ extension ImagePickerViewable where Self: UIViewController {
     present(alertController, animated: true, completion: nil)
   }
 
-  func getPickedMedia(withInfo info: [String : Any]) -> UIImage?{
+  func getPickedMedia(withInfo info: [UIImagePickerController.InfoKey: Any]) -> UIImage?{
     var newImage: UIImage?
-    if let editedImage = info[UIImagePickerControllerEditedImage] as? UIImage {
+    if let editedImage = info[.editedImage] as? UIImage {
       newImage = editedImage
-    }else if let originalImage = info[UIImagePickerControllerOriginalImage] as? UIImage {
+    }else if let originalImage = info[.originalImage] as? UIImage {
       newImage = originalImage
     }
     return newImage
   }
-  
-  private func presentImagePicker(withSourceType sourceType: UIImagePickerControllerSourceType) {
+
+  private func presentImagePicker(withSourceType sourceType: UIImagePickerController.SourceType) {
     imagePicker.allowsEditing = true
     imagePicker.sourceType = sourceType
     

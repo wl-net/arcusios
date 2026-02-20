@@ -106,7 +106,7 @@ public class HubAVPairRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubAVPairResponse: SessionEvent {
+@objcMembers public class HubAVPairResponse: SessionEvent {
   
   
   /** A status indicating status of the pairing */
@@ -170,7 +170,7 @@ public class HubAVReleaseRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubAVReleaseResponse: SessionEvent {
+@objcMembers public class HubAVReleaseResponse: SessionEvent {
   
   
   /** A status indicating status of the release */
@@ -234,7 +234,7 @@ public class HubAVGetStateRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubAVGetStateResponse: SessionEvent {
+@objcMembers public class HubAVGetStateResponse: SessionEvent {
   
   
   /** A status indicating status of the method */
@@ -309,7 +309,7 @@ public class HubAVGetIPAddressRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubAVGetIPAddressResponse: SessionEvent {
+@objcMembers public class HubAVGetIPAddressResponse: SessionEvent {
   
   
   /** A status indicating status of the method */
@@ -373,7 +373,7 @@ public class HubAVGetModelRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubAVGetModelResponse: SessionEvent {
+@objcMembers public class HubAVGetModelResponse: SessionEvent {
   
   
   /** A status indicating status of the method */
@@ -453,7 +453,7 @@ public class HubAVAudioStartRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubAVAudioStartResponse: SessionEvent {
+@objcMembers public class HubAVAudioStartResponse: SessionEvent {
   
   
   /** A status indicating status of the method */
@@ -513,7 +513,7 @@ public class HubAVAudioStopRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubAVAudioStopResponse: SessionEvent {
+@objcMembers public class HubAVAudioStopResponse: SessionEvent {
   
   
   /** A status indicating status of the method */
@@ -573,7 +573,7 @@ public class HubAVAudioPauseRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubAVAudioPauseResponse: SessionEvent {
+@objcMembers public class HubAVAudioPauseResponse: SessionEvent {
   
   
   /** A status indicating status of the method */
@@ -655,7 +655,7 @@ public class HubAVAudioSeekToRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubAVAudioSeekToResponse: SessionEvent {
+@objcMembers public class HubAVAudioSeekToResponse: SessionEvent {
   
   
   /** A status indicating status of the method */
@@ -723,7 +723,7 @@ public class HubAVSetVolumeRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubAVSetVolumeResponse: SessionEvent {
+@objcMembers public class HubAVSetVolumeResponse: SessionEvent {
   
   
   /** A status indicating status of the method */
@@ -783,7 +783,7 @@ public class HubAVGetVolumeRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubAVGetVolumeResponse: SessionEvent {
+@objcMembers public class HubAVGetVolumeResponse: SessionEvent {
   
   
   /** A status indicating status of the method */
@@ -855,7 +855,7 @@ public class HubAVSetMuteRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubAVSetMuteResponse: SessionEvent {
+@objcMembers public class HubAVSetMuteResponse: SessionEvent {
   
   
   /** A status indicating status of the method */
@@ -915,7 +915,7 @@ public class HubAVGetMuteRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubAVGetMuteResponse: SessionEvent {
+@objcMembers public class HubAVGetMuteResponse: SessionEvent {
   
   
   /** A status indicating status of the method */
@@ -979,7 +979,7 @@ public class HubAVAudioInfoRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubAVAudioInfoResponse: SessionEvent {
+@objcMembers public class HubAVAudioInfoResponse: SessionEvent {
   
   
   /** A status indicating status of the method */

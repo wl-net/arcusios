@@ -95,7 +95,7 @@ public class IrrigationSchedulableEnableScheduleRequest: ClientMessage, ArcusCli
   
 }
 
-public class IrrigationSchedulableEnableScheduleResponse: SessionEvent {
+@objcMembers public class IrrigationSchedulableEnableScheduleResponse: SessionEvent {
   
 }
 
@@ -142,7 +142,7 @@ public class IrrigationSchedulableDisableScheduleRequest: ClientMessage, ArcusCl
   
 }
 
-public class IrrigationSchedulableDisableScheduleResponse: SessionEvent {
+@objcMembers public class IrrigationSchedulableDisableScheduleResponse: SessionEvent {
   
 }
 
@@ -197,7 +197,7 @@ public class IrrigationSchedulableClearEvenOddScheduleRequest: ClientMessage, Ar
   
 }
 
-public class IrrigationSchedulableClearEvenOddScheduleResponse: SessionEvent {
+@objcMembers public class IrrigationSchedulableClearEvenOddScheduleResponse: SessionEvent {
   
 }
 
@@ -268,7 +268,7 @@ public class IrrigationSchedulableSetEvenOddScheduleRequest: ClientMessage, Arcu
   
 }
 
-public class IrrigationSchedulableSetEvenOddScheduleResponse: SessionEvent {
+@objcMembers public class IrrigationSchedulableSetEvenOddScheduleResponse: SessionEvent {
   
 }
 
@@ -323,7 +323,7 @@ public class IrrigationSchedulableClearIntervalScheduleRequest: ClientMessage, A
   
 }
 
-public class IrrigationSchedulableClearIntervalScheduleResponse: SessionEvent {
+@objcMembers public class IrrigationSchedulableClearIntervalScheduleResponse: SessionEvent {
   
 }
 
@@ -394,7 +394,7 @@ public class IrrigationSchedulableSetIntervalScheduleRequest: ClientMessage, Arc
   
 }
 
-public class IrrigationSchedulableSetIntervalScheduleResponse: SessionEvent {
+@objcMembers public class IrrigationSchedulableSetIntervalScheduleResponse: SessionEvent {
   
 }
 
@@ -458,7 +458,7 @@ public class IrrigationSchedulableSetIntervalStartRequest: ClientMessage, ArcusC
   
 }
 
-public class IrrigationSchedulableSetIntervalStartResponse: SessionEvent {
+@objcMembers public class IrrigationSchedulableSetIntervalStartResponse: SessionEvent {
   
 }
 
@@ -513,7 +513,7 @@ public class IrrigationSchedulableClearWeeklyScheduleRequest: ClientMessage, Arc
   
 }
 
-public class IrrigationSchedulableClearWeeklyScheduleResponse: SessionEvent {
+@objcMembers public class IrrigationSchedulableClearWeeklyScheduleResponse: SessionEvent {
   
 }
 
@@ -584,7 +584,7 @@ public class IrrigationSchedulableSetWeeklyScheduleRequest: ClientMessage, Arcus
   
 }
 
-public class IrrigationSchedulableSetWeeklyScheduleResponse: SessionEvent {
+@objcMembers public class IrrigationSchedulableSetWeeklyScheduleResponse: SessionEvent {
   
 }
 

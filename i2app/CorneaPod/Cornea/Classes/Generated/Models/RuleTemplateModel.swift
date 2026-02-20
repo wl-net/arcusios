@@ -21,7 +21,7 @@
 
 import Foundation
 
-public class RuleTemplateModel: Model, LegacyModelNotifier {
+@objcMembers public class RuleTemplateModel: Model, LegacyModelNotifier {
   // MARK: LegacyModel Methods
 
   public static func addressForId(_ modelId: String) -> String {

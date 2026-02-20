@@ -106,7 +106,7 @@ public class ProMonitoringServiceGetSettingsRequest: ClientMessage, ArcusClientR
   
 }
 
-public class ProMonitoringServiceGetSettingsResponse: SessionEvent {
+@objcMembers public class ProMonitoringServiceGetSettingsResponse: SessionEvent {
   
   
   /** The promonitoring settings for the given place. */
@@ -144,7 +144,7 @@ public class ProMonitoringServiceGetMetaDataRequest: ClientMessage, ArcusClientR
   
 }
 
-public class ProMonitoringServiceGetMetaDataResponse: SessionEvent {
+@objcMembers public class ProMonitoringServiceGetMetaDataResponse: SessionEvent {
   
   
   /** A list of known UCC caller id phone numbers */
@@ -204,7 +204,7 @@ public class ProMonitoringServiceCheckAvailabilityRequest: ClientMessage, ArcusC
   
 }
 
-public class ProMonitoringServiceCheckAvailabilityResponse: SessionEvent {
+@objcMembers public class ProMonitoringServiceCheckAvailabilityResponse: SessionEvent {
   
   
   /** The availability result */

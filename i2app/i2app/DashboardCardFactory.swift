@@ -356,7 +356,7 @@ class DashboardCardFactory {
 
       if viewModel.firstImage != nil {
         cell.firstPerson.isHidden = false
-        cell.firstPerson.setImage(viewModel.firstImage, for: UIControlState())
+        cell.firstPerson.setImage(viewModel.firstImage, for: UIControl.State())
         cell.firstImageContainerWidth.priority = DashboardConstants.constraintPriorityLow
       } else {
         cell.firstPerson.isHidden = true
@@ -365,7 +365,7 @@ class DashboardCardFactory {
 
       if viewModel.secondImage != nil {
         cell.secondPerson.isHidden = false
-        cell.secondPerson.setImage(viewModel.secondImage, for: UIControlState())
+        cell.secondPerson.setImage(viewModel.secondImage, for: UIControl.State())
         cell.secondImageContainerWidth.priority = DashboardConstants.constraintPriorityLow
       } else {
         cell.secondPerson.isHidden = true
@@ -516,10 +516,10 @@ class DashboardCardFactory {
       alpha = 0.80
     }
 
-    let upperTextAttributes: [String: AnyObject] = [
-      NSFontAttributeName: UIFont(name: "Avenir Next", size: upperTextSize)!,
-      NSForegroundColorAttributeName: UIColor(red: 255, green: 255, blue: 255, alpha: alpha),
-      NSBaselineOffsetAttributeName: upperTextOffset as AnyObject
+    let upperTextAttributes: [NSAttributedString.Key: Any] = [
+      .font: UIFont(name: "Avenir Next", size: upperTextSize)!,
+      .foregroundColor: UIColor(red: 255, green: 255, blue: 255, alpha: alpha),
+      .baselineOffset: upperTextOffset
     ]
 
     let mainText = NSMutableAttributedString(string: mainText)

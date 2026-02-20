@@ -23,12 +23,6 @@
 #import <i2app-Swift.h>
 #import "ContolsStyleSheet.h"
 
-@interface FontData()
-
-- (NSDictionary *)getFontDictionary;
-
-@end
-
 @implementation UIButton (StyleSheet)
 
 - (void)styleSet:(NSString *)text andFontData:(FontData *)fontdata {

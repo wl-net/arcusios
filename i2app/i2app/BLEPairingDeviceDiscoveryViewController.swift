@@ -217,7 +217,7 @@ class BLEPairingDeviceDiscoveryViewController: UIViewController,
       .disposed(by: backSubjectDisposeBag)
 
     bleClient.isBLEAvailable()
-      .shareReplay(1)
+      .share(replay: 1, scope: .whileConnected)
       .filter { available in
         return available == false
       }

@@ -25,7 +25,7 @@ import RxSwift
 
 // MARK: Legacy Support
 
-public class IpInfoCapabilityLegacy: NSObject, ArcusIpInfoCapability, ArcusPromiseConverter {
+@objcMembers public class IpInfoCapabilityLegacy: NSObject, ArcusIpInfoCapability, ArcusPromiseConverter {
   public var disposeBag: DisposeBag = DisposeBag()
   private static let capability: IpInfoCapabilityLegacy  = IpInfoCapabilityLegacy()
   

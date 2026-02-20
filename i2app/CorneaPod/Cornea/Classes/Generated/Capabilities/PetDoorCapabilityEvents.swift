@@ -97,7 +97,7 @@ public class PetDoorRemoveTokenRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class PetDoorRemoveTokenResponse: SessionEvent {
+@objcMembers public class PetDoorRemoveTokenResponse: SessionEvent {
   
   
   /** True or false, the key was removed. */

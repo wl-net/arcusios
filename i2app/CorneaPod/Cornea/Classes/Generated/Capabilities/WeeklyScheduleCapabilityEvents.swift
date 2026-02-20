@@ -124,7 +124,7 @@ public class WeeklyScheduleScheduleWeeklyCommandRequest: ClientMessage, ArcusCli
   
 }
 
-public class WeeklyScheduleScheduleWeeklyCommandResponse: SessionEvent {
+@objcMembers public class WeeklyScheduleScheduleWeeklyCommandResponse: SessionEvent {
   
   
   /** The id of the command that was created or modified. */
@@ -231,7 +231,7 @@ public class WeeklyScheduleUpdateWeeklyCommandRequest: ClientMessage, ArcusClien
   
 }
 
-public class WeeklyScheduleUpdateWeeklyCommandResponse: SessionEvent {
+@objcMembers public class WeeklyScheduleUpdateWeeklyCommandResponse: SessionEvent {
   
 }
 

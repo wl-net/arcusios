@@ -117,7 +117,7 @@ public class WiFiConnectRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class WiFiConnectResponse: SessionEvent {
+@objcMembers public class WiFiConnectResponse: SessionEvent {
   
   
   /** A status indicating status of the wireless connect */
@@ -168,7 +168,7 @@ public class WiFiDisconnectRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class WiFiDisconnectResponse: SessionEvent {
+@objcMembers public class WiFiDisconnectResponse: SessionEvent {
   
   
   /** A status indicating status of the wireless connect */

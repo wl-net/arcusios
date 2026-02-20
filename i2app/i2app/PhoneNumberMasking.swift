@@ -78,7 +78,7 @@ extension PhoneNumberMasking {
       let start = numericString.index(numericString.startIndex, offsetBy: index)
       let end = numericString.index(start, offsetBy: 3)
       let range = start..<end
-      let areaCode = numericString.substring(with: range)
+      let areaCode = String(numericString[range])
       formattedString.appendFormat("(%@) ", areaCode)
       index += 3
     }
@@ -88,7 +88,7 @@ extension PhoneNumberMasking {
       let start = numericString.index(numericString.startIndex, offsetBy: index)
       let end = numericString.index(start, offsetBy: 3)
       let range = start..<end
-      let prefix = numericString.substring(with: range)
+      let prefix = String(numericString[range])
 
       formattedString.appendFormat("%@-", prefix)
       index += 3
@@ -96,7 +96,7 @@ extension PhoneNumberMasking {
 
     // Format remaining number
     let start = numericString.index(numericString.startIndex, offsetBy: index)
-    let remainder = numericString.substring(from: start)
+    let remainder = String(numericString[start...])
     formattedString.append(remainder)
 
     return formattedString as String

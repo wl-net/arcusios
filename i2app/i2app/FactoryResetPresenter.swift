@@ -60,7 +60,7 @@ class FactoryResetPresenter: FactoryResetPresenterProtocol, ArcusPairingSubsyste
               self?.delegate?.onDisplayResetSteps(FactoryResetStepModel.fromSteps(response.getSteps()))
             }
           })
-          .addDisposableTo(disposeBag)
+          .disposed(by: disposeBag)
       } catch {
         delegate?.onFactoryResetError("An error occured requesting factory reset.")
       }

@@ -288,7 +288,6 @@ static char _aDisableAlert;
     [root.view addSubview:alertBar];
     
     // set alert bar position
-    [alertBar autoPinToTopLayoutGuideOfViewController:root withInset:top];
     [alertBar autoPinEdgeToSuperviewEdge:ALEdgeTop withInset:top];
     [alertBar autoPinEdgeToSuperviewEdge:ALEdgeLeft withInset:0.0f];
     [alertBar autoPinEdgeToSuperviewEdge:ALEdgeRight withInset:0.0f];

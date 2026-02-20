@@ -244,11 +244,11 @@ class AlarmStatusViewModelFactory {
   }
 
   private static func formatTimerText(_ seconds: Int) -> NSAttributedString {
-    let attributes: [String: AnyObject] = [
-      NSFontAttributeName: UIFont(name: "Avenir Next", size: 17)!,
-      NSForegroundColorAttributeName: UIColor(
+    let attributes: [NSAttributedString.Key: Any] = [
+      .font: UIFont(name: "Avenir Next", size: 17)!,
+      .foregroundColor: UIColor(
         red: 255, green: 255, blue: 255, alpha: 0.7),
-      NSBaselineOffsetAttributeName: 7.0 as AnyObject
+      .baselineOffset: 7.0
     ]
 
     let time = NSMutableAttributedString(string: "\(seconds)")
@@ -259,16 +259,16 @@ class AlarmStatusViewModelFactory {
   }
 
   private static func formatGrayedOutText(_ statusText: String) -> NSAttributedString {
-    let attributes: [String: AnyObject] = [
-      NSForegroundColorAttributeName: UIColor.lightGray.withAlphaComponent(0.60)
+    let attributes: [NSAttributedString.Key: Any] = [
+      .foregroundColor: UIColor.lightGray.withAlphaComponent(0.60)
     ]
 
     return NSAttributedString(string: statusText, attributes: attributes)
   }
 
   private static func formatReadyText(_ text: String) -> NSAttributedString {
-    let attributes: [String: AnyObject] = [
-      NSFontAttributeName: UIFont(name: "Avenir Next", size: 17)!
+    let attributes: [NSAttributedString.Key: Any] = [
+      .font: UIFont(name: "Avenir Next", size: 17)!
     ]
 
     let formattedText = NSAttributedString(string: text, attributes:attributes)
@@ -326,11 +326,11 @@ class AlarmStatusViewModelFactory {
     let stringComponents = statusText.components(separatedBy: "/")
 
     if stringComponents.count == 2 {
-      let attributes: [String: AnyObject] = [
-        NSFontAttributeName: UIFont(name: "Avenir Next", size: 14)!,
-        NSForegroundColorAttributeName: UIColor(
+      let attributes: [NSAttributedString.Key: Any] = [
+        .font: UIFont(name: "Avenir Next", size: 14)!,
+        .foregroundColor: UIColor(
           red: 255, green: 255, blue: 255, alpha: 0.7),
-        NSBaselineOffsetAttributeName: 7.0 as AnyObject
+        .baselineOffset: 7.0
       ]
 
       let mainText = NSMutableAttributedString(string: stringComponents[0])

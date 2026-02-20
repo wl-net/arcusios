@@ -58,7 +58,7 @@ static char _aControllerLoadingBackgroup;
     [backgroup setBackgroundColor:[UIColor blackColor]];
     [backgroup setAlpha:0.0f];
     [self.view addSubview:backgroup];
-    [backgroup autoPinToTopLayoutGuideOfViewController:self withInset:0];
+    [backgroup autoPinEdge:ALEdgeTop toEdge:ALEdgeTop ofView:self.view];
     [backgroup autoPinEdge:ALEdgeBottom toEdge:ALEdgeBottom ofView:self.view];
     [backgroup autoPinEdge:ALEdgeLeft toEdge:ALEdgeLeft ofView:self.view];
     [backgroup autoPinEdge:ALEdgeRight toEdge:ALEdgeRight ofView:self.view];

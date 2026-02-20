@@ -147,7 +147,7 @@ public class SessionServiceSetActivePlaceRequest: ClientMessage, ArcusClientRequ
   
 }
 
-public class SessionServiceSetActivePlaceResponse: SessionEvent {
+@objcMembers public class SessionServiceSetActivePlaceResponse: SessionEvent {
   
   
   /** The active place */
@@ -218,7 +218,7 @@ public class SessionServiceLogRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class SessionServiceLogResponse: SessionEvent {
+@objcMembers public class SessionServiceLogResponse: SessionEvent {
   
 }
 
@@ -272,7 +272,7 @@ public class SessionServiceTagRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class SessionServiceTagResponse: SessionEvent {
+@objcMembers public class SessionServiceTagResponse: SessionEvent {
   
 }
 
@@ -305,7 +305,7 @@ public class SessionServiceListAvailablePlacesRequest: ClientMessage, ArcusClien
   
 }
 
-public class SessionServiceListAvailablePlacesResponse: SessionEvent {
+@objcMembers public class SessionServiceListAvailablePlacesResponse: SessionEvent {
   
   
   /** The places the currently logged in user has access */
@@ -343,7 +343,7 @@ public class SessionServiceGetPreferencesRequest: ClientMessage, ArcusClientRequ
   
 }
 
-public class SessionServiceGetPreferencesResponse: SessionEvent {
+@objcMembers public class SessionServiceGetPreferencesResponse: SessionEvent {
   
   
   /** Preferences for the the currently logged in user at their active place */
@@ -395,7 +395,7 @@ public class SessionServiceSetPreferencesRequest: ClientMessage, ArcusClientRequ
   
 }
 
-public class SessionServiceSetPreferencesResponse: SessionEvent {
+@objcMembers public class SessionServiceSetPreferencesResponse: SessionEvent {
   
 }
 
@@ -442,7 +442,7 @@ public class SessionServiceResetPreferenceRequest: ClientMessage, ArcusClientReq
   
 }
 
-public class SessionServiceResetPreferenceResponse: SessionEvent {
+@objcMembers public class SessionServiceResetPreferenceResponse: SessionEvent {
   
 }
 
@@ -502,7 +502,7 @@ public class SessionServiceLockDeviceRequest: ClientMessage, ArcusClientRequest 
   
 }
 
-public class SessionServiceLockDeviceResponse: SessionEvent {
+@objcMembers public class SessionServiceLockDeviceResponse: SessionEvent {
   
 }
 

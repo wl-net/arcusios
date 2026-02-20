@@ -127,7 +127,7 @@ public class HubSercommGetCameraPasswordRequest: ClientMessage, ArcusClientReque
   
 }
 
-public class HubSercommGetCameraPasswordResponse: SessionEvent {
+@objcMembers public class HubSercommGetCameraPasswordResponse: SessionEvent {
   
   
   /** A status indicating status of the method */
@@ -191,7 +191,7 @@ public class HubSercommPairRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubSercommPairResponse: SessionEvent {
+@objcMembers public class HubSercommPairResponse: SessionEvent {
   
   
   /** A status indicating status of the pairing */
@@ -255,7 +255,7 @@ public class HubSercommResetRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubSercommResetResponse: SessionEvent {
+@objcMembers public class HubSercommResetResponse: SessionEvent {
   
   
   /** A status indicating status of the reset */
@@ -319,7 +319,7 @@ public class HubSercommRebootRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubSercommRebootResponse: SessionEvent {
+@objcMembers public class HubSercommRebootResponse: SessionEvent {
   
   
   /** A status indicating status of the reboot */
@@ -391,7 +391,7 @@ public class HubSercommConfigRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubSercommConfigResponse: SessionEvent {
+@objcMembers public class HubSercommConfigResponse: SessionEvent {
   
   
   /** A status indicating status of the configuration */
@@ -463,7 +463,7 @@ public class HubSercommUpgradeRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubSercommUpgradeResponse: SessionEvent {
+@objcMembers public class HubSercommUpgradeResponse: SessionEvent {
   
   
   /** A status indicating status of the upgrade */
@@ -527,7 +527,7 @@ public class HubSercommGetStateRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubSercommGetStateResponse: SessionEvent {
+@objcMembers public class HubSercommGetStateResponse: SessionEvent {
   
   
   /** A status indicating status of the method */
@@ -609,7 +609,7 @@ public class HubSercommGetVersionRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubSercommGetVersionResponse: SessionEvent {
+@objcMembers public class HubSercommGetVersionResponse: SessionEvent {
   
   
   /** A status indicating status of the method */
@@ -673,7 +673,7 @@ public class HubSercommGetDayNightRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubSercommGetDayNightResponse: SessionEvent {
+@objcMembers public class HubSercommGetDayNightResponse: SessionEvent {
   
   
   /** A status indicating status of the method */
@@ -746,7 +746,7 @@ public class HubSercommGetIPAddressRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubSercommGetIPAddressResponse: SessionEvent {
+@objcMembers public class HubSercommGetIPAddressResponse: SessionEvent {
   
   
   /** A status indicating status of the method */
@@ -810,7 +810,7 @@ public class HubSercommGetModelRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubSercommGetModelResponse: SessionEvent {
+@objcMembers public class HubSercommGetModelResponse: SessionEvent {
   
   
   /** A status indicating status of the method */
@@ -882,7 +882,7 @@ public class HubSercommGetInfoRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubSercommGetInfoResponse: SessionEvent {
+@objcMembers public class HubSercommGetInfoResponse: SessionEvent {
   
   
   /** A status indicating status of the method */
@@ -946,7 +946,7 @@ public class HubSercommGetAttrsRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubSercommGetAttrsResponse: SessionEvent {
+@objcMembers public class HubSercommGetAttrsResponse: SessionEvent {
   
   
   /** A status indicating status of the method */
@@ -1034,7 +1034,7 @@ public class HubSercommMotionDetectStartRequest: ClientMessage, ArcusClientReque
   
 }
 
-public class HubSercommMotionDetectStartResponse: SessionEvent {
+@objcMembers public class HubSercommMotionDetectStartResponse: SessionEvent {
   
   
   /** A status indicating status of the method */
@@ -1094,7 +1094,7 @@ public class HubSercommMotionDetectStopRequest: ClientMessage, ArcusClientReques
   
 }
 
-public class HubSercommMotionDetectStopResponse: SessionEvent {
+@objcMembers public class HubSercommMotionDetectStopResponse: SessionEvent {
   
   
   /** A status indicating status of the method */
@@ -1246,7 +1246,7 @@ public class HubSercommVideoStreamStartRequest: ClientMessage, ArcusClientReques
   
 }
 
-public class HubSercommVideoStreamStartResponse: SessionEvent {
+@objcMembers public class HubSercommVideoStreamStartResponse: SessionEvent {
   
   
   /** A status indicating status of the method */
@@ -1306,7 +1306,7 @@ public class HubSercommVideoStreamStopRequest: ClientMessage, ArcusClientRequest
   
 }
 
-public class HubSercommVideoStreamStopResponse: SessionEvent {
+@objcMembers public class HubSercommVideoStreamStopResponse: SessionEvent {
   
   
   /** A status indicating status of the method */
@@ -1370,7 +1370,7 @@ public class HubSercommWifiScanStartRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubSercommWifiScanStartResponse: SessionEvent {
+@objcMembers public class HubSercommWifiScanStartResponse: SessionEvent {
   
   
   /** A status indicating status of the method */
@@ -1430,7 +1430,7 @@ public class HubSercommWifiScanEndRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubSercommWifiScanEndResponse: SessionEvent {
+@objcMembers public class HubSercommWifiScanEndResponse: SessionEvent {
   
   
   /** A status indicating status of the method */
@@ -1518,7 +1518,7 @@ public class HubSercommWifiConnectRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubSercommWifiConnectResponse: SessionEvent {
+@objcMembers public class HubSercommWifiConnectResponse: SessionEvent {
   
   
   /** A status indicating status of the method */
@@ -1578,7 +1578,7 @@ public class HubSercommWifiDisconnectRequest: ClientMessage, ArcusClientRequest 
   
 }
 
-public class HubSercommWifiDisconnectResponse: SessionEvent {
+@objcMembers public class HubSercommWifiDisconnectResponse: SessionEvent {
   
   
   /** A status indicating status of the disconnect */
@@ -1642,7 +1642,7 @@ public class HubSercommWifiGetAttrsRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubSercommWifiGetAttrsResponse: SessionEvent {
+@objcMembers public class HubSercommWifiGetAttrsResponse: SessionEvent {
   
   
   /** A status indicating status of the method */
@@ -1706,7 +1706,7 @@ public class HubSercommGetCustomAttrsRequest: ClientMessage, ArcusClientRequest 
   
 }
 
-public class HubSercommGetCustomAttrsResponse: SessionEvent {
+@objcMembers public class HubSercommGetCustomAttrsResponse: SessionEvent {
   
   
   /** A status indicating status of the method */
@@ -1833,7 +1833,7 @@ public class HubSercommSetCustomAttrsRequest: ClientMessage, ArcusClientRequest 
   
 }
 
-public class HubSercommSetCustomAttrsResponse: SessionEvent {
+@objcMembers public class HubSercommSetCustomAttrsResponse: SessionEvent {
   
   
   /** A status indicating status of the method */
@@ -1893,7 +1893,7 @@ public class HubSercommPurgeCameraRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubSercommPurgeCameraResponse: SessionEvent {
+@objcMembers public class HubSercommPurgeCameraResponse: SessionEvent {
   
   
   /** A status indicating status of the method */
@@ -1957,7 +1957,7 @@ public class HubSercommPtzGetAttrsRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubSercommPtzGetAttrsResponse: SessionEvent {
+@objcMembers public class HubSercommPtzGetAttrsResponse: SessionEvent {
   
   
   /** A status indicating status of the method */
@@ -2021,7 +2021,7 @@ public class HubSercommPtzGotoHomeRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubSercommPtzGotoHomeResponse: SessionEvent {
+@objcMembers public class HubSercommPtzGotoHomeResponse: SessionEvent {
   
   
   /** A status indicating status of the method */
@@ -2109,7 +2109,7 @@ public class HubSercommPtzGotoAbsoluteRequest: ClientMessage, ArcusClientRequest
   
 }
 
-public class HubSercommPtzGotoAbsoluteResponse: SessionEvent {
+@objcMembers public class HubSercommPtzGotoAbsoluteResponse: SessionEvent {
   
   
   /** A status indicating status of the method */
@@ -2197,7 +2197,7 @@ public class HubSercommPtzGotoRelativeRequest: ClientMessage, ArcusClientRequest
   
 }
 
-public class HubSercommPtzGotoRelativeResponse: SessionEvent {
+@objcMembers public class HubSercommPtzGotoRelativeResponse: SessionEvent {
   
   
   /** A status indicating status of the method */

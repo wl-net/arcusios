@@ -80,7 +80,7 @@ public class MockAlarmIncidentContactedRequest: ClientMessage, ArcusClientReques
   
 }
 
-public class MockAlarmIncidentContactedResponse: SessionEvent {
+@objcMembers public class MockAlarmIncidentContactedResponse: SessionEvent {
   
 }
 
@@ -127,7 +127,7 @@ public class MockAlarmIncidentDispatchCancelledRequest: ClientMessage, ArcusClie
   
 }
 
-public class MockAlarmIncidentDispatchCancelledResponse: SessionEvent {
+@objcMembers public class MockAlarmIncidentDispatchCancelledResponse: SessionEvent {
   
 }
 
@@ -180,7 +180,7 @@ public class MockAlarmIncidentDispatchAcceptedRequest: ClientMessage, ArcusClien
   
 }
 
-public class MockAlarmIncidentDispatchAcceptedResponse: SessionEvent {
+@objcMembers public class MockAlarmIncidentDispatchAcceptedResponse: SessionEvent {
   
 }
 
@@ -233,7 +233,7 @@ public class MockAlarmIncidentDispatchRefusedRequest: ClientMessage, ArcusClient
   
 }
 
-public class MockAlarmIncidentDispatchRefusedResponse: SessionEvent {
+@objcMembers public class MockAlarmIncidentDispatchRefusedResponse: SessionEvent {
   
 }
 

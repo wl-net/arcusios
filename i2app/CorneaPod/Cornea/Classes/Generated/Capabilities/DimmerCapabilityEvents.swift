@@ -87,7 +87,7 @@ public class DimmerRampBrightnessRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class DimmerRampBrightnessResponse: SessionEvent {
+@objcMembers public class DimmerRampBrightnessResponse: SessionEvent {
   
 }
 
@@ -134,7 +134,7 @@ public class DimmerIncrementBrightnessRequest: ClientMessage, ArcusClientRequest
   
 }
 
-public class DimmerIncrementBrightnessResponse: SessionEvent {
+@objcMembers public class DimmerIncrementBrightnessResponse: SessionEvent {
   
 }
 
@@ -181,7 +181,7 @@ public class DimmerDecrementBrightnessRequest: ClientMessage, ArcusClientRequest
   
 }
 
-public class DimmerDecrementBrightnessResponse: SessionEvent {
+@objcMembers public class DimmerDecrementBrightnessResponse: SessionEvent {
   
 }
 

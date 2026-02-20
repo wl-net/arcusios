@@ -24,44 +24,45 @@ import CoreBluetooth
 import RxSwift
 import RxCocoa
 
-public class RxCBCentralManagerDelegateProxy: DelegateProxy, CBCentralManagerDelegate, DelegateProxyType {
-  public weak fileprivate(set) var central: CBCentralManager?
+public class RxCBCentralManagerDelegateProxy
+  : DelegateProxy<CBCentralManager, CBCentralManagerDelegate>
+  , DelegateProxyType
+  , CBCentralManagerDelegate {
+
+  public weak private(set) var central: CBCentralManager?
 
   internal var stateBehaviorSubject: BehaviorSubject<CBManagerState>!
 
   // MARK: - Initialization
 
-  public required init(parentObject: AnyObject) {
-    self.central = parentObject as? CBCentralManager
-    self.stateBehaviorSubject = BehaviorSubject<CBManagerState>(value: central?.state ?? .unknown)
-    super.init(parentObject: parentObject)
+  public init(centralManager: CBCentralManager) {
+    self.central = centralManager
+    self.stateBehaviorSubject = BehaviorSubject<CBManagerState>(value: centralManager.state)
+    super.init(parentObject: centralManager, delegateProxy: RxCBCentralManagerDelegateProxy.self)
   }
 
   deinit {
     stateBehaviorSubject.onCompleted()
   }
 
-  // MARK: - Delegate Methods
+  // MARK: - DelegateProxyType
+
+  public static func registerKnownImplementations() {
+    self.register { RxCBCentralManagerDelegateProxy(centralManager: $0) }
+  }
+
+  public static func currentDelegate(for object: CBCentralManager) -> CBCentralManagerDelegate? {
+    return object.delegate
+  }
+
+  public static func setCurrentDelegate(_ delegate: CBCentralManagerDelegate?, to object: CBCentralManager) {
+    object.delegate = delegate
+  }
+
+  // MARK: - CBCentralManagerDelegate
 
   public func centralManagerDidUpdateState(_ central: CBCentralManager) {
     self.stateBehaviorSubject?.onNext(central.state)
     self._forwardToDelegate?.centralManagerDidUpdateState(central)
-  }
-
-  // MARK: - Delegate Proxy
-
-  public override class func createProxyForObject(_ object: AnyObject) -> AnyObject {
-    guard let central: CBCentralManager = object as? CBCentralManager else { fatalError() }
-    return central.rxDelegateProxy()
-  }
-
-  public static func setCurrentDelegate(_ delegate: AnyObject?, toObject object: AnyObject) {
-    guard let central: CBCentralManager = object as? CBCentralManager else { fatalError() }
-    central.delegate = delegate as? CBCentralManagerDelegate
-  }
-
-  public static func currentDelegateFor(_ object: AnyObject) -> AnyObject? {
-    guard let central: CBCentralManager = object as? CBCentralManager else { fatalError() }
-    return central.delegate
   }
 }

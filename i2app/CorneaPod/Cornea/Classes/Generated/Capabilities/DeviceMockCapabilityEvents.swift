@@ -78,7 +78,7 @@ public class DeviceMockSetAttributesRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class DeviceMockSetAttributesResponse: SessionEvent {
+@objcMembers public class DeviceMockSetAttributesResponse: SessionEvent {
   
 }
 
@@ -112,7 +112,7 @@ public class DeviceMockConnectRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class DeviceMockConnectResponse: SessionEvent {
+@objcMembers public class DeviceMockConnectResponse: SessionEvent {
   
 }
 
@@ -146,7 +146,7 @@ public class DeviceMockDisconnectRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class DeviceMockDisconnectResponse: SessionEvent {
+@objcMembers public class DeviceMockDisconnectResponse: SessionEvent {
   
 }
 

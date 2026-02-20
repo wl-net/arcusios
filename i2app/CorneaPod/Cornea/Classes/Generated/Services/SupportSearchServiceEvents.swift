@@ -87,7 +87,7 @@ public class SupportSearchServiceSupportMainSearchRequest: ClientMessage, ArcusC
   
 }
 
-public class SupportSearchServiceSupportMainSearchResponse: SessionEvent {
+@objcMembers public class SupportSearchServiceSupportMainSearchResponse: SessionEvent {
   
 }
 

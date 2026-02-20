@@ -68,7 +68,7 @@ class DDBugfenderLogger2: DDAbstractLogger {
 
   }
 
-  override public var loggerName: String {
-    return "com.bugfender.cocoalumberjack"
+  override public var loggerName: DDLoggerName {
+    return DDLoggerName("com.bugfender.cocoalumberjack")
   }
 }

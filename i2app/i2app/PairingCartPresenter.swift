@@ -339,7 +339,7 @@ class PairingCartPresenter: ArcusPairingSubsystemCapability,
             self?.setViewState(self?.troubleshootingTipsView(withSteps: steps) ?? PairingCartSectionViewModel([]))
           }
         })
-        .addDisposableTo(disposeBag)
+        .disposed(by: disposeBag)
     }
   }
 
@@ -362,7 +362,7 @@ class PairingCartPresenter: ArcusPairingSubsystemCapability,
           self?.delegate?.onSearchTimeout(currentPairDevs.isEmpty ? .timeoutNoDevices : .timeoutWithDevices)
         }
       })
-    timeoutObservable?.addDisposableTo(disposeBag)
+    timeoutObservable?.disposed(by: disposeBag)
   }
   
   private func monitorForSearchIdleState() {
@@ -377,7 +377,7 @@ class PairingCartPresenter: ArcusPairingSubsystemCapability,
         }
         strongSelf.displayTroubleshootingTips(pairingSubsystem)
       })
-      .addDisposableTo(disposeBag)
+      .disposed(by: disposeBag)
 
     pairingSubsystemProvider?.modelObservable
       .observeOn(MainScheduler.asyncInstance)
@@ -391,7 +391,7 @@ class PairingCartPresenter: ArcusPairingSubsystemCapability,
         }
         strongSelf.displayTroubleshootingTips(pairingSubsystem)
       })
-      .addDisposableTo(disposeBag)
+      .disposed(by: disposeBag)
   }
 
   private func monitorForPairDevChanges() {
@@ -499,7 +499,7 @@ class PairingCartPresenter: ArcusPairingSubsystemCapability,
           self?.displayError("Platform rejected request to search.")
         }
       })
-      .addDisposableTo(disposeBag)
+      .disposed(by: disposeBag)
   }
   
   private func setViewState(_ model: PairingCartSectionViewModel) {

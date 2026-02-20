@@ -71,8 +71,8 @@ open class SkyFloatingLabelTextField: UITextField {
       let font = self.placeholderFont ?? self.font {
       self.attributedPlaceholder =
         NSAttributedString(string: placeholder,
-                           attributes: [NSForegroundColorAttributeName: placeholderColor,
-                                        NSFontAttributeName: font])
+                           attributes: [NSAttributedString.Key.foregroundColor: placeholderColor,
+                                        NSAttributedString.Key.font: font])
     }
   }
 
@@ -276,7 +276,7 @@ open class SkyFloatingLabelTextField: UITextField {
   /**
    Invoked when the editing state of the textfield changes. Override to respond to this change.
    */
-  open func editingChanged() {
+  @objc open func editingChanged() {
     updateControl(true)
     updateTitleLabel(true)
   }
@@ -448,7 +448,7 @@ open class SkyFloatingLabelTextField: UITextField {
       self.titleLabel.frame = frame
     }
     if animated {
-      let animationOptions: UIViewAnimationOptions = .curveEaseOut;
+      let animationOptions: UIView.AnimationOptions = .curveEaseOut
       var duration = titleFadeOutDuration
       if self.isTitleVisible() {
         duration = titleFadeInDuration

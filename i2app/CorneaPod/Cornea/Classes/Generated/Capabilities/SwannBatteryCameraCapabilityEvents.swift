@@ -99,7 +99,7 @@ public class SwannBatteryCameraKeepAwakeRequest: ClientMessage, ArcusClientReque
   
 }
 
-public class SwannBatteryCameraKeepAwakeResponse: SessionEvent {
+@objcMembers public class SwannBatteryCameraKeepAwakeResponse: SessionEvent {
   
 }
 

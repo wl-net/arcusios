@@ -110,7 +110,7 @@ public class CareSubsystemPanicRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class CareSubsystemPanicResponse: SessionEvent {
+@objcMembers public class CareSubsystemPanicResponse: SessionEvent {
   
 }
 
@@ -144,7 +144,7 @@ public class CareSubsystemAcknowledgeRequest: ClientMessage, ArcusClientRequest 
   
 }
 
-public class CareSubsystemAcknowledgeResponse: SessionEvent {
+@objcMembers public class CareSubsystemAcknowledgeResponse: SessionEvent {
   
 }
 
@@ -178,7 +178,7 @@ public class CareSubsystemClearRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class CareSubsystemClearResponse: SessionEvent {
+@objcMembers public class CareSubsystemClearResponse: SessionEvent {
   
 }
 
@@ -251,7 +251,7 @@ public class CareSubsystemListActivityRequest: ClientMessage, ArcusClientRequest
   
 }
 
-public class CareSubsystemListActivityResponse: SessionEvent {
+@objcMembers public class CareSubsystemListActivityResponse: SessionEvent {
   
   
   /**  */
@@ -319,7 +319,7 @@ public class CareSubsystemListDetailedActivityRequest: ClientMessage, ArcusClien
   
 }
 
-public class CareSubsystemListDetailedActivityResponse: SessionEvent {
+@objcMembers public class CareSubsystemListDetailedActivityResponse: SessionEvent {
   
   
   /** The token to use for getting the next page, if null there is no next page */
@@ -362,7 +362,7 @@ public class CareSubsystemListBehaviorsRequest: ClientMessage, ArcusClientReques
   
 }
 
-public class CareSubsystemListBehaviorsResponse: SessionEvent {
+@objcMembers public class CareSubsystemListBehaviorsResponse: SessionEvent {
   
   
   /**  */
@@ -401,7 +401,7 @@ public class CareSubsystemListBehaviorTemplatesRequest: ClientMessage, ArcusClie
   
 }
 
-public class CareSubsystemListBehaviorTemplatesResponse: SessionEvent {
+@objcMembers public class CareSubsystemListBehaviorTemplatesResponse: SessionEvent {
   
   
   /**  */
@@ -453,7 +453,7 @@ public class CareSubsystemAddBehaviorRequest: ClientMessage, ArcusClientRequest 
   
 }
 
-public class CareSubsystemAddBehaviorResponse: SessionEvent {
+@objcMembers public class CareSubsystemAddBehaviorResponse: SessionEvent {
   
   
   /**  */
@@ -505,7 +505,7 @@ public class CareSubsystemUpdateBehaviorRequest: ClientMessage, ArcusClientReque
   
 }
 
-public class CareSubsystemUpdateBehaviorResponse: SessionEvent {
+@objcMembers public class CareSubsystemUpdateBehaviorResponse: SessionEvent {
   
 }
 
@@ -552,7 +552,7 @@ public class CareSubsystemRemoveBehaviorRequest: ClientMessage, ArcusClientReque
   
 }
 
-public class CareSubsystemRemoveBehaviorResponse: SessionEvent {
+@objcMembers public class CareSubsystemRemoveBehaviorResponse: SessionEvent {
   
   
   /**  */

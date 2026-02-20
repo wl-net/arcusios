@@ -98,7 +98,7 @@ extension ArcusSettings {
   }
 }
 
-@objc public class ArcusSettingsHomeImageHelper: NSObject {
+@objcMembers public class ArcusSettingsHomeImageHelper: NSObject {
   public static func fetchHomeImage(_ placeId: String) -> UIImage? {
     return RxCornea.shared.settings?.fetchHomeImage(placeId)
   }

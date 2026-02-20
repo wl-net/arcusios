@@ -148,8 +148,8 @@ class ScleraBannerView: UIView, NibConfigurable {
     }
 
     mainText.linkTextAttributes = [
-      NSUnderlineStyleAttributeName: NSUnderlineStyle.styleSingle.rawValue,
-      NSFontAttributeName: font
+      .underlineStyle: NSUnderlineStyle.single.rawValue,
+      .font: font
     ]
   }
 

@@ -124,7 +124,7 @@ public class SecuritySubsystemPanicRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class SecuritySubsystemPanicResponse: SessionEvent {
+@objcMembers public class SecuritySubsystemPanicResponse: SessionEvent {
   
 }
 
@@ -171,7 +171,7 @@ public class SecuritySubsystemArmRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class SecuritySubsystemArmResponse: SessionEvent {
+@objcMembers public class SecuritySubsystemArmResponse: SessionEvent {
   
   
   /**  */
@@ -223,7 +223,7 @@ public class SecuritySubsystemArmBypassedRequest: ClientMessage, ArcusClientRequ
   
 }
 
-public class SecuritySubsystemArmBypassedResponse: SessionEvent {
+@objcMembers public class SecuritySubsystemArmBypassedResponse: SessionEvent {
   
   
   /**  */
@@ -262,7 +262,7 @@ public class SecuritySubsystemAcknowledgeRequest: ClientMessage, ArcusClientRequ
   
 }
 
-public class SecuritySubsystemAcknowledgeResponse: SessionEvent {
+@objcMembers public class SecuritySubsystemAcknowledgeResponse: SessionEvent {
   
 }
 
@@ -296,7 +296,7 @@ public class SecuritySubsystemDisarmRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class SecuritySubsystemDisarmResponse: SessionEvent {
+@objcMembers public class SecuritySubsystemDisarmResponse: SessionEvent {
   
 }
 

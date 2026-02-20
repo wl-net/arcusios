@@ -51,9 +51,9 @@ internal class HubV3PairingStepsPresenter: HubV3PairingStepsPresenterProtocol {
     step3.order = 3
     step3.info = "The Hub’s light ring will rotate purple during boot up. After you hear the welcome message, the Hub will start rotating blue."
     let attributedString = NSMutableAttributedString(string: "Light ring not rotating blue?\n")
-    let attributes0: [String : Any] = [
-      NSFontAttributeName: UIFont(name: "AvenirNext-Regular", size: 14)!,
-      NSUnderlineStyleAttributeName: NSUnderlineStyle.styleSingle.rawValue
+    let attributes0: [NSAttributedString.Key : Any] = [
+      NSAttributedString.Key.font: UIFont(name: "AvenirNext-Regular", size: 14)!,
+      NSAttributedString.Key.underlineStyle: NSUnderlineStyle.single.rawValue
     ]
 
     attributedString.addAttributes(attributes0, range: NSRange(location: 0, length: attributedString.length))

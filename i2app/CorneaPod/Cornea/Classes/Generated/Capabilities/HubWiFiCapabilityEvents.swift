@@ -126,7 +126,7 @@ public class HubWiFiWiFiConnectRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubWiFiWiFiConnectResponse: SessionEvent {
+@objcMembers public class HubWiFiWiFiConnectResponse: SessionEvent {
   
   
   /** A status indicating status of the wireless connect */
@@ -177,7 +177,7 @@ public class HubWiFiWiFiDisconnectRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubWiFiWiFiDisconnectResponse: SessionEvent {
+@objcMembers public class HubWiFiWiFiDisconnectResponse: SessionEvent {
   
   
   /** A status indicating status of the wireless connect */
@@ -241,7 +241,7 @@ public class HubWiFiWiFiStartScanRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubWiFiWiFiStartScanResponse: SessionEvent {
+@objcMembers public class HubWiFiWiFiStartScanResponse: SessionEvent {
   
 }
 
@@ -275,7 +275,7 @@ public class HubWiFiWiFiEndScanRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubWiFiWiFiEndScanResponse: SessionEvent {
+@objcMembers public class HubWiFiWiFiEndScanResponse: SessionEvent {
   
 }
 

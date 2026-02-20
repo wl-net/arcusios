@@ -31,7 +31,7 @@ import Cornea
   @objc optional func showNeedsConfiguration()
 }
 
-class CellularBackupPresenter: NSObject {
+@objcMembers class CellularBackupPresenter: NSObject {
   fileprivate weak var callback: CellularBackupCallback?
 
   fileprivate var subsystemController: SubsystemsController
@@ -73,8 +73,8 @@ class CellularBackupPresenter: NSObject {
     self.notificationCenter.removeObserver(self)
   }
 
-  func update(_ note: Notification?) {
-    DispatchQueue.main.async { [weak self] _ in
+  @objc func update(_ note: Notification?) {
+    DispatchQueue.main.async { [weak self] in
 
       if let state = self?.subsystemController.cellBackupSubsystemController?.state() {
         switch state {

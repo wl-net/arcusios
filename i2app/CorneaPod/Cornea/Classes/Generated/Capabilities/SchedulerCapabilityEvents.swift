@@ -79,7 +79,7 @@ public class SchedulerFireCommandRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class SchedulerFireCommandResponse: SessionEvent {
+@objcMembers public class SchedulerFireCommandResponse: SessionEvent {
   
 }
 
@@ -134,7 +134,7 @@ public class SchedulerAddWeeklyScheduleRequest: ClientMessage, ArcusClientReques
   
 }
 
-public class SchedulerAddWeeklyScheduleResponse: SessionEvent {
+@objcMembers public class SchedulerAddWeeklyScheduleResponse: SessionEvent {
   
 }
 
@@ -168,7 +168,7 @@ public class SchedulerDeleteRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class SchedulerDeleteResponse: SessionEvent {
+@objcMembers public class SchedulerDeleteResponse: SessionEvent {
   
 }
 

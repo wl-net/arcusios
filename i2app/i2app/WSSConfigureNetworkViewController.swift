@@ -191,7 +191,7 @@ class WSSConfigureNetworkViewController: UIViewController, WSSNetworkConfigurato
    */
   private func bindShowPasswordSwitch() {
     showKeySwitch.rx.value
-      .shareReplay(1)
+      .share(replay: 1, scope: .whileConnected)
       .map {
         !$0
       }
@@ -205,7 +205,7 @@ class WSSConfigureNetworkViewController: UIViewController, WSSNetworkConfigurato
   private func bindPagingEnabled() {
     if let delegate = customStepDelegate {
       config.isValid
-        .shareReplay(1)
+        .share(replay: 1, scope: .whileConnected)
         .bind(to: delegate.pagingEnabled)
         .disposed(by: disposeBag)
     }

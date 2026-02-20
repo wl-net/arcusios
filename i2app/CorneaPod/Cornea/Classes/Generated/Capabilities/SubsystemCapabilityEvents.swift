@@ -74,7 +74,7 @@ public class SubsystemActivateRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class SubsystemActivateResponse: SessionEvent {
+@objcMembers public class SubsystemActivateResponse: SessionEvent {
   
 }
 
@@ -108,7 +108,7 @@ public class SubsystemSuspendRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class SubsystemSuspendResponse: SessionEvent {
+@objcMembers public class SubsystemSuspendResponse: SessionEvent {
   
 }
 
@@ -142,7 +142,7 @@ public class SubsystemDeleteRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class SubsystemDeleteResponse: SessionEvent {
+@objcMembers public class SubsystemDeleteResponse: SessionEvent {
   
 }
 
@@ -205,7 +205,7 @@ public class SubsystemListHistoryEntriesRequest: ClientMessage, ArcusClientReque
   
 }
 
-public class SubsystemListHistoryEntriesResponse: SessionEvent {
+@objcMembers public class SubsystemListHistoryEntriesResponse: SessionEvent {
   
   
   /** The token to use for getting the next page, if null there is no next page */

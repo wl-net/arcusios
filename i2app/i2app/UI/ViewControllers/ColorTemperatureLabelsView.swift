@@ -63,11 +63,11 @@ import Cornea
 
     let attributedString: NSMutableAttributedString =
       NSMutableAttributedString(string: "\(temperatureValue)K",
-        attributes: [NSFontAttributeName: self.valueLabel.font])
+        attributes: [NSAttributedString.Key.font: self.valueLabel.font])
     attributedString
-      .setAttributes([NSFontAttributeName: ssFont,
-                      NSBaselineOffsetAttributeName: 5,
-                      NSForegroundColorAttributeName: self.valueLabel.textColor.withAlphaComponent(0.6)],
+      .setAttributes([NSAttributedString.Key.font: ssFont,
+                      NSAttributedString.Key.baselineOffset: 5,
+                      NSAttributedString.Key.foregroundColor: self.valueLabel.textColor.withAlphaComponent(0.6)],
                      range: NSRange(location:attributedString.length - 1,
                                     length:1))
 

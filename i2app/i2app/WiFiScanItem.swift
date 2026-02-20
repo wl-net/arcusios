@@ -120,7 +120,7 @@ extension WiFiScanItem: CustomDebugStringConvertible {
   }
 }
 
-class WifiScanItemHolder: NSObject {
+@objcMembers class WifiScanItemHolder: NSObject {
   static func imageForSignalStrength(_ signal: Double) -> UIImage {
     return WiFiScanItem.imageForSignalStrength(signal)
   }

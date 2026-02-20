@@ -74,7 +74,7 @@ public class Hub4gGetInfoRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class Hub4gGetInfoResponse: SessionEvent {
+@objcMembers public class Hub4gGetInfoResponse: SessionEvent {
   
   
   /** The 4G dongle information */
@@ -113,7 +113,7 @@ public class Hub4gResetStatisticsRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class Hub4gResetStatisticsResponse: SessionEvent {
+@objcMembers public class Hub4gResetStatisticsResponse: SessionEvent {
   
 }
 
@@ -147,7 +147,7 @@ public class Hub4gGetStatisticsRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class Hub4gGetStatisticsResponse: SessionEvent {
+@objcMembers public class Hub4gGetStatisticsResponse: SessionEvent {
   
   
   /** The sample */

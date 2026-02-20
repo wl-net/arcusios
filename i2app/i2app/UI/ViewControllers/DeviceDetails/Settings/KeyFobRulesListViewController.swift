@@ -41,7 +41,7 @@ class KeyFobRulesListViewController: UIViewController {
   var templateIds: [String]!
   var ruleTemplateNames: [String]!
 
-  class func create(_ device: DeviceModel) -> KeyFobRulesListViewController? {
+  @objc class func create(_ device: DeviceModel) -> KeyFobRulesListViewController? {
     let storyboard: UIStoryboard = UIStoryboard.init(name: "DeviceDetails", bundle: nil)
 
     guard let viewController = storyboard

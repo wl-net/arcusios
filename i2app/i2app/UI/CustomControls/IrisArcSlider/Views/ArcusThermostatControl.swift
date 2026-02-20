@@ -235,7 +235,7 @@ protocol ArcusThermostatControlDelegate: class {
 
   // MARK: Event Handling
 
-  func handlePlusButton(button: UIButton) {
+  @objc func handlePlusButton(button: UIButton) {
     guard viewModel.mode == .heat || viewModel.mode == .cool || viewModel.mode == .auto else {
       return
     }
@@ -258,7 +258,7 @@ protocol ArcusThermostatControlDelegate: class {
     configureView()
   }
 
-  func handleMinusButton(button: UIButton) {
+  @objc func handleMinusButton(button: UIButton) {
     guard viewModel.mode == .heat || viewModel.mode == .cool || viewModel.mode == .auto else {
       return
     }
@@ -277,12 +277,12 @@ protocol ArcusThermostatControlDelegate: class {
     configureView()
   }
 
-  func handleModeButton(button: UIButton) {
+  @objc func handleModeButton(button: UIButton) {
     delegate?.modeButtonPressed(self)
   }
 
-  func emitChangeEvent() {
-    sendActions(for: UIControlEvents.valueChanged)
+  @objc func emitChangeEvent() {
+    sendActions(for: UIControl.Event.valueChanged)
   }
 
   // MARK: Public Configuration Methods
@@ -476,7 +476,7 @@ protocol ArcusThermostatControlDelegate: class {
     let first = "\(viewModel.heatSetpoint)°"
     let second = "\(viewModel.coolSetpoint)°"
     let white = UIColor(red: 255, green: 255, blue: 255, alpha: 0.5)
-    let attributes: [String: AnyObject] = [ NSForegroundColorAttributeName: white]
+    let attributes: [NSAttributedString.Key: Any] = [.foregroundColor: white]
     let firstComponent: NSMutableAttributedString
     let secondComponent: NSMutableAttributedString
 

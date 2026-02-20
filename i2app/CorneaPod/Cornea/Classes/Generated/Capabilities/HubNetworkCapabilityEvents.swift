@@ -69,7 +69,7 @@ public class HubNetworkGetRoutingTableRequest: ClientMessage, ArcusClientRequest
   
 }
 
-public class HubNetworkGetRoutingTableResponse: SessionEvent {
+@objcMembers public class HubNetworkGetRoutingTableResponse: SessionEvent {
   
 }
 

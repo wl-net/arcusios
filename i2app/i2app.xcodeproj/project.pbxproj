@@ -182,8 +182,8 @@
 		3C17C7221F991A82003540BC /* LutronBridgeC2CViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C17C7211F991A82003540BC /* LutronBridgeC2CViewController.swift */; };
 		3C17C7241F991A98003540BC /* LutronBridgeC2CPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C17C7231F991A98003540BC /* LutronBridgeC2CPresenter.swift */; };
 		3C17C7261F991AAC003540BC /* LutronPairing.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 3C17C7251F991AAC003540BC /* LutronPairing.storyboard */; };
-		3C1DD5B61E53897A0007990A /* (null) in Sources */ = {isa = PBXBuildFile; };
-		3C1DD5B81E53899D0007990A /* (null) in Sources */ = {isa = PBXBuildFile; };
+		3C1DD5B61E53897A0007990A /* BuildFile in Sources */ = {isa = PBXBuildFile; };
+		3C1DD5B81E53899D0007990A /* BuildFile in Sources */ = {isa = PBXBuildFile; };
 		3C1DED49205FF76A007B2719 /* PlaceModel+Extension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C1DED48205FF769007B2719 /* PlaceModel+Extension.swift */; };
 		3C1DED4C205FF796007B2719 /* PersonModel+Extension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C1DED4B205FF795007B2719 /* PersonModel+Extension.swift */; };
 		3C1DED4F205FF7FE007B2719 /* RecordingModel+Extension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C1DED4E205FF7FD007B2719 /* RecordingModel+Extension.swift */; };
@@ -9940,6 +9940,7 @@
 				TargetAttributes = {
 					F230E3B11ACAEF8F005D953A = {
 						CreatedOnToolsVersion = 6.2;
+						DevelopmentTeam = 252W654QG5;
 						LastSwiftMigration = 0820;
 						ProvisioningStyle = Automatic;
 						SystemCapabilities = {
@@ -10177,8 +10178,7 @@
 				"${BUILT_PRODUCTS_DIR}/PromiseKit/PromiseKit.framework",
 				"${BUILT_PRODUCTS_DIR}/Proposer/Proposer.framework",
 				"${BUILT_PRODUCTS_DIR}/PureLayout/PureLayout.framework",
-				"${BUILT_PRODUCTS_DIR}/Reachability/Reachability.framework",
-				"${BUILT_PRODUCTS_DIR}/ReachabilitySwift/ReachabilitySwift.framework",
+				"${BUILT_PRODUCTS_DIR}/ReachabilitySwift/Reachability.framework",
 				"${BUILT_PRODUCTS_DIR}/RxCocoa/RxCocoa.framework",
 				"${BUILT_PRODUCTS_DIR}/RxDataSources/RxDataSources.framework",
 				"${BUILT_PRODUCTS_DIR}/RxReachability/RxReachability.framework",
@@ -10202,7 +10202,6 @@
 				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/Proposer.framework",
 				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/PureLayout.framework",
 				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/Reachability.framework",
-				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/ReachabilitySwift.framework",
 				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/RxCocoa.framework",
 				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/RxDataSources.framework",
 				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/RxReachability.framework",
@@ -10400,7 +10399,7 @@
 				C97216961CF879A60023FE18 /* PlacePeopleListViewController.swift in Sources */,
 				A0BBF3741C625C7E00149462 /* CareStatusViewController.m in Sources */,
 				C990976A1E54A73E00326AA0 /* ProMonPermitSettingsViewController.swift in Sources */,
-				3C1DD5B81E53899D0007990A /* (null) in Sources */,
+				3C1DD5B81E53899D0007990A /* BuildFile in Sources */,
 				7E7FFFBE1CDD05680087A518 /* PlaceListPresenter.swift in Sources */,
 				F27400551C4D8672003B1735 /* OrderedDictionary.m in Sources */,
 				F294F86C1AD31E5600B53C4B /* UIImage+ImageEffects.m in Sources */,
@@ -11105,7 +11104,7 @@
 				7EE7F6F11C246EC1004037DE /* ZWaveDeviceRemovedCell.m in Sources */,
 				695E0B1D1BA70E9B001D76BA /* PersonCallTreeViewController.m in Sources */,
 				14CA06F01D1DC9EC00C98399 /* CameraPremiumRequiredViewController.swift in Sources */,
-				3C1DD5B61E53897A0007990A /* (null) in Sources */,
+				3C1DD5B61E53897A0007990A /* BuildFile in Sources */,
 				3C1DED52205FF913007B2719 /* HubModel+Extension.swift in Sources */,
 				7E3D9C991E6A056700E74EBB /* WhatsNewInVersionTwo.swift in Sources */,
 				F24C07D31C89D98000446C20 /* WaterHeaterTemperatureViewController.m in Sources */,
@@ -12005,7 +12004,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
 				MTL_ENABLE_DEBUG_INFO = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
@@ -12038,8 +12037,8 @@
 				CLANG_WARN_SUSPICIOUS_MOVE = YES;
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				CODE_SIGN_IDENTITY = "iPhone Developer";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				CODE_SIGN_IDENTITY = "iPhone Distribution";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Distribution";
 				COPY_PHASE_STRIP = NO;
 				ENABLE_BITCODE = NO;
 				ENABLE_NS_ASSERTIONS = NO;
@@ -12053,7 +12052,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				SDKROOT = iphoneos;
 				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
@@ -12069,11 +12068,12 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_MODULE_DEBUGGING = NO;
-				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_ENTITLEMENTS = i2app/i2app.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Distribution";
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
 				CODE_SIGN_RESOURCE_RULES_PATH = "";
 				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = "";
+				DEVELOPMENT_TEAM = 252W654QG5;
 				ENABLE_BITCODE = YES;
 				FRAMEWORK_SEARCH_PATHS = (
 					"$(inherited)",
@@ -12086,16 +12086,17 @@
 				GCC_WARN_ABOUT_DEPRECATED_FUNCTIONS = YES;
 				GCC_WARN_INHIBIT_ALL_WARNINGS = NO;
 				INFOPLIST_FILE = i2app/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks $(CONFIGURATION_BUILD_DIR)";
 				OTHER_SWIFT_FLAGS = "$(inherited) -Onone -enable-bridging-pch -Xfrontend -debug-time-function-bodies -DEBUG";
-				PRODUCT_BUNDLE_IDENTIFIER = com.arcus.arcus;
+				PRODUCT_BUNDLE_IDENTIFIER = com.arcussmarthome.arcus;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE = "";
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				SWIFT_OBJC_BRIDGING_HEADER = "i2app/i2app-Bridging-Header.h";
 				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
-				SWIFT_VERSION = 3.0;
+				SWIFT_SWIFT3_OBJC_INFERENCE = On;
+				SWIFT_VERSION = 4.2;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
@@ -12107,11 +12108,12 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_MODULE_DEBUGGING = NO;
-				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_ENTITLEMENTS = i2app/i2app.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Distribution";
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
 				CODE_SIGN_RESOURCE_RULES_PATH = "";
 				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = "";
+				DEVELOPMENT_TEAM = 252W654QG5;
 				ENABLE_BITCODE = YES;
 				FRAMEWORK_SEARCH_PATHS = (
 					"$(inherited)",
@@ -12123,16 +12125,17 @@
 				GCC_WARN_ABOUT_DEPRECATED_FUNCTIONS = YES;
 				GCC_WARN_INHIBIT_ALL_WARNINGS = NO;
 				INFOPLIST_FILE = i2app/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks $(CONFIGURATION_BUILD_DIR)";
 				OTHER_SWIFT_FLAGS = "$(inherited)";
-				PRODUCT_BUNDLE_IDENTIFIER = com.arcus.arcus;
+				PRODUCT_BUNDLE_IDENTIFIER = com.arcussmarthome.arcus;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE = "";
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				SWIFT_OBJC_BRIDGING_HEADER = "i2app/i2app-Bridging-Header.h";
 				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
-				SWIFT_VERSION = 3.0;
+				SWIFT_SWIFT3_OBJC_INFERENCE = On;
+				SWIFT_VERSION = 4.2;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;

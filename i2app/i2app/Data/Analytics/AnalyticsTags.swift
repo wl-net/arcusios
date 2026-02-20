@@ -23,7 +23,7 @@
 import UIKit
 import Cornea
 
-class AnalyticsTags: NSObject {
+@objcMembers class AnalyticsTags: NSObject {
 
   // Tag Keys
   static let TargetAddressKey = "target.address"

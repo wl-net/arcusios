@@ -80,7 +80,7 @@ extension WaterHeaterCustomizationPresenter {
         self?.waterHeaterFetchData()
       })
     
-    disposable.addDisposableTo(disposeBag)
+    disposable.disposed(by: disposeBag)
   }
   
   func waterHeaterFetchData() {

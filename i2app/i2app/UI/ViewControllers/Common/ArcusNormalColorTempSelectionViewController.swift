@@ -67,7 +67,7 @@ fileprivate func > <T: Comparable>(lhs: T?, rhs: T?) -> Bool {
   @objc optional func didDismiss(_ sender: ArcusNormalColorTempSelectionViewController)
 }
 
-@objc class ArcusNormalColorTempSelectionViewController: UIViewController, ArcusColorSliderTarget {
+@objcMembers class ArcusNormalColorTempSelectionViewController: UIViewController, ArcusColorSliderTarget {
   @IBOutlet var doneButton: ArcusButton!
   @IBOutlet var colorButton: ArcusButton?
   @IBOutlet var temperatureButton: ArcusButton?

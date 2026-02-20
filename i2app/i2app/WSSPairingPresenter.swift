@@ -86,7 +86,7 @@ extension WSSPairingPresenter {
 
     return single
       .asObservable()
-      .retry(.delayed(maxCount: 3, time: 5.0), shouldRetry: { _ in
+      .retry(RepeatBehavior.delayed(maxCount: 3, time: 5.0), shouldRetry: { _ in
         // Retry maximum of 3 times with a 5 second delay between attempts.
         // Session will already delay 15 seconds before producing error.
         // So this should total 60 seconds of retry attempts on resume.
@@ -145,7 +145,7 @@ extension WSSPairingPresenter {
               }
               return
             }
-            single(.success())
+            single(.success(()))
         })
 
       return Disposables.create {
@@ -156,7 +156,7 @@ extension WSSPairingPresenter {
     // Retry Request to Register for 2 minutes.
     return single
       .asObservable()
-      .retry(.delayed(maxCount: 24, time: 5.0), shouldRetry: { error in
+      .retry(RepeatBehavior.delayed(maxCount: 24, time: 5.0), shouldRetry: { error in
         if let error = error as? ClientError {
           return error.code == "request.destination.notfound"
         }
@@ -173,7 +173,7 @@ extension WSSPairingPresenter {
         let pairingSubsystem = ps {
         let mode = self.getPairingSubsystemPairingMode(pairingSubsystem)
         if mode == PairingSubsystemPairingMode.idle {
-          single(.success())
+          single(.success(()))
         }
       }
 
@@ -185,7 +185,7 @@ extension WSSPairingPresenter {
         })
         .subscribe(
           onNext: { _ in
-            single(.success())
+            single(.success(()))
         })
 
       // Call Stop Pairing and complete after a delay (to ensure we always will complete)
@@ -196,7 +196,7 @@ extension WSSPairingPresenter {
           onNext: { [unowned self] subsystem in
             let mode = self.getPairingSubsystemPairingMode(subsystem)
             if mode == PairingSubsystemPairingMode.idle {
-              single(.success())
+              single(.success(()))
             } else {
               // swiftlint:disable:next force_try
               _ = try! self.requestPairingSubsystemStopSearching(subsystem)

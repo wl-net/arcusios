@@ -73,7 +73,7 @@ extension ArcusAccountCreationSubmissionPresenter {
 
           self?.loginUser(withUsername: submission.email, andPassword: submission.password)
       })
-      .addDisposableTo(disposeBag)
+      .disposed(by: disposeBag)
   }
 
   func attemptToSendVerificationEmail() {

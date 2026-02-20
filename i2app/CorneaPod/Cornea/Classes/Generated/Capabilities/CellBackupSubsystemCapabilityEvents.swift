@@ -96,7 +96,7 @@ public class CellBackupSubsystemBanRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class CellBackupSubsystemBanResponse: SessionEvent {
+@objcMembers public class CellBackupSubsystemBanResponse: SessionEvent {
   
 }
 
@@ -130,7 +130,7 @@ public class CellBackupSubsystemUnbanRequest: ClientMessage, ArcusClientRequest 
   
 }
 
-public class CellBackupSubsystemUnbanResponse: SessionEvent {
+@objcMembers public class CellBackupSubsystemUnbanResponse: SessionEvent {
   
 }
 

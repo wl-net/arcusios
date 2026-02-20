@@ -105,7 +105,7 @@ public class SupportCustomerSessionStartSessionRequest: ClientMessage, ArcusClie
   
 }
 
-public class SupportCustomerSessionStartSessionResponse: SessionEvent {
+@objcMembers public class SupportCustomerSessionStartSessionResponse: SessionEvent {
   
 }
 
@@ -160,7 +160,7 @@ public class SupportCustomerSessionFindActiveSessionRequest: ClientMessage, Arcu
   
 }
 
-public class SupportCustomerSessionFindActiveSessionResponse: SessionEvent {
+@objcMembers public class SupportCustomerSessionFindActiveSessionResponse: SessionEvent {
   
 }
 
@@ -207,7 +207,7 @@ public class SupportCustomerSessionListSessionsRequest: ClientMessage, ArcusClie
   
 }
 
-public class SupportCustomerSessionListSessionsResponse: SessionEvent {
+@objcMembers public class SupportCustomerSessionListSessionsResponse: SessionEvent {
   
 }
 
@@ -241,7 +241,7 @@ public class SupportCustomerSessionCloseSessionRequest: ClientMessage, ArcusClie
   
 }
 
-public class SupportCustomerSessionCloseSessionResponse: SessionEvent {
+@objcMembers public class SupportCustomerSessionCloseSessionResponse: SessionEvent {
   
 }
 

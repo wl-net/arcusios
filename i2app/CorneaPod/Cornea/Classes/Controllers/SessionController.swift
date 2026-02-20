@@ -87,7 +87,7 @@ public class SessionController: NSObject, _SessionController {
   
   // Duplicate implementation `_SessionController` in order to expose to ObjC
   
-  public static func listAvailablePlaces() -> PMKPromise {
+  @objc public static func listAvailablePlaces() -> PMKPromise {
     return SessionServiceLegacy.listAvailablePlaces()
       .swiftThenInBackground({ response in
         guard let response = response as? SessionServiceListAvailablePlacesResponse,

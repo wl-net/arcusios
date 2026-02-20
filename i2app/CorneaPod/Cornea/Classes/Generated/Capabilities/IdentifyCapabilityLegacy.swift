@@ -25,7 +25,7 @@ import RxSwift
 
 // MARK: Legacy Support
 
-public class IdentifyCapabilityLegacy: NSObject, ArcusIdentifyCapability, ArcusPromiseConverter {
+@objcMembers public class IdentifyCapabilityLegacy: NSObject, ArcusIdentifyCapability, ArcusPromiseConverter {
   public var disposeBag: DisposeBag = DisposeBag()
   private static let capability: IdentifyCapabilityLegacy  = IdentifyCapabilityLegacy()
   

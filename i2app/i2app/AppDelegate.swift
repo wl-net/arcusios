@@ -43,12 +43,12 @@ extension AppDelegate: UIApplicationDelegate {
     return ApplicationServiceEventPublisher.shared.eventObservable
   }
   
-  func application(_ application: UIApplication, shouldAllowExtensionPointIdentifier extensionPointIdentifier: UIApplicationExtensionPointIdentifier) -> Bool {
+  func application(_ application: UIApplication, shouldAllowExtensionPointIdentifier extensionPointIdentifier: UIApplication.ExtensionPointIdentifier) -> Bool {
     return false
   }
 
   func application(_ application: UIApplication,
-                   didFinishLaunchingWithOptions launchOptions: [UIApplicationLaunchOptionsKey: Any]?)
+                   didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?)
     -> Bool {
       // Create the initial window
       window = UIWindow(frame: UIScreen.main.bounds)
@@ -76,9 +76,9 @@ extension AppDelegate: UIApplicationDelegate {
       // Set up the application so that the audio emitted by a clip can be heard even if the device is in
       // silent mode.
       do {
-        try AVAudioSession.sharedInstance().setCategory(AVAudioSessionCategoryPlayback)
+        try AVAudioSession.sharedInstance().setCategory(AVAudioSession.Category.playback)
       } catch {
-        DDLogError("Application could not set AVAudioSession category to AVAudioSessionCategoryPlayback")
+        DDLogError("Application could not set AVAudioSession category to AVAudioSession.Category.playback")
       }
       
       return true

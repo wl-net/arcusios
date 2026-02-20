@@ -21,7 +21,7 @@
 
 import Foundation
 
-public class IcstMessageModel: Model, LegacyModelNotifier {
+@objcMembers public class IcstMessageModel: Model, LegacyModelNotifier {
   // MARK: LegacyModel Methods
 
   public static func addressForId(_ modelId: String) -> String {

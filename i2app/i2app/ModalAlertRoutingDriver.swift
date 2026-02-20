@@ -67,7 +67,7 @@ class ModalAlertRoutingDriver: ArcusRoutingDriver, AlertHandler {
       .subscribe(onNext: { [weak self] _ in
         self?.placeModelUpdated()
       })
-      .addDisposableTo(disposeBag)
+      .disposed(by: disposeBag)
   }
 
   deinit {

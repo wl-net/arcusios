@@ -79,7 +79,7 @@ public class I18NServiceLoadLocalizedStringsRequest: ClientMessage, ArcusClientR
   
 }
 
-public class I18NServiceLoadLocalizedStringsResponse: SessionEvent {
+@objcMembers public class I18NServiceLoadLocalizedStringsResponse: SessionEvent {
   
   
   /** A map of all the localized strings in the given locale where they key is prefixed with the &#x27;bundleName:&#x27; */

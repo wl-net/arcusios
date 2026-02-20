@@ -23,7 +23,7 @@
 import Foundation
 import Cornea
 
-class ZWaveToolsViewController: UIViewController, UITableViewDataSource, UITableViewDelegate {
+@objcMembers class ZWaveToolsViewController: UIViewController, UITableViewDataSource, UITableViewDelegate {
 
   @IBOutlet weak var tableView: UITableView!
 
@@ -100,9 +100,9 @@ class ZWaveToolsViewController: UIViewController, UITableViewDataSource, UITable
       cell?.backgroundColor = UIColor.clear
       cell?.textLabel?.attributedText =
         NSAttributedString(string:  "REMOVE Z-WAVE DEVICES",
-                           attributes: [NSFontAttributeName: UIFont(name: "AvenirNext-DemiBold",
+                           attributes: [NSAttributedString.Key.font: UIFont(name: "AvenirNext-DemiBold",
                                                                     size: 11.0)!,
-                                       NSKernAttributeName: 2.0])
+                                       NSAttributedString.Key.kern: 2.0])
       cell?.accessoryView = UIImageView(image: UIImage(named: "ChevronWhite"))
 
       return cell!
@@ -118,18 +118,18 @@ class ZWaveToolsViewController: UIViewController, UITableViewDataSource, UITable
       cell?.backgroundColor = UIColor.clear
       cell?.textLabel?.attributedText =
         NSAttributedString(string:  "REBUILD Z-WAVE NETWORK",
-                           attributes: [NSFontAttributeName: UIFont(name: "AvenirNext-DemiBold",
+                           attributes: [NSAttributedString.Key.font: UIFont(name: "AvenirNext-DemiBold",
                                                                     size: 11.0)!,
-                                        NSKernAttributeName: 2.0])
+                                        NSAttributedString.Key.kern: 2.0])
 
       if let progress = rebuildProgress {
         cell?.detailTextLabel?.attributedText =
           NSAttributedString(string:  "Rebuild in progress... \(progress)%",
-            attributes: [ NSFontAttributeName: UIFont(name: "AvenirNext-MediumItalic", size: 10.0)!])
+            attributes: [NSAttributedString.Key.font: UIFont(name: "AvenirNext-MediumItalic", size: 10.0)!])
       } else {
         cell?.detailTextLabel?.attributedText =
           NSAttributedString(string:  "Rebuild in progress... 0%",
-            attributes: [ NSFontAttributeName: UIFont(name: "AvenirNext-MediumItalic", size: 10.0)!])
+            attributes: [NSAttributedString.Key.font: UIFont(name: "AvenirNext-MediumItalic", size: 10.0)!])
 
       }
       cell?.accessoryView = UIImageView(image: UIImage(named: "ChevronWhite"))
@@ -167,7 +167,7 @@ class ZWaveToolsViewController: UIViewController, UITableViewDataSource, UITable
     self.navigationController?.pushViewController(nextViewController!, animated: true)
   }
 
-  open func onHealPercentChanged (_ notification: Notification) {
+  @objc open func onHealPercentChanged (_ notification: Notification) {
     DispatchQueue.main.async(execute: {
       self.tableView.reloadData()
     })

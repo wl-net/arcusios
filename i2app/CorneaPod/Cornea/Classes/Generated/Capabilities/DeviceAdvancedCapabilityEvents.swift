@@ -103,7 +103,7 @@ public class DeviceAdvancedUpgradeDriverRequest: ClientMessage, ArcusClientReque
   
 }
 
-public class DeviceAdvancedUpgradeDriverResponse: SessionEvent {
+@objcMembers public class DeviceAdvancedUpgradeDriverResponse: SessionEvent {
   
   
   /** The name of the driver after the platform has determined the new driver if any. */
@@ -150,7 +150,7 @@ public class DeviceAdvancedGetReflexesRequest: ClientMessage, ArcusClientRequest
   
 }
 
-public class DeviceAdvancedGetReflexesResponse: SessionEvent {
+@objcMembers public class DeviceAdvancedGetReflexesResponse: SessionEvent {
   
   
   /** The JSON representation of the device&#x27;s reflexes. */
@@ -189,7 +189,7 @@ public class DeviceAdvancedReconfigureRequest: ClientMessage, ArcusClientRequest
   
 }
 
-public class DeviceAdvancedReconfigureResponse: SessionEvent {
+@objcMembers public class DeviceAdvancedReconfigureResponse: SessionEvent {
   
 }
 

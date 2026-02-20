@@ -83,7 +83,7 @@ extension MultiButtonCustomizationPresenter {
         self?.multiButtonCustomizationFetchData()
       })
     
-    disposable.addDisposableTo(disposeBag)
+    disposable.disposed(by: disposeBag)
   }
   
   func multiButtonCustomizationFetchData() {

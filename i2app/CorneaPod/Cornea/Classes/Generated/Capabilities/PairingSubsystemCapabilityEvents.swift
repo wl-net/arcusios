@@ -263,7 +263,7 @@ public class PairingSubsystemListPairingDevicesRequest: ClientMessage, ArcusClie
   
 }
 
-public class PairingSubsystemListPairingDevicesResponse: SessionEvent {
+@objcMembers public class PairingSubsystemListPairingDevicesResponse: SessionEvent {
   
   
   /** The full object model for the pairingDevices. */
@@ -324,7 +324,7 @@ public class PairingSubsystemStartPairingRequest: ClientMessage, ArcusClientRequ
   
 }
 
-public class PairingSubsystemStartPairingResponse: SessionEvent {
+@objcMembers public class PairingSubsystemStartPairingResponse: SessionEvent {
   
   
   /** The pairing mode. */
@@ -414,7 +414,7 @@ public class PairingSubsystemSearchRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class PairingSubsystemSearchResponse: SessionEvent {
+@objcMembers public class PairingSubsystemSearchResponse: SessionEvent {
   
   
   /** The pairing mode. */
@@ -463,7 +463,7 @@ public class PairingSubsystemListHelpStepsRequest: ClientMessage, ArcusClientReq
   
 }
 
-public class PairingSubsystemListHelpStepsResponse: SessionEvent {
+@objcMembers public class PairingSubsystemListHelpStepsResponse: SessionEvent {
   
   
   /** The pairing steps for pairing the given type of device. */
@@ -502,7 +502,7 @@ public class PairingSubsystemDismissAllRequest: ClientMessage, ArcusClientReques
   
 }
 
-public class PairingSubsystemDismissAllResponse: SessionEvent {
+@objcMembers public class PairingSubsystemDismissAllResponse: SessionEvent {
   
   
   /** Any screens / actions the user must be displayed after pairing is complete. */
@@ -541,7 +541,7 @@ public class PairingSubsystemStopSearchingRequest: ClientMessage, ArcusClientReq
   
 }
 
-public class PairingSubsystemStopSearchingResponse: SessionEvent {
+@objcMembers public class PairingSubsystemStopSearchingResponse: SessionEvent {
   
 }
 
@@ -576,7 +576,7 @@ public class PairingSubsystemFactoryResetRequest: ClientMessage, ArcusClientRequ
   
 }
 
-public class PairingSubsystemFactoryResetResponse: SessionEvent {
+@objcMembers public class PairingSubsystemFactoryResetResponse: SessionEvent {
   
   
   /** The factory reset steps for the given type of device. */
@@ -620,7 +620,7 @@ public class PairingSubsystemGetKitInformationRequest: ClientMessage, ArcusClien
   
 }
 
-public class PairingSubsystemGetKitInformationResponse: SessionEvent {
+@objcMembers public class PairingSubsystemGetKitInformationResponse: SessionEvent {
   
   
   /** A list of the product.id and protocolAddress pairs. */

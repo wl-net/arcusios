@@ -97,7 +97,7 @@ public class HubKitSetKitRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubKitSetKitResponse: SessionEvent {
+@objcMembers public class HubKitSetKitResponse: SessionEvent {
   
 }
 

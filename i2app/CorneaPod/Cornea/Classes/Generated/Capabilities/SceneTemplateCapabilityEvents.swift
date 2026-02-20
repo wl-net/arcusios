@@ -93,7 +93,7 @@ public class SceneTemplateCreateRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class SceneTemplateCreateResponse: SessionEvent {
+@objcMembers public class SceneTemplateCreateResponse: SessionEvent {
   
   
   /** The address of the created scene */
@@ -145,7 +145,7 @@ public class SceneTemplateResolveActionsRequest: ClientMessage, ArcusClientReque
   
 }
 
-public class SceneTemplateResolveActionsResponse: SessionEvent {
+@objcMembers public class SceneTemplateResolveActionsResponse: SessionEvent {
   
   
   /** The resolved actions for the place and scene. */

@@ -134,7 +134,7 @@ public class KeyPadBeginArmingRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class KeyPadBeginArmingResponse: SessionEvent {
+@objcMembers public class KeyPadBeginArmingResponse: SessionEvent {
   
 }
 
@@ -187,7 +187,7 @@ public class KeyPadArmedRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class KeyPadArmedResponse: SessionEvent {
+@objcMembers public class KeyPadArmedResponse: SessionEvent {
   
 }
 
@@ -221,7 +221,7 @@ public class KeyPadDisarmedRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class KeyPadDisarmedResponse: SessionEvent {
+@objcMembers public class KeyPadDisarmedResponse: SessionEvent {
   
 }
 
@@ -282,7 +282,7 @@ public class KeyPadSoakingRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class KeyPadSoakingResponse: SessionEvent {
+@objcMembers public class KeyPadSoakingResponse: SessionEvent {
   
 }
 
@@ -336,7 +336,7 @@ public class KeyPadAlertingRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class KeyPadAlertingResponse: SessionEvent {
+@objcMembers public class KeyPadAlertingResponse: SessionEvent {
   
 }
 
@@ -370,7 +370,7 @@ public class KeyPadChimeRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class KeyPadChimeResponse: SessionEvent {
+@objcMembers public class KeyPadChimeResponse: SessionEvent {
   
 }
 
@@ -404,7 +404,7 @@ public class KeyPadArmingUnavailableRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class KeyPadArmingUnavailableResponse: SessionEvent {
+@objcMembers public class KeyPadArmingUnavailableResponse: SessionEvent {
   
 }
 

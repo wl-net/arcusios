@@ -100,7 +100,7 @@ public class DoorsNLocksSubsystemAuthorizePeopleRequest: ClientMessage, ArcusCli
   
 }
 
-public class DoorsNLocksSubsystemAuthorizePeopleResponse: SessionEvent {
+@objcMembers public class DoorsNLocksSubsystemAuthorizePeopleResponse: SessionEvent {
   
   
   /** true if there are changes pending, false if no changes were required */
@@ -152,7 +152,7 @@ public class DoorsNLocksSubsystemSynchAuthorizationRequest: ClientMessage, Arcus
   
 }
 
-public class DoorsNLocksSubsystemSynchAuthorizationResponse: SessionEvent {
+@objcMembers public class DoorsNLocksSubsystemSynchAuthorizationResponse: SessionEvent {
   
 }
 

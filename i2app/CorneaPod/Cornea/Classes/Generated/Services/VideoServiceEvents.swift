@@ -106,7 +106,7 @@ public class VideoServiceListRecordingsRequest: ClientMessage, ArcusClientReques
   
 }
 
-public class VideoServiceListRecordingsResponse: SessionEvent {
+@objcMembers public class VideoServiceListRecordingsResponse: SessionEvent {
   
   
   /** The recordings */
@@ -238,7 +238,7 @@ public class VideoServicePageRecordingsRequest: ClientMessage, ArcusClientReques
   
 }
 
-public class VideoServicePageRecordingsResponse: SessionEvent {
+@objcMembers public class VideoServicePageRecordingsResponse: SessionEvent {
   
   
   /** the next token to continue paging with */
@@ -325,7 +325,7 @@ public class VideoServiceStartRecordingRequest: ClientMessage, ArcusClientReques
   
 }
 
-public class VideoServiceStartRecordingResponse: SessionEvent {
+@objcMembers public class VideoServiceStartRecordingResponse: SessionEvent {
   
   
   /** UUID of the recording that was started. */
@@ -400,7 +400,7 @@ public class VideoServiceStopRecordingRequest: ClientMessage, ArcusClientRequest
   
 }
 
-public class VideoServiceStopRecordingResponse: SessionEvent {
+@objcMembers public class VideoServiceStopRecordingResponse: SessionEvent {
   
 }
 
@@ -446,7 +446,7 @@ public class VideoServiceGetQuotaRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class VideoServiceGetQuotaResponse: SessionEvent {
+@objcMembers public class VideoServiceGetQuotaResponse: SessionEvent {
   
   
   /** The total allowed usage in bytes. */
@@ -501,7 +501,7 @@ public class VideoServiceGetFavoriteQuotaRequest: ClientMessage, ArcusClientRequ
   
 }
 
-public class VideoServiceGetFavoriteQuotaResponse: SessionEvent {
+@objcMembers public class VideoServiceGetFavoriteQuotaResponse: SessionEvent {
   
   
   /** The total allowed favorite videos. */
@@ -564,7 +564,7 @@ public class VideoServiceDeleteAllRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class VideoServiceDeleteAllResponse: SessionEvent {
+@objcMembers public class VideoServiceDeleteAllResponse: SessionEvent {
   
 }
 

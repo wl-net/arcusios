@@ -72,7 +72,7 @@ public class SceneFireRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class SceneFireResponse: SessionEvent {
+@objcMembers public class SceneFireResponse: SessionEvent {
   
 }
 
@@ -106,7 +106,7 @@ public class SceneDeleteRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class SceneDeleteResponse: SessionEvent {
+@objcMembers public class SceneDeleteResponse: SessionEvent {
   
 }
 

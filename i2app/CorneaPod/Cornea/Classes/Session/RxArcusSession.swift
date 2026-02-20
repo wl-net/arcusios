@@ -166,7 +166,7 @@ public class RxArcusSession: ArcusSession, RxSwiftSession, UrlBuilder, ArcusSess
   public func logout() {
     // Send Logout Request to the Platform.
     if let request: HttpRequest = logoutRequest() {
-      client.sendHttp(request) { _ in }
+      client.sendHttp(request) { _, _ in }
     }
 
     // Process Logout.
@@ -377,7 +377,7 @@ public class RxArcusSession: ArcusSession, RxSwiftSession, UrlBuilder, ArcusSess
         onNext: { [weak self] message in
           self?.processClientMessage(message)
       })
-      .addDisposableTo(disposeBag)
+      .disposed(by: disposeBag)
   }
   
   /**
@@ -407,7 +407,7 @@ public class RxArcusSession: ArcusSession, RxSwiftSession, UrlBuilder, ArcusSess
           }
           
       })
-      .addDisposableTo(disposeBag)
+      .disposed(by: disposeBag)
   }
   
   public func observeSessionEvents() {
@@ -428,7 +428,7 @@ public class RxArcusSession: ArcusSession, RxSwiftSession, UrlBuilder, ArcusSess
             self?.state = .active
           }
       })
-      .addDisposableTo(disposeBag)
+      .disposed(by: disposeBag)
   }
   
   public func startReachabilityHandler(_ handler: RxReachabilityHandler) {
@@ -440,7 +440,7 @@ public class RxArcusSession: ArcusSession, RxSwiftSession, UrlBuilder, ArcusSess
         onNext: { status in
           guard self.state != .suspended else { return }
           
-          if status == .notReachable {
+          if status == .none {
             self.state = .unreachable
             self.client.disconnect(true)
           } else {
@@ -457,7 +457,7 @@ public class RxArcusSession: ArcusSession, RxSwiftSession, UrlBuilder, ArcusSess
             }
           }
       })
-      .addDisposableTo(disposeBag)
+      .disposed(by: disposeBag)
 
     // Check initial reachability state
     if reachabilityHandler?.reachability?.isReachable == false {
@@ -682,7 +682,7 @@ public class RxArcusSession: ArcusSession, RxSwiftSession, UrlBuilder, ArcusSess
         onSuccess: { [weak self] keychain in
           self?.token = keychain
           self?.socketConfig = self?.tokenBasedSocketConfig()
-          single(.success())
+          single(.success(()))
         }, onError: { error in
           self?.socketConfig = SocketConfig.emptyConfig()
           single(.error(error))

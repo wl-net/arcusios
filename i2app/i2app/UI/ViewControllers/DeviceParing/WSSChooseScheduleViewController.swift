@@ -23,7 +23,7 @@
 import UIKit
 import Cornea
 
-class WSSChooseScheduleViewController: BaseDeviceStepViewController, PostPairingSchedulerUIProtocol {
+@objcMembers class WSSChooseScheduleViewController: BaseDeviceStepViewController, PostPairingSchedulerUIProtocol {
 
   // MARK: View Life Cycle
   class func create() -> WSSChooseScheduleViewController {

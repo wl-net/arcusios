@@ -40,8 +40,8 @@ internal enum DashboardBannerType: Int {
 }
 
 internal enum DashboardConstants {
-  static let constraintPriorityLow: Float = 200
-  static let constraintPriorityHigh: Float = 999
+  static let constraintPriorityLow: UILayoutPriority = UILayoutPriority(200)
+  static let constraintPriorityHigh: UILayoutPriority = UILayoutPriority(999)
   static let titleImageName = "DashLogo"
   static let titleImageWhiteName = "DashLogoWhite"
   static let careTabBarTitle = "CARE"
@@ -145,7 +145,7 @@ internal enum DashboardCardIdentifier {
     tableView.tableFooterView = UIView()
 
     // Configure table so the History Card can grow dynamically
-    tableView.rowHeight = UITableViewAutomaticDimension
+    tableView.rowHeight = UITableView.automaticDimension
     tableView.estimatedRowHeight = DashboardConstants.cardSizeStandard
 
     let titleChangeSelector = #selector(DashboardTwoViewController.shouldUpdateNavigationBar(_:))
@@ -256,7 +256,7 @@ internal enum DashboardCardIdentifier {
     shouldUpdateViews()
   }
 
-  func setDashboardBackgroundImageForCurrentPlace() {
+  @objc func setDashboardBackgroundImageForCurrentPlace() {
     dashboardPresenter?.collectData()
   }
 
@@ -272,7 +272,7 @@ internal enum DashboardCardIdentifier {
     dashboardPresenter?.updatePlaceForId(placeId as String)
   }
 
-  func fetchHistory() {
+  @objc func fetchHistory() {
     guard let presenter = dashboardPresenter as? DashboardPresenter else { return }
 
     presenter.fetchDashboardHistory()
@@ -323,7 +323,7 @@ internal enum DashboardCardIdentifier {
     return accountCreated && missingHub
   }
 
-  func shouldUpdateNavigationBar(_ note: Notification) {
+  @objc func shouldUpdateNavigationBar(_ note: Notification) {
     DispatchQueue.main.async {
       self.updateNavigationBarWithLogoImage()
     }
@@ -531,7 +531,7 @@ extension DashboardTwoViewController: DashboardPresenterDelegate {
       } else {
         self?.configurePlaceChangeButton()
         self?.currentPlaceButton.isHidden = false
-        self?.currentPlaceButton.setTitle(presenter.currentPlaceName, for: UIControlState())
+        self?.currentPlaceButton.setTitle(presenter.currentPlaceName, for: UIControl.State())
       }
     }
   }
@@ -742,7 +742,7 @@ extension DashboardTwoViewController: UITableViewDataSource {
     case .Favorites:
       return DashboardConstants.cardSizeFavorite
     case .History where presenter.numberOfHistoryItems() > 0:
-      return UITableViewAutomaticDimension
+      return UITableView.automaticDimension
     default:
       return DashboardConstants.cardSizeStandard
     }
@@ -767,7 +767,7 @@ extension DashboardTwoViewController: UITableViewDataSource {
     if height != nil {
       return height!
     } else {
-      return UITableViewAutomaticDimension
+      return UITableView.automaticDimension
     }
   }
 

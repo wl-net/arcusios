@@ -157,7 +157,7 @@ public class HttpRequest: ArcusHttpRequest {
       payload += "\(key)=\(value);"
     }
 
-    if payload.characters.count > 0 {
+    if payload.count > 0 {
       request.setValue(payload, forHTTPHeaderField: "Cookie")
     }
   }

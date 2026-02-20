@@ -81,7 +81,7 @@ public class WiFiScanStartWifiScanRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class WiFiScanStartWifiScanResponse: SessionEvent {
+@objcMembers public class WiFiScanStartWifiScanResponse: SessionEvent {
   
 }
 
@@ -115,7 +115,7 @@ public class WiFiScanEndWifiScanRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class WiFiScanEndWifiScanResponse: SessionEvent {
+@objcMembers public class WiFiScanEndWifiScanResponse: SessionEvent {
   
 }
 

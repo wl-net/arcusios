@@ -53,7 +53,7 @@ class FactoryResetConfirmationPresenter: FactoryResetConfirmationPresenterProtoc
             }
           }
         })
-      timeoutObservable?.addDisposableTo(disposeBag)
+      timeoutObservable?.disposed(by: disposeBag)
     }
   }
 

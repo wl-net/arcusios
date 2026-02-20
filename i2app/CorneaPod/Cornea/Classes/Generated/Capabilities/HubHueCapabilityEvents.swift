@@ -62,7 +62,7 @@ public class HubHueResetRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubHueResetResponse: SessionEvent {
+@objcMembers public class HubHueResetResponse: SessionEvent {
   
 }
 

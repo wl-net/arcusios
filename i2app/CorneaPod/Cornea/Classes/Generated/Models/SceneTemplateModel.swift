@@ -21,7 +21,7 @@
 
 import Foundation
 
-public class SceneTemplateModel: Model, LegacyModelNotifier {
+@objcMembers public class SceneTemplateModel: Model, LegacyModelNotifier {
   // MARK: LegacyModel Methods
 
   public static func addressForId(_ modelId: String) -> String {

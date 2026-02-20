@@ -24,7 +24,7 @@ import Foundation
 import Cornea
 
 @objc
-class ArcusAnalytics: NSObject {
+@objcMembers class ArcusAnalytics: NSObject {
 
     fileprivate static var routeList: [TagRoute] = []
 

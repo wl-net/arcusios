@@ -37,7 +37,7 @@ PairingCustomizationStepPresenter {
   
   var contactTestViewModel: ContactTestViewModel { get set }
   
-  var deviceAddress: String { get }
+  var deviceAddress: String { get set }
   
   // MARK: Extended
   

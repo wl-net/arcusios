@@ -118,7 +118,7 @@ public class PairingDeviceMockUpdatePairingPhaseRequest: ClientMessage, ArcusCli
   
 }
 
-public class PairingDeviceMockUpdatePairingPhaseResponse: SessionEvent {
+@objcMembers public class PairingDeviceMockUpdatePairingPhaseResponse: SessionEvent {
   
 }
 

@@ -111,6 +111,8 @@ class AlarmAddContactPresenter: AlarmAddContactPresenterProtocol {
     case .notDetermined:
       promptToAuthorizeContacts()
       break
+    @unknown default:
+      break
     }
   }
 

@@ -123,7 +123,7 @@ class AddPersonBasicInfoViewController: BaseTextViewController {
     }
   }
 
-  func validateAndUpdate() {
+  @objc func validateAndUpdate() {
     self.slideOutTwoButtonAlert()
     presentAddPersonRelation()
   }
@@ -247,9 +247,9 @@ class AddPersonBasicInfoViewController: BaseTextViewController {
     let text: String = NSLocalizedString("Missing Information", comment: "")
     let attributedText: NSAttributedString =
       NSAttributedString(string: text.uppercased(),
-                         attributes: [NSForegroundColorAttributeName: ObjCMacroAdapter.arcusPinkAlertColor(),
-                                      NSFontAttributeName: UIFont(name: "AvenirNext-DemiBold", size: 11.0)!,
-                                      NSKernAttributeName: 2.0])
+                         attributes: [NSAttributedString.Key.foregroundColor: ObjCMacroAdapter.arcusPinkAlertColor(),
+                                      NSAttributedString.Key.font: UIFont(name: "AvenirNext-DemiBold", size: 11.0)!,
+                                      NSAttributedString.Key.kern: 2.0])
 
     textField.floatingLabel.attributedText = attributedText
   }

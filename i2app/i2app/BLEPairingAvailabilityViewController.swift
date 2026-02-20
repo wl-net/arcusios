@@ -36,7 +36,7 @@
   static let settings: String = "iOS Settings"
  }
 
- typealias TextLinkAttributes = (attributedText: NSAttributedString, linkAttributes: [String: Any])
+ typealias TextLinkAttributes = (attributedText: NSAttributedString, linkAttributes: [NSAttributedString.Key: Any])
 
  class BLEPairingAvailabilityViewController: UIViewController,
   HubBLEInstructionable,
@@ -135,7 +135,7 @@
 
     if let delegate = customStepDelegate {
       isAvailable
-        .shareReplay(1)
+        .share(replay: 1, scope: .whileConnected)
         .bind(to: delegate.pagingEnabled)
         .disposed(by: disposeBag)
     }
@@ -148,14 +148,14 @@
     let style = NSMutableParagraphStyle()
     style.alignment = settingsInfoTextView.textAlignment
 
-    let attributes = [NSFontAttributeName : font!, NSParagraphStyleAttributeName: style]
+    let attributes: [NSAttributedString.Key: Any] = [NSAttributedString.Key.font : font!, NSAttributedString.Key.paragraphStyle: style]
 
     let attributedString: NSMutableAttributedString =
       NSMutableAttributedString(string: string, attributes: attributes)
 
-    attributedString.addAttribute(NSLinkAttributeName, value: "settings", range: range)
+    attributedString.addAttribute(NSAttributedString.Key.link, value: "settings", range: range)
 
-    return (attributedString, [NSUnderlineStyleAttributeName : NSUnderlineStyle.styleSingle.rawValue])
+    return (attributedString, [NSAttributedString.Key.underlineStyle : NSUnderlineStyle.single.rawValue])
   }
 
   func clearedAttributedString(_ string: String) -> TextLinkAttributes {
@@ -164,7 +164,7 @@
     let style = NSMutableParagraphStyle()
     style.alignment = settingsInfoTextView.textAlignment
 
-    let attributes = [NSFontAttributeName : font!, NSParagraphStyleAttributeName: style]
+    let attributes: [NSAttributedString.Key: Any] = [NSAttributedString.Key.font : font!, NSAttributedString.Key.paragraphStyle: style]
 
     let attributedString: NSMutableAttributedString =
       NSMutableAttributedString(string: string, attributes: attributes)

@@ -27,7 +27,7 @@ class HaloWeatherRadioSetupViewController: UITableViewController {
 
   var deviceModel: DeviceModel!
 
-  class func create(_ deviceModel: DeviceModel) -> HaloWeatherRadioSetupViewController {
+  @objc class func create(_ deviceModel: DeviceModel) -> HaloWeatherRadioSetupViewController {
     let viewController: HaloWeatherRadioSetupViewController? =
       UIStoryboard(name: "DeviceDetailSettingHalo", bundle:nil)
         .instantiateViewController(withIdentifier: "HaloWeatherRadioSetupViewController")
@@ -44,7 +44,7 @@ class HaloWeatherRadioSetupViewController: UITableViewController {
     navBar(withBackButtonAndTitle: "Weather Radio")
 
     tableView.tableFooterView = UIView()
-    view.bringSubview(toFront: tableView)
+    view.bringSubviewToFront(tableView)
   }
 
   override func tableView(_ tableView: UITableView,

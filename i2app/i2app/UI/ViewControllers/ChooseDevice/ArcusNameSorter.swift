@@ -23,7 +23,7 @@
 import Foundation
 import Cornea
 
-public final class ArcusNameSorter: NSObject {
+@objcMembers public final class ArcusNameSorter: NSObject {
 
   /// sortedDevices safely sorts an aray of DeviceProductCatalog objects using a case Insensitive Comparison
   /// However 1st Gen devices show up at the end of the list

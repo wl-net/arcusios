@@ -60,8 +60,8 @@ extension SwannCameraConfig {
         return nil
     }
 
-    let macBytes: [UInt8] = macData.bytes
-    let sharedBytes: [UInt8] = sharedKeyData.bytes
+    let macBytes: [UInt8] = Array(macData)
+    let sharedBytes: [UInt8] = Array(sharedKeyData)
 
     var keyBytes: [UInt8] = []
     keyBytes.append(sharedBytes[0])

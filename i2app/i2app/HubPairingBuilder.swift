@@ -41,7 +41,7 @@ let kHubPairingYoutubeLink = "5R0_SovOAYc"
 let kHubV3PairingYoutubeLink = "5R0_SovOAYc" //TODO: Update when the youtube is available
 
 /// Factory that creates the HubPairing Flow and sets up the config.
-public class HubPairingBuilder: NSObject {
+@objcMembers public class HubPairingBuilder: NSObject {
 
   static public func buildHubOrKit() -> UIViewController {
     let vc = UIStoryboard.init(name: "HubPairing", bundle: nil)

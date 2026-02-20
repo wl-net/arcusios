@@ -413,7 +413,7 @@ extension ArcusPersonCapability {
     request.isRequest = true
     
     request.setNewPin(newPin)
-    if (currentPin.characters.count > 0) {
+    if (currentPin.count > 0) {
       request.setCurrentPin(currentPin)
     }
     

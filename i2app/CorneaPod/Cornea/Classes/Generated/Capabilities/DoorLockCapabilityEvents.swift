@@ -119,7 +119,7 @@ public class DoorLockAuthorizePersonRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class DoorLockAuthorizePersonResponse: SessionEvent {
+@objcMembers public class DoorLockAuthorizePersonResponse: SessionEvent {
   
   
   /** The slot ID that was assigned to the user */
@@ -171,7 +171,7 @@ public class DoorLockDeauthorizePersonRequest: ClientMessage, ArcusClientRequest
   
 }
 
-public class DoorLockDeauthorizePersonResponse: SessionEvent {
+@objcMembers public class DoorLockDeauthorizePersonResponse: SessionEvent {
   
 }
 
@@ -205,7 +205,7 @@ public class DoorLockBuzzInRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class DoorLockBuzzInResponse: SessionEvent {
+@objcMembers public class DoorLockBuzzInResponse: SessionEvent {
   
   
   /** True or false, the lock was unlocked. */
@@ -244,7 +244,7 @@ public class DoorLockClearAllPinsRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class DoorLockClearAllPinsResponse: SessionEvent {
+@objcMembers public class DoorLockClearAllPinsResponse: SessionEvent {
   
   
   /** True or false, the pins were removed from the lock. */

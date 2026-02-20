@@ -24,7 +24,7 @@ import Foundation
 import Cornea
 import Proposer
 import MZDownloadManager
-import AssetsLibrary
+import Photos
 import CocoaLumberjack
 
 @objc protocol CameraClipsDownloadCallback: class {
@@ -201,10 +201,10 @@ class CameraClipsDownloadPresenter: NSObject, MZDownloadManagerDelegate {
   // MARK: Camera Clips Save/Removal
 
   fileprivate func saveClipToCameraRoll(_ fileUrl: URL) {
-    ALAssetsLibrary().writeVideoAtPath(toSavedPhotosAlbum: fileUrl) {
-      (_, error) in
-
-      if error != nil {
+    PHPhotoLibrary.shared().performChanges({
+      PHAssetChangeRequest.creationRequestForAssetFromVideo(atFileURL: fileUrl)
+    }, completionHandler: { success, error in
+      if error != nil || !success {
         self.callback?.showDownloadError()
       } else {
         // Done Saving
@@ -212,7 +212,7 @@ class CameraClipsDownloadPresenter: NSObject, MZDownloadManagerDelegate {
         // Remove App Clip
         self.removeDownloadedClip(fileUrl)
       }
-    }
+    })
   }
 
   fileprivate func removeDownloadedClip(_ fileUrl: URL) {

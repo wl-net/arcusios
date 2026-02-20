@@ -86,7 +86,7 @@ extension PresenceAssignmentPresenter {
         self?.presenceAssignmentFetchChoices()
       })
     
-    deviceModelDisposable?.addDisposableTo(disposeBag)
+    deviceModelDisposable?.disposed(by: disposeBag)
   }
   
   func presenceAssignmentSelect(choice: PresenceAssignmentChoiceViewModel) {

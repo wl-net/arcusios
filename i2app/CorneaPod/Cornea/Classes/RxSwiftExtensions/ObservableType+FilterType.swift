@@ -17,8 +17,8 @@ public extension ObservableType {
    */
   public func filter<T>(type: T.Type) -> Observable<T> {
     return filter {
-      print("\(T.Type)")
-      return $0 is T.Type
+      print("\(T.self)")
+      return $0 is T
       }.map {
         return $0 as! T
     }

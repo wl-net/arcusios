@@ -96,7 +96,7 @@ public class AccountMigrationMigrateBillingAccountRequest: ClientMessage, ArcusC
   
 }
 
-public class AccountMigrationMigrateBillingAccountResponse: SessionEvent {
+@objcMembers public class AccountMigrationMigrateBillingAccountResponse: SessionEvent {
   
 }
 

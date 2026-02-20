@@ -115,7 +115,7 @@ public class AccountServiceCreateAccountRequest: ClientMessage, ArcusClientReque
   
 }
 
-public class AccountServiceCreateAccountResponse: SessionEvent {
+@objcMembers public class AccountServiceCreateAccountResponse: SessionEvent {
   
   
   /** The instance of AccountModel created for the new registration */

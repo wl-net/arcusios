@@ -21,7 +21,7 @@
 
 import Foundation
 
-public class SupportCustomerSessionModel: Model, LegacyModelNotifier {
+@objcMembers public class SupportCustomerSessionModel: Model, LegacyModelNotifier {
   // MARK: LegacyModel Methods
 
   public static func addressForId(_ modelId: String) -> String {

@@ -112,7 +112,7 @@ public class DeviceOtaFirmwareUpdateRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class DeviceOtaFirmwareUpdateResponse: SessionEvent {
+@objcMembers public class DeviceOtaFirmwareUpdateResponse: SessionEvent {
   
   
   /** The status code result for the firmware update request. */
@@ -164,7 +164,7 @@ public class DeviceOtaFirmwareUpdateCancelRequest: ClientMessage, ArcusClientReq
   
 }
 
-public class DeviceOtaFirmwareUpdateCancelResponse: SessionEvent {
+@objcMembers public class DeviceOtaFirmwareUpdateCancelResponse: SessionEvent {
   
   
   /** The status code result for the firmware update cancel request. */

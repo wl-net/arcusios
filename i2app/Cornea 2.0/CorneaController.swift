@@ -37,7 +37,7 @@ typealias BackgroundHandler = () -> Void
 class CorneaController: ArcusApplicationServiceProtocol, BiometricAuthenticationMixin {
 
   var disposeBag = DisposeBag()
-  var backgroundTask: UIBackgroundTaskIdentifier = UIBackgroundTaskInvalid
+  var backgroundTask: UIBackgroundTaskIdentifier = UIBackgroundTaskIdentifier.invalid
   var backgroundHandler: BackgroundHandler?
   var suspendRouting: Bool = false
   var suspendCacheLoadRouting: Bool = false
@@ -93,9 +93,9 @@ class CorneaController: ArcusApplicationServiceProtocol, BiometricAuthentication
   func serviceWillEnterForeground(_ event: ArcusApplicationServiceEvent) {
     DDLogInfo("CorneaController.serviceWillEnterForeground()")
 
-    // If backgroundTask is not UIBackgroundTaskInvalid, then application has returned within
+    // If backgroundTask is not UIBackgroundTaskIdentifier.invalid, then application has returned within
     // 30 seconds of backgrounding.
-    if backgroundTask != UIBackgroundTaskInvalid {
+    if backgroundTask != UIBackgroundTaskIdentifier.invalid {
       DDLogInfo("CorneaController resumed within 30 seconds.  Ending Backround Task.")
       endBackgroundTask()
     } else {
@@ -136,7 +136,7 @@ class CorneaController: ArcusApplicationServiceProtocol, BiometricAuthentication
     biometricAuthenticator = BiometricAuthenticator()
 
     // Ensure we are not locked out or unenrolled
-    evaluateBiometricSettings(lockoutHandler: { [weak self] _ in
+    evaluateBiometricSettings(lockoutHandler: { [weak self] in
       self?.biometricAuthenticationLogout(.lockout)
       }, notEnrolledHandler: { [weak self] in
         self?.biometricAuthenticationLogout(.notEnrolled)
@@ -180,7 +180,7 @@ class CorneaController: ArcusApplicationServiceProtocol, BiometricAuthentication
   private func registerBackgroundTask() {
     DDLogInfo("CorneaController.registerBackgroundTask() called.")
 
-    guard backgroundTask == UIBackgroundTaskInvalid else {
+    guard backgroundTask == UIBackgroundTaskIdentifier.invalid else {
       DDLogError("CorneaController.registerBackgroundTask() aborted: BackgroundTask already exists.")
       return
     }
@@ -210,7 +210,7 @@ class CorneaController: ArcusApplicationServiceProtocol, BiometricAuthentication
     DDLogInfo("CorneaController.endBackgroundTask() executed.")
 
     UIApplication.shared.endBackgroundTask(backgroundTask)
-    backgroundTask = UIBackgroundTaskInvalid
+    backgroundTask = UIBackgroundTaskIdentifier.invalid
     backgroundHandler = nil
   }
 
@@ -223,7 +223,7 @@ class CorneaController: ArcusApplicationServiceProtocol, BiometricAuthentication
         onNext: { [weak self] state in
           self?.processSessionState(sessionState: state)
       })
-      .addDisposableTo(disposeBag)
+      .disposed(by: disposeBag)
   }
 
   private func observeCacheLoaderStatus(_ cacheLoader: RxSwiftModelCacheLoader) {
@@ -238,7 +238,7 @@ class CorneaController: ArcusApplicationServiceProtocol, BiometricAuthentication
             self?.modelCacheFetched()
           }
       })
-      .addDisposableTo(disposeBag)
+      .disposed(by: disposeBag)
   }
 
   // MARK: Routing

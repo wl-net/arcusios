@@ -70,7 +70,7 @@ public class CentraLiteSmartPlugSetLearnModeRequest: ClientMessage, ArcusClientR
   
 }
 
-public class CentraLiteSmartPlugSetLearnModeResponse: SessionEvent {
+@objcMembers public class CentraLiteSmartPlugSetLearnModeResponse: SessionEvent {
   
 }
 
@@ -104,7 +104,7 @@ public class CentraLiteSmartPlugSendNifRequest: ClientMessage, ArcusClientReques
   
 }
 
-public class CentraLiteSmartPlugSendNifResponse: SessionEvent {
+@objcMembers public class CentraLiteSmartPlugSendNifResponse: SessionEvent {
   
 }
 
@@ -138,7 +138,7 @@ public class CentraLiteSmartPlugResetRequest: ClientMessage, ArcusClientRequest 
   
 }
 
-public class CentraLiteSmartPlugResetResponse: SessionEvent {
+@objcMembers public class CentraLiteSmartPlugResetResponse: SessionEvent {
   
 }
 
@@ -172,7 +172,7 @@ public class CentraLiteSmartPlugPairRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class CentraLiteSmartPlugPairResponse: SessionEvent {
+@objcMembers public class CentraLiteSmartPlugPairResponse: SessionEvent {
   
 }
 
@@ -206,7 +206,7 @@ public class CentraLiteSmartPlugQueryRequest: ClientMessage, ArcusClientRequest 
   
 }
 
-public class CentraLiteSmartPlugQueryResponse: SessionEvent {
+@objcMembers public class CentraLiteSmartPlugQueryResponse: SessionEvent {
   
 }
 

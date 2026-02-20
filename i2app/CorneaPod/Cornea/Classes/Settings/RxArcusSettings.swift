@@ -163,7 +163,7 @@ DeviceTokenController {
             self?.currentPlace?.modelUpdated(event.changes)
           }
       })
-      .addDisposableTo(disposeBag)
+      .disposed(by: disposeBag)
     
     cache.getEvents()
       .subscribe(
@@ -173,7 +173,7 @@ DeviceTokenController {
           let hub = event.model as? HubModel else { return }
           self?.currentHub = hub
       })
-      .addDisposableTo(disposeBag)
+      .disposed(by: disposeBag)
 
     cache.getEvents()
       .subscribe(
@@ -184,7 +184,7 @@ DeviceTokenController {
             hub.address == self?.currentHub?.address else { return }
           self?.currentHub = nil
       })
-      .addDisposableTo(disposeBag)
+      .disposed(by: disposeBag)
   }
 
   func configureSettings(_ accountId: String?, placeId: String?, personId: String?) {

@@ -152,14 +152,14 @@ open class ZWaveHealProgressViewController: UIViewController {
 
     titleLabel.attributedText =
       NSAttributedString(string: title,
-                         attributes: [NSFontAttributeName: UIFont(name: "AvenirNext-Medium", size: 18.0)!,
-                                      NSKernAttributeName: 0.0,
-                                      NSForegroundColorAttributeName: UIColor.white])
+                         attributes: [NSAttributedString.Key.font: UIFont(name: "AvenirNext-Medium", size: 18.0)!,
+                                      NSAttributedString.Key.kern: 0.0,
+                                      NSAttributedString.Key.foregroundColor: UIColor.white])
 
     descriptionLabel.attributedText =
       NSAttributedString(string: description,
-                         attributes: [NSFontAttributeName: UIFont(name: "AvenirNext-Medium", size: 14.0)!,
-                                      NSKernAttributeName: 0.0])
+                         attributes: [NSAttributedString.Key.font: UIFont(name: "AvenirNext-Medium", size: 14.0)!,
+                                      NSAttributedString.Key.kern: 0.0])
 
     // Configure buttons
     if isInProgress {
@@ -245,11 +245,11 @@ open class ZWaveHealProgressViewController: UIViewController {
     return nil
   }
 
-  func onHubDeviceListChange (_ notification: Notification) {
+  @objc func onHubDeviceListChange (_ notification: Notification) {
     refreshHubAttributes()
   }
 
-  func onHealStateChange (_ notification: Notification) {
+  @objc func onHealStateChange (_ notification: Notification) {
 
     // Clear the isRebuildStarting flag once rebuild state reflects rebuild in progress
     if isRebuilding() {
@@ -261,16 +261,16 @@ open class ZWaveHealProgressViewController: UIViewController {
     })
   }
 
-  func onUserDidNotCancelRebuild (_ sender: AnyObject!) {
+  @objc func onUserDidNotCancelRebuild (_ sender: AnyObject!) {
     popupWindow.close()
   }
 
-  func onUserCancelledRebuild (_ sender: AnyObject!) {
+  @objc func onUserCancelledRebuild (_ sender: AnyObject!) {
     cancelRebuilding()
     _ = self.navigationController?.popToRootViewController(animated: true)
   }
 
-  func onContinueToDashboardPopupClosed (_ sender: AnyObject!) {
+  @objc func onContinueToDashboardPopupClosed (_ sender: AnyObject!) {
     _ = self.navigationController?.popToRootViewController(animated: true)
   }
 

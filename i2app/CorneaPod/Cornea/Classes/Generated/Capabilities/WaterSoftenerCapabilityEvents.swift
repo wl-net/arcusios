@@ -69,7 +69,7 @@ public class WaterSoftenerRechargeNowRequest: ClientMessage, ArcusClientRequest 
   
 }
 
-public class WaterSoftenerRechargeNowResponse: SessionEvent {
+@objcMembers public class WaterSoftenerRechargeNowResponse: SessionEvent {
   
 }
 

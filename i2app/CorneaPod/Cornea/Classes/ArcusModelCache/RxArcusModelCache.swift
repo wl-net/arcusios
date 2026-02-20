@@ -59,7 +59,7 @@ public class RxArcusModelCache: ArcusModelCache,
   }
 
   public func addModel(_ model: ArcusModel) {
-    guard models[model.address] == nil else {
+    guard fetchModel(model.address) == nil else {
       updateModel(model.address, changes: model.get())
       return
     }

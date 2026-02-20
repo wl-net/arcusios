@@ -269,6 +269,6 @@ extension ArcusApplicationServiceProtocol {
           self?.serviceContinueUserActivity(event)
         }
       })
-      .addDisposableTo(disposeBag)
+      .disposed(by: disposeBag)
   }
 }

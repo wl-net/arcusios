@@ -92,7 +92,7 @@ public class SafetySubsystemTriggerRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class SafetySubsystemTriggerResponse: SessionEvent {
+@objcMembers public class SafetySubsystemTriggerResponse: SessionEvent {
   
 }
 
@@ -126,7 +126,7 @@ public class SafetySubsystemClearRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class SafetySubsystemClearResponse: SessionEvent {
+@objcMembers public class SafetySubsystemClearResponse: SessionEvent {
   
 }
 

@@ -102,7 +102,7 @@ class ProductSearchPresenter: ProductSearchPresenterProtocol {
           self?.resetSearch()
         }
       })
-     .addDisposableTo(disposeBag)
+     .disposed(by: disposeBag)
   }
 
   /// Our Search State has changed to an empty String Reset the UI to that state

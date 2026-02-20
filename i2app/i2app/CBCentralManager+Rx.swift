@@ -32,7 +32,7 @@ extension CBCentralManager {
    - Returns: `RxCBCentralManagerDelegateProxy` wrapper for `CBCenteralManagerDelegate`
    */
   public func rxDelegateProxy() -> RxCBCentralManagerDelegateProxy {
-    return RxCBCentralManagerDelegateProxy(parentObject: self)
+    return RxCBCentralManagerDelegateProxy(centralManager: self)
   }
 }
 
@@ -40,12 +40,12 @@ extension Reactive where Base: CBCentralManager {
 
   // MARK: - Properties
 
-  public var delegate: DelegateProxy {
-    return RxCBCentralManagerDelegateProxy.proxyForObject(base)
+  public var delegate: DelegateProxy<CBCentralManager, CBCentralManagerDelegate> {
+    return RxCBCentralManagerDelegateProxy.proxy(for: base)
   }
 
   public var state: Observable<CBManagerState> {
-    let proxy = RxCBCentralManagerDelegateProxy.proxyForObject(base)
+    let proxy = RxCBCentralManagerDelegateProxy.proxy(for: base)
     return proxy.stateBehaviorSubject.asObservable()
   }
 
@@ -58,7 +58,7 @@ extension Reactive where Base: CBCentralManager {
           guard let dict: [String: Any] = params[1] as? [String: Any] else {
             return .ignore
           }
-          return .map(central: source, dict: dict)
+          return .map((central: source, dict: dict))
         }
     }
   }
@@ -74,7 +74,7 @@ extension Reactive where Base: CBCentralManager {
             let RSSI: NSNumber = params[3] as? NSNumber else {
               return .ignore
           }
-          return .map(peripheral: peripheral, advertisementData: advertisementData, RSSI: RSSI)
+          return .map((peripheral: peripheral, advertisementData: advertisementData, RSSI: RSSI))
       }
     }
   }
@@ -88,7 +88,7 @@ extension Reactive where Base: CBCentralManager {
           guard let peripheral = params[1] as? CBPeripheral else {
             return .ignore
           }
-          return .map(central: source, peripheral: peripheral)
+          return .map((central: source, peripheral: peripheral))
         }
     })
   }
@@ -102,7 +102,7 @@ extension Reactive where Base: CBCentralManager {
           guard let peripheral = params[1] as? CBPeripheral else {
             return .ignore
           }
-          return .map(central: source, peripheral: peripheral, error: params[2] as? Error)
+          return .map((central: source, peripheral: peripheral, error: params[2] as? Error))
         }
     })
   }
@@ -116,7 +116,7 @@ extension Reactive where Base: CBCentralManager {
           guard let peripheral = params[1] as? CBPeripheral else {
             return .ignore
           }
-          return .map(central: source, peripheral: peripheral, error: params[2] as? Error)
+          return .map((central: source, peripheral: peripheral, error: params[2] as? Error))
         }
     })
   }
@@ -143,7 +143,7 @@ extension Reactive where Base: CBCentralManager {
             let RSSI: NSNumber = params[3] as? NSNumber else {
               return .ignore
           }
-          return .map(peripheral: peripheral, advertisementData: advertisementData, RSSI: RSSI)
+          return .map((peripheral: peripheral, advertisementData: advertisementData, RSSI: RSSI))
         }
     }
   }

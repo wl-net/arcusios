@@ -38,7 +38,7 @@ struct WSSPairingInfoConstants {
             "a freshly-cooked meal."]]
 }
 
-class WSSPairingSuccessViewController: BaseDeviceStepViewController, UITableViewDataSource {
+@objcMembers class WSSPairingSuccessViewController: BaseDeviceStepViewController, UITableViewDataSource {
     @IBOutlet var tableView: UITableView!
 
     // MARK: View LifeCycle
@@ -80,7 +80,7 @@ class WSSPairingSuccessViewController: BaseDeviceStepViewController, UITableView
     func configureTableView() {
         self.tableView.backgroundColor = UIColor.clear
         self.tableView.backgroundView = nil
-        self.tableView.rowHeight = UITableViewAutomaticDimension
+        self.tableView.rowHeight = UITableView.automaticDimension
         self.tableView.estimatedRowHeight = 70
     }
 

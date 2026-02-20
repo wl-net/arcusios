@@ -127,7 +127,7 @@ public class HubZigbeeResetRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubZigbeeResetResponse: SessionEvent {
+@objcMembers public class HubZigbeeResetResponse: SessionEvent {
   
   
   /** True if the reset was initiated, false otherwise. */
@@ -166,7 +166,7 @@ public class HubZigbeeScanRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubZigbeeScanResponse: SessionEvent {
+@objcMembers public class HubZigbeeScanResponse: SessionEvent {
   
   
   /** The configuration values in use by the Zigbee chip. */
@@ -205,7 +205,7 @@ public class HubZigbeeGetConfigRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubZigbeeGetConfigResponse: SessionEvent {
+@objcMembers public class HubZigbeeGetConfigResponse: SessionEvent {
   
   
   /** The configuration values in use by the Zigbee chip. */
@@ -244,7 +244,7 @@ public class HubZigbeeGetStatsRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubZigbeeGetStatsResponse: SessionEvent {
+@objcMembers public class HubZigbeeGetStatsResponse: SessionEvent {
   
   
   /** The current statistics as maintained by the Zigbee bridge. */
@@ -296,7 +296,7 @@ public class HubZigbeeGetNodeDescRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubZigbeeGetNodeDescResponse: SessionEvent {
+@objcMembers public class HubZigbeeGetNodeDescResponse: SessionEvent {
   
   
   /** The node descriptor of the node. */
@@ -348,7 +348,7 @@ public class HubZigbeeGetActiveEpRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubZigbeeGetActiveEpResponse: SessionEvent {
+@objcMembers public class HubZigbeeGetActiveEpResponse: SessionEvent {
   
   
   /** The set of active endpoints on the node. */
@@ -408,7 +408,7 @@ public class HubZigbeeGetSimpleDescRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubZigbeeGetSimpleDescResponse: SessionEvent {
+@objcMembers public class HubZigbeeGetSimpleDescResponse: SessionEvent {
   
   
   /** The simple descriptor of the node&#x27;s endpoint. */
@@ -460,7 +460,7 @@ public class HubZigbeeGetPowerDescRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubZigbeeGetPowerDescResponse: SessionEvent {
+@objcMembers public class HubZigbeeGetPowerDescResponse: SessionEvent {
   
   
   /** The power description of the node. */
@@ -520,7 +520,7 @@ public class HubZigbeeIdentifyRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubZigbeeIdentifyResponse: SessionEvent {
+@objcMembers public class HubZigbeeIdentifyResponse: SessionEvent {
   
 }
 
@@ -567,7 +567,7 @@ public class HubZigbeeRemoveRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubZigbeeRemoveResponse: SessionEvent {
+@objcMembers public class HubZigbeeRemoveResponse: SessionEvent {
   
 }
 
@@ -601,7 +601,7 @@ public class HubZigbeeFactoryResetRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubZigbeeFactoryResetResponse: SessionEvent {
+@objcMembers public class HubZigbeeFactoryResetResponse: SessionEvent {
   
   
   /** True if the reset was initiated, false otherwise. */
@@ -709,7 +709,7 @@ public class HubZigbeeFormNetworkRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubZigbeeFormNetworkResponse: SessionEvent {
+@objcMembers public class HubZigbeeFormNetworkResponse: SessionEvent {
   
   
   /** True if the reset was initiated, false otherwise. */
@@ -748,7 +748,7 @@ public class HubZigbeeFixMigrationRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubZigbeeFixMigrationResponse: SessionEvent {
+@objcMembers public class HubZigbeeFixMigrationResponse: SessionEvent {
   
   
   /** True if the restore was initiated, false otherwise. */
@@ -787,7 +787,7 @@ public class HubZigbeeNetworkInformationRequest: ClientMessage, ArcusClientReque
   
 }
 
-public class HubZigbeeNetworkInformationResponse: SessionEvent {
+@objcMembers public class HubZigbeeNetworkInformationResponse: SessionEvent {
   
   
   /** The current metrics per node. */
@@ -867,7 +867,7 @@ public class HubZigbeePairingLinkKeyRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubZigbeePairingLinkKeyResponse: SessionEvent {
+@objcMembers public class HubZigbeePairingLinkKeyResponse: SessionEvent {
   
 }
 
@@ -930,7 +930,7 @@ public class HubZigbeePairingInstallCodeRequest: ClientMessage, ArcusClientReque
   
 }
 
-public class HubZigbeePairingInstallCodeResponse: SessionEvent {
+@objcMembers public class HubZigbeePairingInstallCodeResponse: SessionEvent {
   
 }
 

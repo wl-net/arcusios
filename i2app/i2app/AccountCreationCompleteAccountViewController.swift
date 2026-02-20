@@ -49,7 +49,7 @@ class AccountCreationCompleteAccountViewController: UIViewController {
     super.viewDidLoad()
 
     if let titleFont = UIFont(name: "AvenirNext-Regular", size: 18) {
-      navigationController?.navigationBar.titleTextAttributes = [NSFontAttributeName: titleFont]
+      navigationController?.navigationBar.titleTextAttributes = [NSAttributedString.Key.font: titleFont]
     }
 
     presenter = AccountCreationCompleteAccountPresenter(delegate: self)
@@ -90,11 +90,11 @@ class AccountCreationCompleteAccountViewController: UIViewController {
         if normalFont != nil {
           normalFont = UIFont()
         }
-        let attributesBold: [String : Any] = [
-          NSFontAttributeName: boldFont
+        let attributesBold: [NSAttributedString.Key: Any] = [
+          .font: boldFont as Any
         ]
-        let attributesNormal: [String : Any] = [
-          NSFontAttributeName: normalFont
+        let attributesNormal: [NSAttributedString.Key: Any] = [
+          .font: normalFont as Any
         ]
         let personNameFormatted = name + ","
         let personNameAttributed = NSAttributedString(string: personNameFormatted, attributes: attributesBold)

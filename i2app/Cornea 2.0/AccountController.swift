@@ -298,7 +298,7 @@ extension AccountPlaceController {
   }
 }
 
-class AccountController: NSObject,
+@objcMembers class AccountController: NSObject,
   PlatformSwitchingController,
   UserAuthenticationController,
   CreateAccountController,
@@ -364,7 +364,7 @@ AccountPlaceController {
                                               place: NSNull())
   }
 
-  static func completedAccountStep(_ stepCompleted: AccountStateNew,
+  @objc static func completedAccountStep(_ stepCompleted: AccountStateNew,
                                    model: Model,
                                    withAccountModel accountModel: AccountModel) -> PMKPromise {
     return AccountCapabilityLegacy.signupTransition(accountModel,

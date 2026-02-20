@@ -167,7 +167,7 @@ ArcusProductCapability, BLEPairingPresenterProtocol {
             delegate?.onPairingError("Platform rejected request to start pairing.")
           }
         })
-        .addDisposableTo(disposeBag)
+        .disposed(by: disposeBag)
 
       // TODO: Listener of pairing timeout errors and invoke delegate method.
       // Events not implemented on the platform as of 2/26/18.
@@ -258,7 +258,7 @@ ArcusProductCapability, BLEPairingPresenterProtocol {
           KitDeviceDismissHelper.dismissKittedDevicesIfNeeded()
         }
       })
-      .addDisposableTo(disposeBag)
+      .disposed(by: disposeBag)
   }
 
   func abortPairing(subsystem: SubsystemModel? = SubsystemCache.sharedInstance.pairingSubsystem()) {
@@ -335,7 +335,7 @@ ArcusProductCapability, BLEPairingPresenterProtocol {
         }
         .subscribe(
           onNext: { _ in
-             single(.success())
+             single(.success(()))
         }, onError: { error in
           single(.error(error))
         })

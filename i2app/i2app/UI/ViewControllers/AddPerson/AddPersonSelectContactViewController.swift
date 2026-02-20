@@ -73,7 +73,7 @@ UITableViewDelegate, UITextFieldDelegate {
 
     let range: NSRange = NSRange(location: 0, length: text.count)
 
-    attributedString.addAttribute(NSKernAttributeName, value: 2.0, range: range)
+    attributedString.addAttribute(.kern, value: 2.0, range: range)
     textField.attributedText = attributedString
   }
 

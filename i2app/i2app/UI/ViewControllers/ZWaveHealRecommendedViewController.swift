@@ -23,7 +23,7 @@
 import Foundation
 import Cornea
 
-open class ZWaveHealRecommendedViewController: UIViewController {
+@objcMembers open class ZWaveHealRecommendedViewController: UIViewController {
 
   @IBOutlet weak var rebuildNow: UIButton!
   @IBOutlet weak var rebuildLater: UIButton!
@@ -84,16 +84,16 @@ open class ZWaveHealRecommendedViewController: UIViewController {
 
     titleLabel
       .attributedText = NSAttributedString(string: title,
-                                           attributes:[NSFontAttributeName: UIFont(name: "AvenirNext-Medium",
+                                           attributes:[NSAttributedString.Key.font: UIFont(name: "AvenirNext-Medium",
                                                                                    size: 18.0)!,
-                                                       NSKernAttributeName: 0.0,
-                                                       NSForegroundColorAttributeName: UIColor.white])
+                                                       NSAttributedString.Key.kern: 0.0,
+                                                       NSAttributedString.Key.foregroundColor: UIColor.white])
 
     descriptionLabel
       .attributedText = NSAttributedString(string:  description,
-                                           attributes: [NSFontAttributeName: UIFont(name: "AvenirNext-Medium",
+                                           attributes: [NSAttributedString.Key.font: UIFont(name: "AvenirNext-Medium",
                                                                                     size: 14.0)!,
-                                                        NSKernAttributeName: 0.0])
+                                                        NSAttributedString.Key.kern: 0.0])
 
   }
 
@@ -111,7 +111,7 @@ open class ZWaveHealRecommendedViewController: UIViewController {
     self.addDarkOverlay(BackgroupOverlayLightLevel)
   }
 
-  func onUserCancelled (_ sender: AnyObject!) {
+  @objc func onUserCancelled (_ sender: AnyObject!) {
 
     // Stooopid: Have to pop back to the dashboard before showing modal VC, otherwise, 
     // we can't dismiss ZWaveRebuildLaterViewController due to issue 
@@ -125,7 +125,7 @@ open class ZWaveHealRecommendedViewController: UIViewController {
     navigationController.present(nextViewController, animated: true, completion: nil)
   }
 
-  func onUserDidNotCancel (_ sender: AnyObject!) {
+  @objc func onUserDidNotCancel (_ sender: AnyObject!) {
     // Nothing to do
   }
 

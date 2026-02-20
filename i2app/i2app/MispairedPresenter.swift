@@ -88,7 +88,7 @@ public class MispairedPresenter: MispairedPresenterProtocol,
               self?.succeed()
             }
           })
-          .addDisposableTo(disposeBag)
+          .disposed(by: disposeBag)
       }
 
       if force {
@@ -113,7 +113,7 @@ public class MispairedPresenter: MispairedPresenterProtocol,
           self?.delegate?.onShowRemovalSteps(FactoryResetStepModel.fromSteps(response.getSteps()))
         }
       })
-      .addDisposableTo(disposeBag)
+      .disposed(by: disposeBag)
     } catch {
       self.delegate?.onError("An error occured trying to remove the device.")
     }

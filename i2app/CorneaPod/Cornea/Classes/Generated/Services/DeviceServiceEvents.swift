@@ -95,7 +95,7 @@ public class DeviceServiceSyncDevicesRequest: ClientMessage, ArcusClientRequest 
   
 }
 
-public class DeviceServiceSyncDevicesResponse: SessionEvent {
+@objcMembers public class DeviceServiceSyncDevicesResponse: SessionEvent {
   
   
   /** A map from person id to SHA-1 hashed pin for that person */

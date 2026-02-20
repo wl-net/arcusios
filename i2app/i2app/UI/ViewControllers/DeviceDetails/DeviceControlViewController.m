@@ -376,8 +376,8 @@ static UIImageView *_arcusImageView;
     
     _centerDevice = deviceController;
     [self.contentView addSubview:_centerDevice.view];
-    [_centerDevice.view autoPinToTopLayoutGuideOfViewController:self withInset:0.0f];
-    [_centerDevice.view autoPinToBottomLayoutGuideOfViewController:self withInset:0.0f];
+    [_centerDevice.view autoPinEdgeToSuperviewEdge:ALEdgeTop];
+    [_centerDevice.view autoPinEdgeToSuperviewEdge:ALEdgeBottom];
     [_centerDevice.view autoSetDimension:ALDimensionWidth toSize:_centerWidth];
     _centerPosition = [_centerDevice.view autoAlignAxisToSuperviewAxis:ALAxisVertical];
     [_centerDevice centerMode];
@@ -393,8 +393,8 @@ static UIImageView *_arcusImageView;
     else {
         [self.contentView addSubview:_leftDevice.view];
     }
-    [_leftDevice.view autoPinToTopLayoutGuideOfViewController:self withInset:0.0f];
-    [_leftDevice.view autoPinToBottomLayoutGuideOfViewController:self withInset:0.0f];
+    [_leftDevice.view autoPinEdgeToSuperviewEdge:ALEdgeTop];
+    [_leftDevice.view autoPinEdgeToSuperviewEdge:ALEdgeBottom];
     [_leftDevice.view autoSetDimension:ALDimensionWidth toSize:_centerWidth];
     _leftPosition = [_leftDevice.view autoAlignAxisToSuperviewAxis:ALAxisVertical];
     
@@ -409,8 +409,8 @@ static UIImageView *_arcusImageView;
     else {
         [self.contentView addSubview:_rightDevice.view];
     }
-    [_rightDevice.view autoPinToTopLayoutGuideOfViewController:self withInset:0.0f];
-    [_rightDevice.view autoPinToBottomLayoutGuideOfViewController:self withInset:0.0f];
+    [_rightDevice.view autoPinEdgeToSuperviewEdge:ALEdgeTop];
+    [_rightDevice.view autoPinEdgeToSuperviewEdge:ALEdgeBottom];
     [_rightDevice.view autoSetDimension:ALDimensionWidth toSize:_centerWidth];
     _rightPosition = [_rightDevice.view autoAlignAxisToSuperviewAxis:ALAxisVertical];
     

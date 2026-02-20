@@ -88,7 +88,7 @@ public class HubBackupBackupRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubBackupBackupResponse: SessionEvent {
+@objcMembers public class HubBackupBackupResponse: SessionEvent {
   
   
   /** A Base 64 encoded binary blob. */
@@ -154,7 +154,7 @@ public class HubBackupRestoreRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubBackupRestoreResponse: SessionEvent {
+@objcMembers public class HubBackupRestoreResponse: SessionEvent {
   
 }
 

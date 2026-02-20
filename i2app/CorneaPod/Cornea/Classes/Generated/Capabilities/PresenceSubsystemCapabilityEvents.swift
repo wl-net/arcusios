@@ -85,7 +85,7 @@ public class PresenceSubsystemGetPresenceAnalysisRequest: ClientMessage, ArcusCl
   
 }
 
-public class PresenceSubsystemGetPresenceAnalysisResponse: SessionEvent {
+@objcMembers public class PresenceSubsystemGetPresenceAnalysisResponse: SessionEvent {
   
   
   /**  */

@@ -103,7 +103,7 @@ class ZWRebuildPresenter: ZWRebuildPresenterProtocol,
             self?.finished = true
           }
         })
-        .addDisposableTo(disposeBag)
+        .disposed(by: disposeBag)
       } catch {
         self.delegate?.onError("An error occured attempting to cancel the Z-wave heal.")
       }
@@ -123,7 +123,7 @@ class ZWRebuildPresenter: ZWRebuildPresenterProtocol,
             }
           }
         })
-        .addDisposableTo(disposeBag)
+        .disposed(by: disposeBag)
     }
   }
   

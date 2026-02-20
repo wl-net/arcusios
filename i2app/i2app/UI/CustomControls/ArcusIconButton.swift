@@ -263,9 +263,9 @@ enum ArcusIconButtonIconSide: String {
     if wideSpacing {
       kern = kKerningValue
     }
-    let attributes: [String : AnyObject] = [NSFontAttributeName: font,
-                                            NSKernAttributeName: kern as AnyObject,
-                                            NSForegroundColorAttributeName: buttonTextColor.cgColor]
+    let attributes: [NSAttributedString.Key: Any] = [.font: font,
+                                            .kern: kern as AnyObject,
+                                            .foregroundColor: buttonTextColor.cgColor]
 
     var title: String = titleText
     if allCaps {
@@ -332,7 +332,7 @@ enum ArcusIconButtonIconSide: String {
     let imageMask = CAShapeLayer()
     imageMask.bounds = AVMakeRect(aspectRatio: size, insideRect: containingRect)
     imageMask.contents = image.cgImage
-    imageMask.fillMode = kCAFillRuleEvenOdd
+    imageMask.fillRule = .evenOdd
     imageMask.position = CGPoint(x: containingRect.midX,
                                  y: containingRect.midY)
 
@@ -341,7 +341,7 @@ enum ArcusIconButtonIconSide: String {
 
   fileprivate func textMask(_ padding: CGFloat, iconSide: String) -> ArcusVerticallyCenteredTextLayer {
     let textMask = ArcusVerticallyCenteredTextLayer()
-    textMask.alignmentMode = kCAAlignmentCenter
+    textMask.alignmentMode = CATextLayerAlignmentMode.center
     textMask.bounds = bounds
     textMask.contentsScale = UIScreen.main.scale
     textMask.foregroundColor = UIColor.black.cgColor
@@ -351,7 +351,7 @@ enum ArcusIconButtonIconSide: String {
                                      padding: padding,
                                      side: iconSide)
     textMask.string = attributedTitle
-    textMask.truncationMode = kCATruncationNone
+    textMask.truncationMode = CATextLayerTruncationMode.none
     textMask.isWrapped = false
 
     return textMask
@@ -361,7 +361,7 @@ enum ArcusIconButtonIconSide: String {
     let mask = CAShapeLayer()
     mask.bounds = bounds
     mask.fillColor = UIColor.clear.cgColor
-    mask.fillMode = kCAFillRuleEvenOdd
+    mask.fillRule = .evenOdd
     mask.position = CGPoint(x: bounds.midX,
                             y: bounds.midY)
 

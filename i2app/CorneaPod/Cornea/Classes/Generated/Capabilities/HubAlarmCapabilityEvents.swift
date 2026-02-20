@@ -195,7 +195,7 @@ public class HubAlarmActivateRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubAlarmActivateResponse: SessionEvent {
+@objcMembers public class HubAlarmActivateResponse: SessionEvent {
   
 }
 
@@ -229,7 +229,7 @@ public class HubAlarmSuspendRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubAlarmSuspendResponse: SessionEvent {
+@objcMembers public class HubAlarmSuspendResponse: SessionEvent {
   
 }
 
@@ -355,7 +355,7 @@ public class HubAlarmArmRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubAlarmArmResponse: SessionEvent {
+@objcMembers public class HubAlarmArmResponse: SessionEvent {
   
   
   /** The time at which the security system will be armed. */
@@ -415,7 +415,7 @@ public class HubAlarmDisarmRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubAlarmDisarmResponse: SessionEvent {
+@objcMembers public class HubAlarmDisarmResponse: SessionEvent {
   
 }
 
@@ -476,7 +476,7 @@ public class HubAlarmPanicRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubAlarmPanicResponse: SessionEvent {
+@objcMembers public class HubAlarmPanicResponse: SessionEvent {
   
 }
 
@@ -510,7 +510,7 @@ public class HubAlarmClearIncidentRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubAlarmClearIncidentResponse: SessionEvent {
+@objcMembers public class HubAlarmClearIncidentResponse: SessionEvent {
   
 }
 

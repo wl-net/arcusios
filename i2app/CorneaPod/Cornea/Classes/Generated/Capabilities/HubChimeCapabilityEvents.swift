@@ -61,7 +61,7 @@ public class HubChimeChimeRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubChimeChimeResponse: SessionEvent {
+@objcMembers public class HubChimeChimeResponse: SessionEvent {
   
 }
 

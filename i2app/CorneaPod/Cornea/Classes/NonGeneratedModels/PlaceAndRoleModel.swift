@@ -22,7 +22,7 @@
 
 import Foundation
 
-@objc
+@objcMembers
 public class PlaceAndRoleModel: NSObject {
 
   public static let ownerString = "OWNER"

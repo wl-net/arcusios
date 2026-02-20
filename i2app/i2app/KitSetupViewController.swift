@@ -112,7 +112,7 @@ PairingCustomizationPresenter {
           self?.handleApplicationDidBecomeActive()
         }
       })
-      .addDisposableTo(disposeBag)
+      .disposed(by: disposeBag)
   }
   
   private func handleApplicationDidBecomeActive() {

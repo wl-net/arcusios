@@ -199,7 +199,7 @@ public class PairingDeviceCustomizeRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class PairingDeviceCustomizeResponse: SessionEvent {
+@objcMembers public class PairingDeviceCustomizeResponse: SessionEvent {
   
   
   /** The customization actions for the given device. */
@@ -252,7 +252,7 @@ public class PairingDeviceAddCustomizationRequest: ClientMessage, ArcusClientReq
   
 }
 
-public class PairingDeviceAddCustomizationResponse: SessionEvent {
+@objcMembers public class PairingDeviceAddCustomizationResponse: SessionEvent {
   
 }
 
@@ -287,7 +287,7 @@ public class PairingDeviceDismissRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class PairingDeviceDismissResponse: SessionEvent {
+@objcMembers public class PairingDeviceDismissResponse: SessionEvent {
   
 }
 
@@ -321,7 +321,7 @@ public class PairingDeviceRemoveRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class PairingDeviceRemoveResponse: SessionEvent {
+@objcMembers public class PairingDeviceRemoveResponse: SessionEvent {
   
   
   /** The mode of removal. */
@@ -377,7 +377,7 @@ public class PairingDeviceForceRemoveRequest: ClientMessage, ArcusClientRequest 
   
 }
 
-public class PairingDeviceForceRemoveResponse: SessionEvent {
+@objcMembers public class PairingDeviceForceRemoveResponse: SessionEvent {
   
 }
 

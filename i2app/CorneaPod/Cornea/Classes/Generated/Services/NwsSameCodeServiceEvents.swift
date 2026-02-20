@@ -75,7 +75,7 @@ public class NwsSameCodeServiceListSameCountiesRequest: ClientMessage, ArcusClie
   
 }
 
-public class NwsSameCodeServiceListSameCountiesResponse: SessionEvent {
+@objcMembers public class NwsSameCodeServiceListSameCountiesResponse: SessionEvent {
   
   
   /**  */
@@ -113,7 +113,7 @@ public class NwsSameCodeServiceListSameStatesRequest: ClientMessage, ArcusClient
   
 }
 
-public class NwsSameCodeServiceListSameStatesResponse: SessionEvent {
+@objcMembers public class NwsSameCodeServiceListSameStatesResponse: SessionEvent {
   
   
   /**  */
@@ -172,7 +172,7 @@ public class NwsSameCodeServiceGetSameCodeRequest: ClientMessage, ArcusClientReq
   
 }
 
-public class NwsSameCodeServiceGetSameCodeResponse: SessionEvent {
+@objcMembers public class NwsSameCodeServiceGetSameCodeResponse: SessionEvent {
   
   
   /**  */

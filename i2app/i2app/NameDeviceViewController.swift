@@ -233,7 +233,7 @@ extension NameDeviceViewController: ScrollViewKeyboardAnimatable {
 extension NameDeviceViewController: ImagePickerViewable {
   
   func imagePickerController(_ picker: UIImagePickerController,
-                             didFinishPickingMediaWithInfo info: [String : Any]) {
+                             didFinishPickingMediaWithInfo info: [UIImagePickerController.InfoKey: Any]) {
     nameDeviceViewModel.deviceImage = getPickedMedia(withInfo: info)
     updateViews()
     dismiss(animated: true, completion: nil)

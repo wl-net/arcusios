@@ -23,7 +23,7 @@
 import NetworkExtension
 //import NetworkExtension.NEHotspotHelper
 
-@objc class WSSPairingNetworkSettingsViewController: BaseDeviceStepViewController,
+@objcMembers class WSSPairingNetworkSettingsViewController: BaseDeviceStepViewController,
   UITableViewDataSource,
   UITableViewDelegate,
   UITextFieldDelegate,
@@ -37,8 +37,8 @@ ArcusInputAccessoryProtocol {
     didSet {
       textFieldInputAccessoryView.inputDelegate = self
       textFieldInputAccessoryView.doneButton
-        .setTitleTextAttributes([NSForegroundColorAttributeName: UIColor.white],
-                                for: UIControlState())
+        .setTitleTextAttributes([NSAttributedString.Key.foregroundColor: UIColor.white],
+                                for: UIControl.State())
     }
   }
   @IBOutlet var tableViewBottomSpacingConstraint: NSLayoutConstraint!
@@ -137,7 +137,7 @@ ArcusInputAccessoryProtocol {
   func configureTableView() {
     tableView.backgroundColor = UIColor.clear
     tableView.backgroundView = nil
-    tableView.rowHeight = UITableViewAutomaticDimension
+    tableView.rowHeight = UITableView.automaticDimension
     tableView.estimatedRowHeight = 70
   }
 

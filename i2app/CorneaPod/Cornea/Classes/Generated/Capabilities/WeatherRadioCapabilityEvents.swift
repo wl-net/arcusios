@@ -81,7 +81,7 @@ public class WeatherRadioScanStationsRequest: ClientMessage, ArcusClientRequest 
   
 }
 
-public class WeatherRadioScanStationsResponse: SessionEvent {
+@objcMembers public class WeatherRadioScanStationsResponse: SessionEvent {
   
   
   /** The list of stations discovered during the scan, like [ {&#x27;id&#x27;:1, &#x27;freq&#x27;:&#x27;106.240 MHz&#x27;, &#x27;rssi&#x27;:-67.0}, ... ] */
@@ -141,7 +141,7 @@ public class WeatherRadioPlayStationRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class WeatherRadioPlayStationResponse: SessionEvent {
+@objcMembers public class WeatherRadioPlayStationResponse: SessionEvent {
   
 }
 
@@ -175,7 +175,7 @@ public class WeatherRadioStopPlayingStationRequest: ClientMessage, ArcusClientRe
   
 }
 
-public class WeatherRadioStopPlayingStationResponse: SessionEvent {
+@objcMembers public class WeatherRadioStopPlayingStationResponse: SessionEvent {
   
 }
 
@@ -222,7 +222,7 @@ public class WeatherRadioSelectStationRequest: ClientMessage, ArcusClientRequest
   
 }
 
-public class WeatherRadioSelectStationResponse: SessionEvent {
+@objcMembers public class WeatherRadioSelectStationResponse: SessionEvent {
   
 }
 

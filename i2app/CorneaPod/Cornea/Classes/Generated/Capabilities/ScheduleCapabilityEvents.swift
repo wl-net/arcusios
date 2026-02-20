@@ -64,7 +64,7 @@ public class ScheduleDeleteRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class ScheduleDeleteResponse: SessionEvent {
+@objcMembers public class ScheduleDeleteResponse: SessionEvent {
   
 }
 
@@ -111,7 +111,7 @@ public class ScheduleDeleteCommandRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class ScheduleDeleteCommandResponse: SessionEvent {
+@objcMembers public class ScheduleDeleteCommandResponse: SessionEvent {
   
 }
 

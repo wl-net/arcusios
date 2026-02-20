@@ -120,7 +120,7 @@ public class CameraStartStreamingRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class CameraStartStreamingResponse: SessionEvent {
+@objcMembers public class CameraStartStreamingResponse: SessionEvent {
   
 }
 

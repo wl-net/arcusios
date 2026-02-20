@@ -100,7 +100,7 @@ public class HubAdvancedRestartRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubAdvancedRestartResponse: SessionEvent {
+@objcMembers public class HubAdvancedRestartResponse: SessionEvent {
   
 }
 
@@ -134,7 +134,7 @@ public class HubAdvancedRebootRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubAdvancedRebootResponse: SessionEvent {
+@objcMembers public class HubAdvancedRebootResponse: SessionEvent {
   
 }
 
@@ -218,7 +218,7 @@ public class HubAdvancedFirmwareUpdateRequest: ClientMessage, ArcusClientRequest
   
 }
 
-public class HubAdvancedFirmwareUpdateResponse: SessionEvent {
+@objcMembers public class HubAdvancedFirmwareUpdateResponse: SessionEvent {
   
   
   /** A status indicating status of the firmware update */
@@ -269,7 +269,7 @@ public class HubAdvancedFactoryResetRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubAdvancedFactoryResetResponse: SessionEvent {
+@objcMembers public class HubAdvancedFactoryResetResponse: SessionEvent {
   
 }
 
@@ -316,7 +316,7 @@ public class HubAdvancedGetKnownDevicesRequest: ClientMessage, ArcusClientReques
   
 }
 
-public class HubAdvancedGetKnownDevicesResponse: SessionEvent {
+@objcMembers public class HubAdvancedGetKnownDevicesResponse: SessionEvent {
   
   
   /** The list of protocol addresses known to the hub. */
@@ -368,7 +368,7 @@ public class HubAdvancedGetDeviceInfoRequest: ClientMessage, ArcusClientRequest 
   
 }
 
-public class HubAdvancedGetDeviceInfoResponse: SessionEvent {
+@objcMembers public class HubAdvancedGetDeviceInfoResponse: SessionEvent {
   
   
   /** Alway true. */

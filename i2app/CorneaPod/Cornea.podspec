@@ -23,8 +23,8 @@ Pod::Spec.new do |s|
   s.author           = { 'Arcus Smart Home' => '' }
   s.source           = { :path => "." }
 
-  s.ios.deployment_target = '8.0'
-  s.swift_version = '3.2'
+  s.ios.deployment_target = '10.0'
+  s.swift_version = '4.2'
   s.source_files = 'Cornea/Classes/**/*', 'Cornea/Classes/**/**/*' # Only have 2 Levels of Files
   
   # s.resource_bundles = {
@@ -38,8 +38,8 @@ Pod::Spec.new do |s|
   s.dependency  'PromiseKit/Promise'
   s.dependency  'CocoaLumberjack/Swift', '~> 3.0'
   s.dependency  'Locksmith', '4.0'
-  s.dependency  'Starscream', '3.0.6'
+  s.dependency  'Starscream', '3.1.1'
   s.dependency  'RxSwift'
-  s.dependency  'RxSwiftExt', '2.5.1'
+  s.dependency  'RxSwiftExt', '3.4.0'
   s.dependency  'RxReachability'
 end

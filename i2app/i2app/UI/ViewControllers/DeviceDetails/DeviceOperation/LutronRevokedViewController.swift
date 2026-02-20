@@ -29,7 +29,7 @@ class LutronRevokedViewController: UIViewController {
 
   var presenter: LutronDeviceFetchingPresenterProtocol!
 
-  static func create() -> LutronRevokedViewController? {
+  @objc static func create() -> LutronRevokedViewController? {
     let storyboard = UIStoryboard(name: "DeviceOperation", bundle: nil)
     if let vc = storyboard.instantiateViewController(withIdentifier: "LutronRevokedViewController")
       as? LutronRevokedViewController {

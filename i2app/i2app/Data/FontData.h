@@ -180,22 +180,22 @@ typedef enum {
 + (FontData *)createFontData:(FontType)fontType size:(float)size blackColor:(BOOL)blackColor space:(BOOL)space alpha:(BOOL)alpha;
 + (FontData *)createFontData:(FontType)fontType size:(float)size blackColor:(BOOL)blackColor space:(BOOL)space alpha:(BOOL)alpha underline:(BOOL)underline;
 
-- (NSDictionary *)getFontDictionary;
+- (NSDictionary<NSAttributedStringKey, id> *)getFontDictionary;
 - (NSAttributedString *)getFontAttributed:(NSString *)text;
 
-+ (NSDictionary *)getItalicFontWithColor:(UIColor *)fontColor size:(float)size kerning:(float)kerning;
-+ (NSDictionary *)getWhiteFontWithSize:(float)size bold:(BOOL)bold;
-+ (NSDictionary *)getWhiteFontWithSize:(float)size bold:(BOOL)bold kerning:(float)kerning;
-+ (NSDictionary *)getBlackFontWithSize:(float)size bold:(BOOL)bold;
-+ (NSDictionary *)getBlackFontWithSize:(float)size bold:(BOOL)bold kerning:(float)kerning;
-+ (NSDictionary *)getFontWithSize:(float)size bold:(BOOL)bold kerning:(float)kerning color:(UIColor *)color;
-+ (NSDictionary *)getFontWithSize:(float)size
++ (NSDictionary<NSAttributedStringKey, id> *)getItalicFontWithColor:(UIColor *)fontColor size:(float)size kerning:(float)kerning;
++ (NSDictionary<NSAttributedStringKey, id> *)getWhiteFontWithSize:(float)size bold:(BOOL)bold;
++ (NSDictionary<NSAttributedStringKey, id> *)getWhiteFontWithSize:(float)size bold:(BOOL)bold kerning:(float)kerning;
++ (NSDictionary<NSAttributedStringKey, id> *)getBlackFontWithSize:(float)size bold:(BOOL)bold;
++ (NSDictionary<NSAttributedStringKey, id> *)getBlackFontWithSize:(float)size bold:(BOOL)bold kerning:(float)kerning;
++ (NSDictionary<NSAttributedStringKey, id> *)getFontWithSize:(float)size bold:(BOOL)bold kerning:(float)kerning color:(UIColor *)color;
++ (NSDictionary<NSAttributedStringKey, id> *)getFontWithSize:(float)size
                              bold:(BOOL)bold
                           kerning:(float)kerning
                             color:(UIColor *)color
                         alignment:(NSTextAlignment)textAlignment;
 
-+ (NSDictionary *)getFont:(FontDataType) type;
++ (NSDictionary<NSAttributedStringKey, id> *)getFont:(FontDataType) type;
 + (NSAttributedString *)getString:(NSString *)str withFont:(FontDataType) type;
 + (NSAttributedString *)getString:(NSString *)str andString2:(NSString *)str2 withCombineFont:(FontDataCombineType)type;
 + (NSAttributedString *)getString:(NSString *)str andString2:(NSString *)str2 withFont:(FontDataType)type andFont2:(FontDataType) type2;

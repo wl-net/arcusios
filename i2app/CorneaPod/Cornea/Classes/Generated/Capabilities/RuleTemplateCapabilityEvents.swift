@@ -101,7 +101,7 @@ public class RuleTemplateCreateRuleRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class RuleTemplateCreateRuleResponse: SessionEvent {
+@objcMembers public class RuleTemplateCreateRuleResponse: SessionEvent {
   
   
   /** The address of the created rule */
@@ -153,7 +153,7 @@ public class RuleTemplateResolveRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class RuleTemplateResolveResponse: SessionEvent {
+@objcMembers public class RuleTemplateResolveResponse: SessionEvent {
   
   
   /** The resolved selectors for the rule template */

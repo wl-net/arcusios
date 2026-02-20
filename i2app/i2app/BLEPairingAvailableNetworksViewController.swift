@@ -220,7 +220,7 @@ class BLEPairingAvailableNetworksViewController: UIViewController, ArcusBLEAvail
       .disposed(by: backSubjectDisposeBag)
 
     bleClient.isBLEAvailable()
-      .shareReplay(1)
+      .share(replay: 1, scope: .whileConnected)
       .filter { available in
         return available == false
       }
@@ -232,26 +232,26 @@ class BLEPairingAvailableNetworksViewController: UIViewController, ArcusBLEAvail
   }
 
   private func bindTableView() {
-    let dataSource = RxTableViewSectionedReloadDataSource<BLESectionType>()
+    let dataSource = RxTableViewSectionedReloadDataSource<BLESectionType>(
+      configureCell: {(dataSource, tableView, indexPath, row) -> UITableViewCell in
+        let sectionSource = dataSource[indexPath]
 
-    dataSource.configureCell = {(dataSource, tableView, indexPath, row) -> UITableViewCell in
-      let sectionSource = dataSource[indexPath]
+        if let model = sectionSource.viewModel as? WiFiScanItem,
+          let cell = tableView.dequeueReusableCell(withIdentifier: "wifiCell") as? BLEWifiScanTableViewCell {
+          cell.nameLabel.text = model.ssid
+          cell.wifiSignalIcon.image = WiFiScanItem.imageForSignalStrength(model.signal,
+                                                                          security: model.security)
 
-      if let model = sectionSource.viewModel as? WiFiScanItem,
-        let cell = tableView.dequeueReusableCell(withIdentifier: "wifiCell") as? BLEWifiScanTableViewCell {
-        cell.nameLabel.text = model.ssid
-        cell.wifiSignalIcon.image = WiFiScanItem.imageForSignalStrength(model.signal,
-                                                                        security: model.security)
+          return cell
+        } else if let manualString = sectionSource.viewModel as? String,
+          let cell = tableView.dequeueReusableCell(withIdentifier: "manualCell") as? BLEManualConfigTableViewCell {
+          cell.configLabel.text = manualString
 
-        return cell
-      } else if let manualString = sectionSource.viewModel as? String,
-        let cell = tableView.dequeueReusableCell(withIdentifier: "manualCell") as? BLEManualConfigTableViewCell {
-        cell.configLabel.text = manualString
-
-        return cell
+          return cell
+        }
+        return UITableViewCell()
       }
-      return UITableViewCell()
-    }
+    )
 
     wifiNetworksDataSource(bleClient)
       .bind(to: tableView.rx.items(dataSource: dataSource))

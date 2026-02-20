@@ -76,7 +76,7 @@ class AlarmIncidentRoutingDriver: ArcusRoutingDriver, AlarmSubsystemController {
         // Process subsystem change.
         self?.onSubsystemChange()
       })
-      .addDisposableTo(disposeBag)
+      .disposed(by: disposeBag)
   }
 
   func observeSessionEvents(_ session: RxSwiftSession) {
@@ -88,7 +88,7 @@ class AlarmIncidentRoutingDriver: ArcusRoutingDriver, AlarmSubsystemController {
         // Clear current subystem and incidentId
         self?.clearState()
       })
-      .addDisposableTo(disposeBag)
+      .disposed(by: disposeBag)
   }
 
   func observeSettingsEvents(_ settings: RxSwiftSettings) {
@@ -102,7 +102,7 @@ class AlarmIncidentRoutingDriver: ArcusRoutingDriver, AlarmSubsystemController {
         self?.onSubsystemChange()
         self?.clearState()
       })
-      .addDisposableTo(disposeBag)
+      .disposed(by: disposeBag)
   }
 
   func onSubsystemChange() {

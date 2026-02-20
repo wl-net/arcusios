@@ -176,7 +176,7 @@ public class PlaceListDevicesRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class PlaceListDevicesResponse: SessionEvent {
+@objcMembers public class PlaceListDevicesResponse: SessionEvent {
   
   
   /** The list of devices associated with this place */
@@ -215,7 +215,7 @@ public class PlaceGetHubRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class PlaceGetHubResponse: SessionEvent {
+@objcMembers public class PlaceGetHubResponse: SessionEvent {
   
   
   /** The hub associated with this place or null if no hub has been registered at this location */
@@ -267,7 +267,7 @@ public class PlaceStartAddingDevicesRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class PlaceStartAddingDevicesResponse: SessionEvent {
+@objcMembers public class PlaceStartAddingDevicesResponse: SessionEvent {
   
 }
 
@@ -301,7 +301,7 @@ public class PlaceStopAddingDevicesRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class PlaceStopAddingDevicesResponse: SessionEvent {
+@objcMembers public class PlaceStopAddingDevicesResponse: SessionEvent {
   
 }
 
@@ -348,7 +348,7 @@ public class PlaceRegisterHubRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class PlaceRegisterHubResponse: SessionEvent {
+@objcMembers public class PlaceRegisterHubResponse: SessionEvent {
   
 }
 
@@ -405,7 +405,7 @@ public class PlaceAddPersonRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class PlaceAddPersonResponse: SessionEvent {
+@objcMembers public class PlaceAddPersonResponse: SessionEvent {
   
   
   /** The address of the person added. */
@@ -444,7 +444,7 @@ public class PlaceListPersonsRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class PlaceListPersonsResponse: SessionEvent {
+@objcMembers public class PlaceListPersonsResponse: SessionEvent {
   
   
   /** The list of persons who have access to this place. */
@@ -483,7 +483,7 @@ public class PlaceListPersonsWithAccessRequest: ClientMessage, ArcusClientReques
   
 }
 
-public class PlaceListPersonsWithAccessResponse: SessionEvent {
+@objcMembers public class PlaceListPersonsWithAccessResponse: SessionEvent {
   
   
   /** The list of people with their role at this place */
@@ -543,7 +543,7 @@ public class PlaceListDashboardEntriesRequest: ClientMessage, ArcusClientRequest
   
 }
 
-public class PlaceListDashboardEntriesResponse: SessionEvent {
+@objcMembers public class PlaceListDashboardEntriesResponse: SessionEvent {
   
   
   /** The token to use for getting the next page, if null there is no next page */
@@ -607,7 +607,7 @@ public class PlaceListHistoryEntriesRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class PlaceListHistoryEntriesResponse: SessionEvent {
+@objcMembers public class PlaceListHistoryEntriesResponse: SessionEvent {
   
   
   /** The token to use for getting the next page, if null there is no next page */
@@ -650,7 +650,7 @@ public class PlaceDeleteRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class PlaceDeleteResponse: SessionEvent {
+@objcMembers public class PlaceDeleteResponse: SessionEvent {
   
 }
 
@@ -721,7 +721,7 @@ public class PlaceCreateInvitationRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class PlaceCreateInvitationResponse: SessionEvent {
+@objcMembers public class PlaceCreateInvitationResponse: SessionEvent {
   
   
   /** The default invitation */
@@ -773,7 +773,7 @@ public class PlaceSendInvitationRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class PlaceSendInvitationResponse: SessionEvent {
+@objcMembers public class PlaceSendInvitationResponse: SessionEvent {
   
 }
 
@@ -807,7 +807,7 @@ public class PlacePendingInvitationsRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class PlacePendingInvitationsResponse: SessionEvent {
+@objcMembers public class PlacePendingInvitationsResponse: SessionEvent {
   
   
   /** The list of all pending invitations sent for this place */
@@ -859,7 +859,7 @@ public class PlaceCancelInvitationRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class PlaceCancelInvitationResponse: SessionEvent {
+@objcMembers public class PlaceCancelInvitationResponse: SessionEvent {
   
 }
 
@@ -907,7 +907,7 @@ public class PlaceUpdateAddressRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class PlaceUpdateAddressResponse: SessionEvent {
+@objcMembers public class PlaceUpdateAddressResponse: SessionEvent {
   
 }
 
@@ -955,7 +955,7 @@ public class PlaceRegisterHubV2Request: ClientMessage, ArcusClientRequest {
   
 }
 
-public class PlaceRegisterHubV2Response: SessionEvent {
+@objcMembers public class PlaceRegisterHubV2Response: SessionEvent {
   
   
   /** The current state of the hub */

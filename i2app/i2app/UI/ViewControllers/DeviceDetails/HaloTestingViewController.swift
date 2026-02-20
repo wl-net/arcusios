@@ -35,7 +35,7 @@ class HaloTestingViewController: UIViewController {
   @IBOutlet weak var getSupportButton: ArcusButton!
   @IBOutlet weak var successLineTopConstraint: NSLayoutConstraint!
 
-  class func create(_ deviceModel: DeviceModel) -> HaloTestingViewController {
+  @objc class func create(_ deviceModel: DeviceModel) -> HaloTestingViewController {
     let viewController: HaloTestingViewController? = UIStoryboard(name: "DeviceDetailSettingHalo", bundle:nil)
       .instantiateViewController(withIdentifier: "HaloTestingViewController")
       as? HaloTestingViewController
@@ -112,7 +112,7 @@ class HaloTestingViewController: UIViewController {
     }
   }
 
-  func remoteTestResultStateChanged(_ notification: Notification) {
+  @objc func remoteTestResultStateChanged(_ notification: Notification) {
     DispatchQueue.main.async(execute: {
       self.hideGif()
       self.updateLastTestingStatus()

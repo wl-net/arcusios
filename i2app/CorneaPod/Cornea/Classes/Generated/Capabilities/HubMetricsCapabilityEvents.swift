@@ -107,7 +107,7 @@ public class HubMetricsStartMetricsJobRequest: ClientMessage, ArcusClientRequest
   
 }
 
-public class HubMetricsStartMetricsJobResponse: SessionEvent {
+@objcMembers public class HubMetricsStartMetricsJobResponse: SessionEvent {
   
 }
 
@@ -154,7 +154,7 @@ public class HubMetricsEndMetricsJobsRequest: ClientMessage, ArcusClientRequest 
   
 }
 
-public class HubMetricsEndMetricsJobsResponse: SessionEvent {
+@objcMembers public class HubMetricsEndMetricsJobsResponse: SessionEvent {
   
 }
 
@@ -201,7 +201,7 @@ public class HubMetricsGetMetricsJobInfoRequest: ClientMessage, ArcusClientReque
   
 }
 
-public class HubMetricsGetMetricsJobInfoResponse: SessionEvent {
+@objcMembers public class HubMetricsGetMetricsJobInfoResponse: SessionEvent {
   
   
   /** How often to get metrics get updates. */
@@ -257,7 +257,7 @@ public class HubMetricsListMetricsRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubMetricsListMetricsResponse: SessionEvent {
+@objcMembers public class HubMetricsListMetricsResponse: SessionEvent {
   
   
   /** The names of all metrics matching the regex. */
@@ -296,7 +296,7 @@ public class HubMetricsGetStoredMetricsRequest: ClientMessage, ArcusClientReques
   
 }
 
-public class HubMetricsGetStoredMetricsResponse: SessionEvent {
+@objcMembers public class HubMetricsGetStoredMetricsResponse: SessionEvent {
   
   
   /** A gzip compressed and base64 encoded list&lt;HubMetric&gt;. */

@@ -134,7 +134,7 @@ public class HaloStartHushRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HaloStartHushResponse: SessionEvent {
+@objcMembers public class HaloStartHushResponse: SessionEvent {
   
   
   /** Was the halo in a proper state to start hush: smoke per-alert or smoke alert (but not denied due to &gt;4% UL requirement). */
@@ -193,7 +193,7 @@ public class HaloSendHushRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HaloSendHushResponse: SessionEvent {
+@objcMembers public class HaloSendHushResponse: SessionEvent {
   
 }
 
@@ -227,7 +227,7 @@ public class HaloCancelHushRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HaloCancelHushResponse: SessionEvent {
+@objcMembers public class HaloCancelHushResponse: SessionEvent {
   
 }
 
@@ -261,7 +261,7 @@ public class HaloStartTestRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HaloStartTestResponse: SessionEvent {
+@objcMembers public class HaloStartTestResponse: SessionEvent {
   
 }
 

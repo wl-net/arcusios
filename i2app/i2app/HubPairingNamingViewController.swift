@@ -133,7 +133,7 @@ class HubPairingNamingViewController: UIViewController, HubPairingNamingPresente
     removeScleraBackButton()
     addScleraStyleToNavigationTitle()
     deviceImageView.layer.cornerRadius = self.deviceImageView.frame.size.width/2.0
-    deviceImageView.contentMode = UIViewContentMode.scaleAspectFill
+    deviceImageView.contentMode = UIView.ContentMode.scaleAspectFill
     deviceImageView.clipsToBounds = true
 
     nameTextField.inlineValidation = {
@@ -176,7 +176,7 @@ extension HubPairingNamingViewController: ScrollViewKeyboardAnimatable {
 extension HubPairingNamingViewController: ImagePickerViewable {
 
   func imagePickerController(_ picker: UIImagePickerController,
-                             didFinishPickingMediaWithInfo info: [String : Any]) {
+                             didFinishPickingMediaWithInfo info: [UIImagePickerController.InfoKey: Any]) {
     nameHubViewModel.deviceImage = getPickedMedia(withInfo: info)
     // Save the current device name before updating the view
     if let name = nameTextField.text,

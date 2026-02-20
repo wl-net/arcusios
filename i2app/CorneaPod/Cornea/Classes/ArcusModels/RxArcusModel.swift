@@ -40,13 +40,13 @@ public class RxArcusModel: NSObject,
   ArcusPromiseConverter,
 ArcusNotificationConverter {
 
-  public var modelId: String {
+  @objc public var modelId: String {
     if let modelId = getModelId() {
       return modelId
     }
     return ""
   }
-  public var address: String {
+  @objc public var address: String {
     if let address = getAddress() {
       return address
     }
@@ -55,12 +55,12 @@ ArcusNotificationConverter {
 
   public var disposeBag: DisposeBag = DisposeBag()
   public var attributes: [String: AnyObject] = [:]
-  public var changes: [String: AnyObject] = [:]
+  @objc public var changes: [String: AnyObject] = [:]
   public var eventObservable: PublishSubject<ArcusModelEvent> = PublishSubject<ArcusModelEvent>()
 
   override public init() {}
 
-  public init(attributes: [String: AnyObject]) {
+  @objc public init(attributes: [String: AnyObject]) {
     self.attributes = attributes
   }
 
@@ -68,7 +68,7 @@ ArcusNotificationConverter {
     eventObservable.onCompleted()
   }
 
-  public func set(_ attributes: [String: AnyObject]) {
+  @objc public func set(_ attributes: [String: AnyObject]) {
     // Merge attributes with changes
     changes.merge(attributes)
 
@@ -77,18 +77,18 @@ ArcusNotificationConverter {
     eventObservable.onNext(event)
   }
 
-  public func get() -> [String: AnyObject] {
+  @objc public func get() -> [String: AnyObject] {
     return attributes
   }
 
-  public func getAttribute(_ key: String) -> AnyObject? {
+  @objc public func getAttribute(_ key: String) -> AnyObject? {
     if let modifiedAttribute = changes[key] {
       return modifiedAttribute
     }
     return attributes[key]
   }
 
-  public func modelUpdated(_ updatedAttributes: [String: AnyObject]) {
+  @objc public func modelUpdated(_ updatedAttributes: [String: AnyObject]) {
     let currentAttributes = attributes
 
     // Merge updates with current attributes.
@@ -183,7 +183,7 @@ ArcusNotificationConverter {
 }
 
 extension RxArcusModel: LegacyModel {
-  @discardableResult open func commit() -> PMKPromise {
+  @objc @discardableResult open func commit() -> PMKPromise {
     guard changes.count > 0 else {
       // TODO: FIXME!
       // Reject promise instead.
@@ -194,7 +194,7 @@ extension RxArcusModel: LegacyModel {
     return promiseForObservable(commit(changes))
   }
 
-  @discardableResult public func refresh() -> PMKPromise {
+  @objc @discardableResult public func refresh() -> PMKPromise {
     guard address.count > 0 else {
       // TODO: FIXME!
       // Reject promise instead.
@@ -209,11 +209,11 @@ extension RxArcusModel: LegacyModel {
     return Notification.Name(generatedString)
   }
 
-  public static func attributeChangedNotification(_ attribute: String) -> String {
+  @objc public static func attributeChangedNotification(_ attribute: String) -> String {
     return "\(kAttributeChangedNotification)\(attribute)"
   }
 
-  public static func tagChangedNotification(_ tag: String) -> String {
+  @objc public static func tagChangedNotification(_ tag: String) -> String {
     return "\(kAttributeChangedNotification)Tag\(tag)"
   }
 
@@ -234,7 +234,7 @@ extension RxArcusModel: LegacyModel {
     return "\(Constants.kService):\(namespace):\(modelId)"
   }
 
-  public static func modelIdForAddress(_ address: String) -> String {
+  @objc public static func modelIdForAddress(_ address: String) -> String {
     guard address.count > 0 else { return "" }
 
     let components = address.components(separatedBy: ":")
@@ -248,7 +248,7 @@ extension RxArcusModel: LegacyModel {
     return ""
   }
 
-  public func modelChangedNotification() -> String {
+  @objc public func modelChangedNotification() -> String {
     return "\(kModelChangedNotification)\(modelId)"
   }
 }

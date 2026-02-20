@@ -73,7 +73,7 @@ extension OTAUpgradePresenter {
         self?.otaUpgradeFetchData()
       })
     
-    disposable.addDisposableTo(disposeBag)
+    disposable.disposed(by: disposeBag)
   }
   
   func otaUpgradeFetchData() {

@@ -113,21 +113,21 @@ extension ActiveAlarmIncidentType {
 
   }
 
-  func navigationBarTextAttributes(_ state: IncidentAlertState) -> [String:AnyObject]? {
+  func navigationBarTextAttributes(_ state: IncidentAlertState) -> [NSAttributedString.Key: Any]? {
     if state == .prealert {
-      return [NSForegroundColorAttributeName: UIColor.black]
+      return [.foregroundColor: UIColor.black]
     } else {
       switch self {
       case .none:
-        return [NSForegroundColorAttributeName: UIColor.black]
+        return [.foregroundColor: UIColor.black]
       case .security, .panic, .smokeAndCO, .care, .water:
-        return [NSForegroundColorAttributeName: UIColor.white]
+        return [.foregroundColor: UIColor.white]
       }
     }
   }
 }
 
-class NavigationBarAppearanceManager: NSObject {
+@objcMembers class NavigationBarAppearanceManager: NSObject {
 
   static let sharedInstance = NavigationBarAppearanceManager()
 
@@ -148,14 +148,28 @@ class NavigationBarAppearanceManager: NSObject {
 
     UIApplication.shared.setStatusBarStyle(type.statusBarBarStyle(state), animated: false)
 
-    UINavigationBar.appearance().barTintColor = type.barTintColor(state)
+    let bgColor = type.barTintColor(state)
+    let tintColor = type.navigationBarTintColor(state)
+    let textAttributes = type.navigationBarTextAttributes(state)
+
+    UINavigationBar.appearance().barTintColor = bgColor
     UINavigationBar.appearance().barStyle = type.navigationBarBarStyle
-    UINavigationBar.appearance().tintColor = type.navigationBarTintColor(state)
-    UINavigationBar.appearance().titleTextAttributes = type.navigationBarTextAttributes(state)
+    UINavigationBar.appearance().tintColor = tintColor
+    UINavigationBar.appearance().titleTextAttributes = textAttributes
+
+    // iOS 13+ requires UINavigationBarAppearance for correct background on iOS 15+
+    if #available(iOS 13, *) {
+      let appearance = UINavigationBarAppearance()
+      appearance.configureWithOpaqueBackground()
+      appearance.backgroundColor = bgColor
+      appearance.titleTextAttributes = textAttributes ?? [:]
+      UINavigationBar.appearance().standardAppearance = appearance
+      UINavigationBar.appearance().scrollEdgeAppearance = appearance
+    }
 
     UIBarButtonItem
       .appearance(whenContainedInInstancesOf: [UINavigationBar.self])
-      .tintColor = type.navigationBarTintColor(state)
+      .tintColor = tintColor
 
     DispatchQueue.main.asyncAfter(deadline: DispatchTime.now()) {
       self.reloadViews()
@@ -254,7 +268,7 @@ extension NavigationBarAppearanceManager {
     return self.currentColorScheme.navigationBarTranslucent
   }
 
-  @objc var navigationBarTextAttributes: [String:AnyObject]? {
+  var navigationBarTextAttributes: [NSAttributedString.Key: Any]? {
     return self.currentColorScheme.navigationBarTextAttributes(currentIncidentState)
   }
 }

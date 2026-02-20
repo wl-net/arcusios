@@ -69,20 +69,20 @@ import UIKit
     if wideSpacing {
       kerning = kerningValue
     }
-    var attributes = [NSFontAttributeName: titleLabel!.font,
-                      NSKernAttributeName: kerning] as [String : Any]
+    var attributes: [NSAttributedString.Key: Any] = [.font: titleLabel!.font,
+                                                     .kern: kerning]
 
-    var hightlightedAttributes = [NSFontAttributeName: titleLabel!.font,
-                                  NSKernAttributeName: kerning] as [String : Any]
+    var hightlightedAttributes: [NSAttributedString.Key: Any] = [.font: titleLabel!.font,
+                                                                  .kern: kerning]
 
     if !disableHighlightColor {
-      attributes[NSForegroundColorAttributeName] = titleLabel!.textColor
-      hightlightedAttributes[NSForegroundColorAttributeName] = titleLabel!.textColor.withAlphaComponent(0.4)
+      attributes[.foregroundColor] = titleLabel!.textColor
+      hightlightedAttributes[.foregroundColor] = titleLabel!.textColor.withAlphaComponent(0.4)
     }
 
     var title: String = ""
-    if self.title(for: UIControlState()) != nil {
-      title = self.title(for: UIControlState())!
+    if self.title(for: UIControl.State()) != nil {
+      title = self.title(for: UIControl.State())!
     }
     if allCaps {
       title = title.uppercased()
@@ -97,7 +97,7 @@ import UIKit
     setAttributedTitle(hightlightedAttributedString, for: .highlighted)
   }
 
-  override func setTitle(_ title: String?, for state: UIControlState) {
+  override func setTitle(_ title: String?, for state: UIControl.State) {
     super.setTitle(title, for: state)
     updateTitleLabel()
   }

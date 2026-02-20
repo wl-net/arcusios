@@ -74,7 +74,7 @@ public class SchedulableEnableScheduleRequest: ClientMessage, ArcusClientRequest
   
 }
 
-public class SchedulableEnableScheduleResponse: SessionEvent {
+@objcMembers public class SchedulableEnableScheduleResponse: SessionEvent {
   
 }
 
@@ -108,7 +108,7 @@ public class SchedulableDisableScheduleRequest: ClientMessage, ArcusClientReques
   
 }
 
-public class SchedulableDisableScheduleResponse: SessionEvent {
+@objcMembers public class SchedulableDisableScheduleResponse: SessionEvent {
   
 }
 

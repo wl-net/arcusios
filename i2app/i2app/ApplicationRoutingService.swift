@@ -37,7 +37,7 @@ extension Constants {
   static let accountCreateNavTag = 628 // NAV
 }
 
-final class ApplicationRoutingService: NSObject, ArcusApplicationServiceProtocol {
+@objcMembers final class ApplicationRoutingService: NSObject, ArcusApplicationServiceProtocol {
   static let defaultService: ApplicationRoutingService = ApplicationRoutingService()
   var disposeBag: DisposeBag = DisposeBag()
 

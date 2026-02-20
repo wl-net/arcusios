@@ -118,7 +118,7 @@ public class IcstMessageCreateMessageRequest: ClientMessage, ArcusClientRequest 
   
 }
 
-public class IcstMessageCreateMessageResponse: SessionEvent {
+@objcMembers public class IcstMessageCreateMessageResponse: SessionEvent {
   
 }
 
@@ -205,7 +205,7 @@ public class IcstMessageListMessagesForTimeframeRequest: ClientMessage, ArcusCli
   
 }
 
-public class IcstMessageListMessagesForTimeframeResponse: SessionEvent {
+@objcMembers public class IcstMessageListMessagesForTimeframeResponse: SessionEvent {
   
   
   /** The token to use for getting the next page, if null there is no next page */

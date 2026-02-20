@@ -81,7 +81,7 @@ public class PlaceMonitorSubsystemRenderAlertsRequest: ClientMessage, ArcusClien
   
 }
 
-public class PlaceMonitorSubsystemRenderAlertsResponse: SessionEvent {
+@objcMembers public class PlaceMonitorSubsystemRenderAlertsResponse: SessionEvent {
   
   
   /** List of rendered alerts JSON formatted for consumption via the UI. */

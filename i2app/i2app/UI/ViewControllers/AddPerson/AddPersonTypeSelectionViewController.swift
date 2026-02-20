@@ -54,7 +54,7 @@ UITableViewDelegate {
   let addPersonModel: AddPersonModel = AddPersonModel()
 
   // MARK: View LifeCycle
-  class func create() -> AddPersonTypeSelectionViewController {
+  @objc class func create() -> AddPersonTypeSelectionViewController {
     let storyboard: UIStoryboard = UIStoryboard(name: "Person", bundle:nil)
     let viewController: AddPersonTypeSelectionViewController? =
       storyboard.instantiateInitialViewController() as? AddPersonTypeSelectionViewController
@@ -67,7 +67,7 @@ UITableViewDelegate {
 
     self.typeTableView.backgroundColor = UIColor.clear
     self.typeTableView.estimatedRowHeight = 180
-    self.typeTableView.rowHeight = UITableViewAutomaticDimension
+    self.typeTableView.rowHeight = UITableView.automaticDimension
 
     self.setBackgroundColorToDashboardColor()
     self.addWhiteOverlay(BackgroupOverlayMiddleLevel)
@@ -101,7 +101,7 @@ UITableViewDelegate {
 
     cell?.descriptionLabel.text = optionInfo[AddPersonTypeConstants.kDescription]
 
-    cell?.selectionStyle = UITableViewCellSelectionStyle.none
+    cell?.selectionStyle = UITableViewCell.SelectionStyle.none
 
     cell?.accessoryImage.isHidden = true
 

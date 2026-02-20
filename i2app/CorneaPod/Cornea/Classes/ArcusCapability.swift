@@ -72,7 +72,7 @@ public protocol ArcusCapability: class, RxArcusService {
 }
 
 extension RxArcusModel: ArcusCapability {
-  public func getModelId() -> String? {
+  @objc public func getModelId() -> String? {
     return getAttribute(Attributes.baseId) as? String
   }
 
@@ -80,7 +80,7 @@ extension RxArcusModel: ArcusCapability {
    TODO: This should be refactored to not utilize the legacy capabilities, nor should it be a part of
    ArcusCapability if it requires conformance to the required capabilities.
    */
-  public func getName() -> String {
+  @objc public func getName() -> String {
     var result = ""
 
     if getCapabilities()?.contains(Constants.deviceNamespace) ?? false {
@@ -113,35 +113,35 @@ extension RxArcusModel: ArcusCapability {
     return result
   }
 
-  public func getType() -> String? {
+  @objc public func getType() -> String? {
     return getAttribute(Attributes.baseType) as? String
   }
 
-  public func getCapabilityId() -> String? {
+  @objc public func getCapabilityId() -> String? {
     return getAttribute(Attributes.baseId) as? String
   }
 
-  public func getAddress() -> String? {
+  @objc public func getAddress() -> String? {
     return getAttribute(Attributes.baseAddress) as? String
   }
 
-  public func getTags() -> [AnyObject]? {
+  @objc public func getTags() -> [AnyObject]? {
     return getAttribute(Attributes.baseTags) as? [AnyObject]
   }
 
-  public func getImages() -> [String: AnyObject]? {
+  @objc public func getImages() -> [String: AnyObject]? {
     return getAttribute(Attributes.baseImages) as? [String: AnyObject]
   }
 
-  public func getCapabilities() -> [String]? {
+  @objc public func getCapabilities() -> [String]? {
     return getAttribute(Attributes.baseCaps) as? [String]
   }
 
-  public func getInstances() -> [String: AnyObject]? {
+  @objc public func getInstances() -> [String: AnyObject]? {
     return getAttribute(Attributes.baseInstances) as? [String: AnyObject]
   }
 
-  public func addTags(_ tags: [AnyObject]) -> PMKPromise {
+  @objc public func addTags(_ tags: [AnyObject]) -> PMKPromise {
     do {
       return try promiseForObservable(rxAddTags(tags))
     } catch {
@@ -152,7 +152,7 @@ extension RxArcusModel: ArcusCapability {
     }
   }
 
-  public func removeTags(_ tags: [String: AnyObject]) -> PMKPromise {
+  @objc public func removeTags(_ tags: [String: AnyObject]) -> PMKPromise {
     do {
       return try promiseForObservable(rxRemoveTags(tags))
     } catch {

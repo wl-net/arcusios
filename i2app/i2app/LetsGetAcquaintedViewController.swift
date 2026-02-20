@@ -109,7 +109,7 @@ PhoneNumberMasking {
    */
   func configurePersonImage() {
     personImage.layer.cornerRadius = personImage.frame.size.width / 2.0
-    personImage.contentMode = UIViewContentMode.scaleAspectFill
+    personImage.contentMode = UIView.ContentMode.scaleAspectFill
     personImage.clipsToBounds = true
   }
 
@@ -316,8 +316,8 @@ extension LetsGetAcquaintedViewController: UITextFieldDelegate {
  */
 extension LetsGetAcquaintedViewController: ImagePickerViewable {
   func imagePickerController(_ picker: UIImagePickerController,
-                             didFinishPickingMediaWithInfo info: [String : Any]) {
-    guard let newImage = info[UIImagePickerControllerOriginalImage] as? UIImage else {
+                             didFinishPickingMediaWithInfo info: [UIImagePickerController.InfoKey: Any]) {
+    guard let newImage = info[.originalImage] as? UIImage else {
       dismiss(animated: true, completion: nil)
       return
     }

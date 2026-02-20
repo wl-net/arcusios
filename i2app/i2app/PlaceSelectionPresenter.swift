@@ -171,7 +171,7 @@ extension PlaceSelectionPresenter: PlaceSelectionPresenterProtocol {
             }
             disposable?.dispose()
         })
-      disposable?.addDisposableTo(disposeBag)
+      disposable?.disposed(by: disposeBag)
     }
   }
 

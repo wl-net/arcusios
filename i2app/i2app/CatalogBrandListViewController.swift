@@ -68,7 +68,7 @@ class CatalogBrandListViewController: UIViewController,
     return presenter.viewModel.list(filter: self.selectedFilter)
   }
 
-  static func create() -> CatalogBrandListViewController? {
+  @objc static func create() -> CatalogBrandListViewController? {
     let storyboard = UIStoryboard(name: "PairingCatalog", bundle: nil)
     guard let viewController = storyboard.instantiateViewController(withIdentifier: "BrandList")
       as? CatalogBrandListViewController else {

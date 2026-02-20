@@ -25,7 +25,7 @@ import RxSwift
 
 // MARK: Legacy Support
 
-public class TestCapabilityLegacy: NSObject, ArcusTestCapability, ArcusPromiseConverter {
+@objcMembers public class TestCapabilityLegacy: NSObject, ArcusTestCapability, ArcusPromiseConverter {
   public var disposeBag: DisposeBag = DisposeBag()
   private static let capability: TestCapabilityLegacy  = TestCapabilityLegacy()
   

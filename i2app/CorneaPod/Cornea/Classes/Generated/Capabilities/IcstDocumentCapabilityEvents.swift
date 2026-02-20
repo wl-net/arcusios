@@ -113,7 +113,7 @@ public class IcstDocumentCreateDocumentRequest: ClientMessage, ArcusClientReques
   
 }
 
-public class IcstDocumentCreateDocumentResponse: SessionEvent {
+@objcMembers public class IcstDocumentCreateDocumentResponse: SessionEvent {
   
 }
 
@@ -147,7 +147,7 @@ public class IcstDocumentApproveDocumentRequest: ClientMessage, ArcusClientReque
   
 }
 
-public class IcstDocumentApproveDocumentResponse: SessionEvent {
+@objcMembers public class IcstDocumentApproveDocumentResponse: SessionEvent {
   
 }
 
@@ -181,7 +181,7 @@ public class IcstDocumentRejectDocumentRequest: ClientMessage, ArcusClientReques
   
 }
 
-public class IcstDocumentRejectDocumentResponse: SessionEvent {
+@objcMembers public class IcstDocumentRejectDocumentResponse: SessionEvent {
   
 }
 
@@ -228,7 +228,7 @@ public class IcstDocumentListDocumentMetadataRequest: ClientMessage, ArcusClient
   
 }
 
-public class IcstDocumentListDocumentMetadataResponse: SessionEvent {
+@objcMembers public class IcstDocumentListDocumentMetadataResponse: SessionEvent {
   
   
   /** The list of document metadatas */
@@ -267,7 +267,7 @@ public class IcstDocumentDeleteDocumentRequest: ClientMessage, ArcusClientReques
   
 }
 
-public class IcstDocumentDeleteDocumentResponse: SessionEvent {
+@objcMembers public class IcstDocumentDeleteDocumentResponse: SessionEvent {
   
 }
 

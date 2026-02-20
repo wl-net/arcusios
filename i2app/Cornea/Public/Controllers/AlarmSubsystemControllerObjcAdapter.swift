@@ -44,7 +44,7 @@ import Cornea
     super.init()
   }
 
-  func activeMonitoredAlerts() -> [String] {
+  @objc func activeMonitoredAlerts() -> [String] {
     if let models = mixin?.alarmModels(SubsystemCache.sharedInstance.alarmSubsystem()) {
       var activeAlerts: [String] = []
 

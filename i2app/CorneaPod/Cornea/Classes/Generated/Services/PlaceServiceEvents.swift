@@ -60,7 +60,7 @@ public class PlaceServiceListTimezonesRequest: ClientMessage, ArcusClientRequest
   
 }
 
-public class PlaceServiceListTimezonesResponse: SessionEvent {
+@objcMembers public class PlaceServiceListTimezonesResponse: SessionEvent {
   
   
   /** The available time zones in the system. */
@@ -119,7 +119,7 @@ public class PlaceServiceValidateAddressRequest: ClientMessage, ArcusClientReque
   
 }
 
-public class PlaceServiceValidateAddressResponse: SessionEvent {
+@objcMembers public class PlaceServiceValidateAddressResponse: SessionEvent {
   
   
   /** True if the given address is recognized, false otherwise. */

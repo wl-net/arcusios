@@ -23,7 +23,7 @@
 import UIKit
 import Cornea
 
-class AddAPlaceAccountOwnerPinCodeViewController: ArcusPinCodeViewController {
+@objcMembers class AddAPlaceAccountOwnerPinCodeViewController: ArcusPinCodeViewController {
 
     fileprivate let pinCodeConfirmSegueIdentifier = "pinCodeConfirmSegue"
 

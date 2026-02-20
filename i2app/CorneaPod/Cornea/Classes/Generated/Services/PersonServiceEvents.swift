@@ -89,7 +89,7 @@ public class PersonServiceSendPasswordResetRequest: ClientMessage, ArcusClientRe
   
 }
 
-public class PersonServiceSendPasswordResetResponse: SessionEvent {
+@objcMembers public class PersonServiceSendPasswordResetResponse: SessionEvent {
   
 }
 
@@ -151,7 +151,7 @@ public class PersonServiceResetPasswordRequest: ClientMessage, ArcusClientReques
   
 }
 
-public class PersonServiceResetPasswordResponse: SessionEvent {
+@objcMembers public class PersonServiceResetPasswordResponse: SessionEvent {
   
 }
 
@@ -213,7 +213,7 @@ public class PersonServiceChangePasswordRequest: ClientMessage, ArcusClientReque
   
 }
 
-public class PersonServiceChangePasswordResponse: SessionEvent {
+@objcMembers public class PersonServiceChangePasswordResponse: SessionEvent {
   
   
   /** Password change success indicator */

@@ -287,7 +287,7 @@ public class ProMonitoringSettingsCheckAvailabilityRequest: ClientMessage, Arcus
   
 }
 
-public class ProMonitoringSettingsCheckAvailabilityResponse: SessionEvent {
+@objcMembers public class ProMonitoringSettingsCheckAvailabilityResponse: SessionEvent {
   
   
   /** The type of availability in the active place&#x27;s area */
@@ -349,7 +349,7 @@ public class ProMonitoringSettingsJoinTrialRequest: ClientMessage, ArcusClientRe
   
 }
 
-public class ProMonitoringSettingsJoinTrialResponse: SessionEvent {
+@objcMembers public class ProMonitoringSettingsJoinTrialResponse: SessionEvent {
   
 }
 
@@ -397,7 +397,7 @@ public class ProMonitoringSettingsValidateAddressRequest: ClientMessage, ArcusCl
   
 }
 
-public class ProMonitoringSettingsValidateAddressResponse: SessionEvent {
+@objcMembers public class ProMonitoringSettingsValidateAddressResponse: SessionEvent {
   
   
   /** True if the given address is recognized, false otherwise. */
@@ -462,7 +462,7 @@ public class ProMonitoringSettingsUpdateAddressRequest: ClientMessage, ArcusClie
   
 }
 
-public class ProMonitoringSettingsUpdateAddressResponse: SessionEvent {
+@objcMembers public class ProMonitoringSettingsUpdateAddressResponse: SessionEvent {
   
 }
 
@@ -497,7 +497,7 @@ public class ProMonitoringSettingsListDepartmentsRequest: ClientMessage, ArcusCl
   
 }
 
-public class ProMonitoringSettingsListDepartmentsResponse: SessionEvent {
+@objcMembers public class ProMonitoringSettingsListDepartmentsResponse: SessionEvent {
   
   
   /** The departments which service the current address. */
@@ -536,7 +536,7 @@ public class ProMonitoringSettingsCheckSensorsRequest: ClientMessage, ArcusClien
   
 }
 
-public class ProMonitoringSettingsCheckSensorsResponse: SessionEvent {
+@objcMembers public class ProMonitoringSettingsCheckSensorsResponse: SessionEvent {
   
   
   /** The addresses of the professionally monitored devices which are offline. */
@@ -589,7 +589,7 @@ public class ProMonitoringSettingsActivateRequest: ClientMessage, ArcusClientReq
   
 }
 
-public class ProMonitoringSettingsActivateResponse: SessionEvent {
+@objcMembers public class ProMonitoringSettingsActivateResponse: SessionEvent {
   
 }
 
@@ -623,7 +623,7 @@ public class ProMonitoringSettingsTestCallRequest: ClientMessage, ArcusClientReq
   
 }
 
-public class ProMonitoringSettingsTestCallResponse: SessionEvent {
+@objcMembers public class ProMonitoringSettingsTestCallResponse: SessionEvent {
   
   
   /** This is the start time for testCallTime.  This may be used to ensure that the state on promonitoringconfig is valid before checking for completion (in case a previous test call has been executed.) */
@@ -662,7 +662,7 @@ public class ProMonitoringSettingsResetRequest: ClientMessage, ArcusClientReques
   
 }
 
-public class ProMonitoringSettingsResetResponse: SessionEvent {
+@objcMembers public class ProMonitoringSettingsResetResponse: SessionEvent {
   
 }
 

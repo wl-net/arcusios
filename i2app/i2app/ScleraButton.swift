@@ -98,12 +98,12 @@ import UIKit
     super.layoutSubviews()
   }
 
-  override func setImage(_ image: UIImage?, for state: UIControlState) {
+  override func setImage(_ image: UIImage?, for state: UIControl.State) {
     super.setImage(image, for: state)
     setNeedsLayout()
   }
 
-  override func setTitle(_ title: String?, for state: UIControlState) {
+  override func setTitle(_ title: String?, for state: UIControl.State) {
     super.setTitle(title, for: .normal)
     setNeedsLayout()
   }
@@ -135,7 +135,7 @@ import UIKit
     titleLabel?.layer.opacity = 0
     isUserInteractionEnabled = false
     
-    let indicator = UIActivityIndicatorView(activityIndicatorStyle: .whiteLarge)
+    let indicator = UIActivityIndicatorView(style: .whiteLarge)
     indicator.frame.origin = CGPoint(x: (frame.width/2) - indicator.frame.width/2,
                                      y: (frame.height/2) - indicator.frame.height/2)
     addSubview(indicator)
@@ -157,7 +157,7 @@ import UIKit
   // private functions
 
   private func updateButton() {
-    var textAttributes: [String: Any] = [:]
+    var textAttributes: [NSAttributedString.Key: Any] = [:]
     var title = ""
 
     if let text = self.title(for: .normal) {
@@ -167,7 +167,7 @@ import UIKit
     if let text = self.attributedTitle(for: .normal) {
       var range = NSRange(location: 0, length: text.length)
       let attributes = text.attributes(at: 0, effectiveRange: &range)
-      textAttributes.merge(attributes)
+      textAttributes.merge(attributes, uniquingKeysWith: { $1 })
     }
 
     var color = UIColor.black
@@ -179,9 +179,9 @@ import UIKit
     }
 
     if isUnderlined {
-      textAttributes[NSUnderlineStyleAttributeName] = NSUnderlineStyle.styleSingle.rawValue
+      textAttributes[.underlineStyle] = NSUnderlineStyle.single.rawValue
     }
-    textAttributes[NSForegroundColorAttributeName] = color
+    textAttributes[.foregroundColor] = color
 
     let attributedTitle = NSAttributedString.init(string: title,
                                                   attributes: textAttributes)

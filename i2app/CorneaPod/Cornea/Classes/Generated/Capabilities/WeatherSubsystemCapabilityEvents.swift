@@ -68,7 +68,7 @@ public class WeatherSubsystemSnoozeAllAlertsRequest: ClientMessage, ArcusClientR
   
 }
 
-public class WeatherSubsystemSnoozeAllAlertsResponse: SessionEvent {
+@objcMembers public class WeatherSubsystemSnoozeAllAlertsResponse: SessionEvent {
   
 }
 

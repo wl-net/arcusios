@@ -73,7 +73,7 @@ public class SceneServiceListScenesRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class SceneServiceListScenesResponse: SessionEvent {
+@objcMembers public class SceneServiceListScenesResponse: SessionEvent {
   
   
   /** The scenes */
@@ -124,7 +124,7 @@ public class SceneServiceListSceneTemplatesRequest: ClientMessage, ArcusClientRe
   
 }
 
-public class SceneServiceListSceneTemplatesResponse: SessionEvent {
+@objcMembers public class SceneServiceListSceneTemplatesResponse: SessionEvent {
   
   
   /** The scene templates */

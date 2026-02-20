@@ -29,7 +29,7 @@ class WeatherSubsystemController: NSObject, SubsystemProtocol {
     var numberOfDevices: Int32 = 0
     unowned(unsafe) var allDeviceIds: NSArray = NSArray()
 
-    init(attributes: [String: AnyObject]) {
+    @objc init(attributes: [String: AnyObject]) {
         self.subsystemModel = SubsystemModel(attributes: attributes)
     }
 

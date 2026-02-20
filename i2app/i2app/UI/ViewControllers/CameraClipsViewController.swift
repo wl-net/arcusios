@@ -108,7 +108,7 @@ class CameraClipsViewController: UIViewController {
   
   func configureTableView() {
     tableView.estimatedRowHeight = 268.0
-    tableView.rowHeight = UITableViewAutomaticDimension
+    tableView.rowHeight = UITableView.automaticDimension
     tableView.register(UINib.init(nibName: "ArcusTwoLabelTableViewSectionHeader", bundle: nil),
                        forHeaderFooterViewReuseIdentifier: headerIdentifier)
     refreshControl = UIRefreshControl()
@@ -144,23 +144,23 @@ class CameraClipsViewController: UIViewController {
   }
 
   func configureReachability() {
-    reach = Reachability.forInternetConnection()
+    reach = try! Reachability()
     // Tell the reachability that we DON'T want to be reachable on 3G/EDGE/CDMA
-    reach.reachableOnWWAN = false
+    reach.allowsCellularConnection = false
     NotificationCenter.default.addObserver(
       self,
       selector: #selector(reachabilityChanged(_:)),
       name: NSNotification.Name.reachabilityChanged,
       object: nil
     )
-    reach.startNotifier()
-    if reach.isReachableViaWiFi() {
+    try? reach.startNotifier()
+    if reach.connection == .wifi {
       isOnWifi = true
     }
   }
 
   @objc fileprivate func reachabilityChanged(_ note: Notification) {
-    if reach.isReachableViaWiFi() {
+    if reach.connection == .wifi {
       isOnWifi = true
     } else {
       isOnWifi = false
@@ -231,7 +231,7 @@ class CameraClipsViewController: UIViewController {
     handleAVPlayersDidClose(withLogging: true)
   }
 
-  func refresh(_ sender: Any?) {
+  @objc func refresh(_ sender: Any?) {
     self.presenter?.fetchTopData()
     DispatchQueue.main.asyncAfter(deadline: .now() + 1.5, execute: {
       self.refreshControl.endRefreshing()
@@ -614,9 +614,9 @@ extension CameraClipsViewController: CameraClipTableViewCellDelegate {
 
   }
 
-  func closePopup(_ sender: AnyObject!) {}
+  @objc func closePopup(_ sender: AnyObject!) {}
 
-  func performDownload(_ sender: AnyObject!) {
+  @objc func performDownload(_ sender: AnyObject!) {
     completeDownload()
   }
 

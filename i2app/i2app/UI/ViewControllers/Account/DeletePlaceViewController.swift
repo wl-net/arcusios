@@ -52,7 +52,7 @@ class DeletePlaceViewController: ArcusBaseRemoveViewController {
       createGif()
       let placeToDelete = PlaceModel.createPlaceModelContainingAddressForModelId(placeIdToDelete)
       DispatchQueue.global(qos: .background).async {
-        return PlaceCapability.delete(on: placeToDelete)
+        _ = PlaceCapability.delete(on: placeToDelete)
           .swiftThen { (_) -> (PMKPromise?) in
             self.hideGif()
             _ = self.navigationController?.popToRootViewController(animated: true)

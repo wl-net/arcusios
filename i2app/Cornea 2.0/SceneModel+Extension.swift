@@ -185,11 +185,10 @@ extension SceneModel {
                       }
                     }
                   } else {
-                    if let attributeValue: SceneActionSelectorAttribute = selectorTemplate.attributes[0] {
-                      if attributeValue.name == "fan" {
-                        if let speed = selectors[context] as? NSNumber {
-                          return self.fanSpeedString(speed)
-                        }
+                    let attributeValue: SceneActionSelectorAttribute = selectorTemplate.attributes[0]
+                    if attributeValue.name == "fan" {
+                      if let speed = selectors[context] as? NSNumber {
+                        return self.fanSpeedString(speed)
                       }
                     }
                   }
@@ -200,10 +199,9 @@ extension SceneModel {
           }
         } else {
           let selectors = getSelectorContext(selector.selectorId)
-          if let attributeValue: SceneActionSelectorAttribute = selectorTemplate.attributes[0] {
-            if attributeValue.type == SceneActionSelectorTypeDuration {
-              return "\(selectors?["duration"] ?? 0)"
-            }
+          let attributeValue: SceneActionSelectorAttribute = selectorTemplate.attributes[0]
+          if attributeValue.type == SceneActionSelectorTypeDuration {
+            return "\(selectors?["duration"] ?? 0)"
           }
         }
       } 
@@ -212,10 +210,8 @@ extension SceneModel {
   }
 
   func temperatureString(_ temperatureInC: NSNumber) -> String? {
-    if let tempInF: Double = DeviceController.celsius(toFahrenheit: temperatureInC.doubleValue) {
-      return "\(tempInF)°"
-    }
-    return nil
+    let tempInF = DeviceController.celsius(toFahrenheit: temperatureInC.doubleValue)
+    return "\(tempInF)°"
   }
 
   func fanSpeedString(_ speed: NSNumber) -> String {

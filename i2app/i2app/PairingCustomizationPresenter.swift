@@ -63,7 +63,7 @@ extension PairingCustomizationPresenter {
             completion(strongSelf.process(response: response, productId: productId))
           }
         })
-      disposable.addDisposableTo(disposeBag)
+      disposable.disposed(by: disposeBag)
     } catch {
       completion(nil)
       DDLogError("Error - CustomizationStepPresenter: Calling customize")

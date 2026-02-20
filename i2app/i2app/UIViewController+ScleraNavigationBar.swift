@@ -60,7 +60,7 @@ extension UIViewController {
     }
     
     navigationController?.navigationBar.titleTextAttributes = [
-      NSFontAttributeName: titleFont
+      NSAttributedString.Key.font: titleFont
     ]
   }
   

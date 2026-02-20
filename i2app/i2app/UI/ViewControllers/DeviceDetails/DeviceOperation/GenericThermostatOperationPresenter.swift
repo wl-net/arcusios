@@ -56,13 +56,13 @@ class GenericThermostatOperationPresenter: NSObject, GenericThermostatOperationP
       let date = date,
       let formattedDate =  date.formatDateTimeStamp() {
 
-      let attributes: [String: AnyObject] = [
-        NSForegroundColorAttributeName: UIColor(red: 255, green: 255, blue: 255, alpha: 0.7),
-        NSKernAttributeName: 2 as AnyObject
+      let attributes: [NSAttributedString.Key: Any] = [
+        NSAttributedString.Key.foregroundColor: UIColor(red: 255, green: 255, blue: 255, alpha: 0.7),
+        NSAttributedString.Key.kern: 2
       ]
-      let solid: [String: AnyObject] = [
-        NSForegroundColorAttributeName: UIColor(red: 255, green: 255, blue: 255, alpha: 1.0),
-        NSKernAttributeName: 2 as AnyObject
+      let solid: [NSAttributedString.Key: Any] = [
+        NSAttributedString.Key.foregroundColor: UIColor(red: 255, green: 255, blue: 255, alpha: 1.0),
+        NSAttributedString.Key.kern: 2
       ]
       let eventText = NSMutableAttributedString(string: "NEXT EVENT", attributes: attributes)
       let eventInfo = NSAttributedString(string: " \(eventValue) AT \(formattedDate)", attributes: solid)

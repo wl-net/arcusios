@@ -77,7 +77,7 @@ public class ProblemDeviceAddProblemDevicesRequest: ClientMessage, ArcusClientRe
   
 }
 
-public class ProblemDeviceAddProblemDevicesResponse: SessionEvent {
+@objcMembers public class ProblemDeviceAddProblemDevicesResponse: SessionEvent {
   
 }
 
@@ -172,7 +172,7 @@ public class ProblemDeviceListProblemDevicesForTimeframeRequest: ClientMessage, 
   
 }
 
-public class ProblemDeviceListProblemDevicesForTimeframeResponse: SessionEvent {
+@objcMembers public class ProblemDeviceListProblemDevicesForTimeframeResponse: SessionEvent {
   
   
   /** The token to use for getting the next page, if null there is no next page */

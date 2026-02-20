@@ -29,7 +29,7 @@ import CocoaLumberjack
   func completeSelection(_ value: PersonModel)
 }
 
-class PopupSelectionPersonViewController: UIViewController, SelectionPersonPresenterDelegate {
+@objcMembers class PopupSelectionPersonViewController: UIViewController, SelectionPersonPresenterDelegate {
 
   weak var delegate: PopupSelectionPersonViewControllerDelegate!
   var presenter: SelectionPersonPresenterProtocol!

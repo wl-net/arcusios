@@ -30,7 +30,7 @@ protocol SwannCameraKeepAwakePresenterProtocol: class {
   init(cameraAddress: String)
 }
 
-class SwannCameraKeepAwakePresenter: NSObject, ArcusSwannBatteryCameraCapability {
+@objcMembers class SwannCameraKeepAwakePresenter: NSObject, ArcusSwannBatteryCameraCapability {
   // Required by ArcusSwannBatteryCameraCapability
   var disposeBag = DisposeBag()
   
@@ -67,7 +67,7 @@ class SwannCameraKeepAwakePresenter: NSObject, ArcusSwannBatteryCameraCapability
 }
 
 extension SwannCameraKeepAwakePresenter: SwannCameraKeepAwakePresenterProtocol {
-  func startKeepAwake() {
+  @objc func startKeepAwake() {
     stopKeepAwake()
     sendKeepAwakeRequest()
     
@@ -78,7 +78,7 @@ extension SwannCameraKeepAwakePresenter: SwannCameraKeepAwakePresenterProtocol {
     })
   }
 
-  func stopKeepAwake() {
+  @objc func stopKeepAwake() {
     requestTimer?.invalidate()
     requestTimer = nil
   }

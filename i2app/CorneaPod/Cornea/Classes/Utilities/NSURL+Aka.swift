@@ -31,7 +31,7 @@ fileprivate struct Redirect {
   }
 }
 
-extension NSURL {
+@objc extension NSURL {
 
   public static let Support = buildUrl(.support)
   public static let SupportHubAlreadyPaired = buildUrl(.s_hub_already_paired)
@@ -90,7 +90,7 @@ extension NSURL {
     return URL(string: "\(Redirect.baseURL)/support/devices/\(type)/\(productId)/\(err)")!
   }
 
-  public static func buildUrl (_ key: ArcusUrlKeys) -> URL {
+  @nonobjc public static func buildUrl (_ key: ArcusUrlKeys) -> URL {
     return URL(string: "\(Redirect.baseURL)/\(key)")!
   }
 

@@ -76,7 +76,7 @@ public class RuleEnableRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class RuleEnableResponse: SessionEvent {
+@objcMembers public class RuleEnableResponse: SessionEvent {
   
 }
 
@@ -110,7 +110,7 @@ public class RuleDisableRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class RuleDisableResponse: SessionEvent {
+@objcMembers public class RuleDisableResponse: SessionEvent {
   
 }
 
@@ -165,7 +165,7 @@ public class RuleUpdateContextRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class RuleUpdateContextResponse: SessionEvent {
+@objcMembers public class RuleUpdateContextResponse: SessionEvent {
   
 }
 
@@ -199,7 +199,7 @@ public class RuleDeleteRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class RuleDeleteResponse: SessionEvent {
+@objcMembers public class RuleDeleteResponse: SessionEvent {
   
 }
 
@@ -254,7 +254,7 @@ public class RuleListHistoryEntriesRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class RuleListHistoryEntriesResponse: SessionEvent {
+@objcMembers public class RuleListHistoryEntriesResponse: SessionEvent {
   
   
   /** The token to use for getting the next page, if null there is no next page */

@@ -72,7 +72,7 @@ public class ShadeGoToOpenRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class ShadeGoToOpenResponse: SessionEvent {
+@objcMembers public class ShadeGoToOpenResponse: SessionEvent {
   
 }
 
@@ -106,7 +106,7 @@ public class ShadeGoToClosedRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class ShadeGoToClosedResponse: SessionEvent {
+@objcMembers public class ShadeGoToClosedResponse: SessionEvent {
   
 }
 
@@ -140,7 +140,7 @@ public class ShadeGoToFavoriteRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class ShadeGoToFavoriteResponse: SessionEvent {
+@objcMembers public class ShadeGoToFavoriteResponse: SessionEvent {
   
 }
 

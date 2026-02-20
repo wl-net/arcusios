@@ -97,7 +97,7 @@ public class IrrigationControllerWaterNowV2Request: ClientMessage, ArcusClientRe
   
 }
 
-public class IrrigationControllerWaterNowV2Response: SessionEvent {
+@objcMembers public class IrrigationControllerWaterNowV2Response: SessionEvent {
   
   
   /** True for success or false for a failure. */
@@ -149,7 +149,7 @@ public class IrrigationControllerCancelV2Request: ClientMessage, ArcusClientRequ
   
 }
 
-public class IrrigationControllerCancelV2Response: SessionEvent {
+@objcMembers public class IrrigationControllerCancelV2Response: SessionEvent {
   
   
   /** True for success or false for a failure. */
@@ -209,7 +209,7 @@ public class IrrigationControllerWaterNowRequest: ClientMessage, ArcusClientRequ
   
 }
 
-public class IrrigationControllerWaterNowResponse: SessionEvent {
+@objcMembers public class IrrigationControllerWaterNowResponse: SessionEvent {
   
   
   /** True for success or false for a failure. */
@@ -261,7 +261,7 @@ public class IrrigationControllerCancelRequest: ClientMessage, ArcusClientReques
   
 }
 
-public class IrrigationControllerCancelResponse: SessionEvent {
+@objcMembers public class IrrigationControllerCancelResponse: SessionEvent {
   
   
   /** True for success or false for a failure. */

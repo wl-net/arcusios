@@ -30,7 +30,7 @@ UITableViewDataSource {
     internal var deviceModel: DeviceModel!
 
     // MARK: View LifeCycle
-    class func create(_ deviceModel: DeviceModel) -> DeviceWifiSwitchConnectionSettingsViewController {
+    @objc class func create(_ deviceModel: DeviceModel) -> DeviceWifiSwitchConnectionSettingsViewController {
         let storyboard: UIStoryboard = UIStoryboard(name: "DeviceDetailSetting", bundle:nil)
         let viewController: DeviceWifiSwitchConnectionSettingsViewController? =
             storyboard.instantiateViewController(withIdentifier: String(

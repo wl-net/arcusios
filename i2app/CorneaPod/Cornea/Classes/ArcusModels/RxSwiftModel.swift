@@ -48,6 +48,6 @@ extension RxSwiftModel {
       },
         onCompleted: {
       })
-      .addDisposableTo(disposeBag)
+      .disposed(by: disposeBag)
   }
 }

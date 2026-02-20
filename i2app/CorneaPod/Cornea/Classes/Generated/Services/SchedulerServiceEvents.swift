@@ -91,7 +91,7 @@ public class SchedulerServiceListSchedulersRequest: ClientMessage, ArcusClientRe
   
 }
 
-public class SchedulerServiceListSchedulersResponse: SessionEvent {
+@objcMembers public class SchedulerServiceListSchedulersResponse: SessionEvent {
   
   
   /** The subsystems */
@@ -142,7 +142,7 @@ public class SchedulerServiceGetSchedulerRequest: ClientMessage, ArcusClientRequ
   
 }
 
-public class SchedulerServiceGetSchedulerResponse: SessionEvent {
+@objcMembers public class SchedulerServiceGetSchedulerResponse: SessionEvent {
   
   
   /** A scheduler object that may be used to create schedules for the given target. */
@@ -201,7 +201,7 @@ public class SchedulerServiceFireCommandRequest: ClientMessage, ArcusClientReque
   
 }
 
-public class SchedulerServiceFireCommandResponse: SessionEvent {
+@objcMembers public class SchedulerServiceFireCommandResponse: SessionEvent {
   
 }
 
@@ -263,7 +263,7 @@ public class SchedulerServiceScheduleCommandsRequest: ClientMessage, ArcusClient
   
 }
 
-public class SchedulerServiceScheduleCommandsResponse: SessionEvent {
+@objcMembers public class SchedulerServiceScheduleCommandsResponse: SessionEvent {
   
   
   /** The address of the scheduler that was created / modified. */
@@ -381,7 +381,7 @@ public class SchedulerServiceScheduleWeeklyCommandRequest: ClientMessage, ArcusC
   
 }
 
-public class SchedulerServiceScheduleWeeklyCommandResponse: SessionEvent {
+@objcMembers public class SchedulerServiceScheduleWeeklyCommandResponse: SessionEvent {
   
   
   /** The address of the scheduler that was created / modified. */
@@ -507,7 +507,7 @@ public class SchedulerServiceUpdateWeeklyCommandRequest: ClientMessage, ArcusCli
   
 }
 
-public class SchedulerServiceUpdateWeeklyCommandResponse: SessionEvent {
+@objcMembers public class SchedulerServiceUpdateWeeklyCommandResponse: SessionEvent {
   
 }
 
@@ -569,7 +569,7 @@ public class SchedulerServiceDeleteCommandRequest: ClientMessage, ArcusClientReq
   
 }
 
-public class SchedulerServiceDeleteCommandResponse: SessionEvent {
+@objcMembers public class SchedulerServiceDeleteCommandResponse: SessionEvent {
   
 }
 

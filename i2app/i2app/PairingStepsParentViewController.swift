@@ -97,7 +97,7 @@ class PairingStepsParentViewController: UIViewController,
     }
 
     if let pageController = pagerController {
-      addChildViewController(pageController)
+      addChild(pageController)
     }
 
     // Configure Video
@@ -219,19 +219,19 @@ class PairingStepsParentViewController: UIViewController,
     let isVoiceAssistant = viewModel?.isVoiceAssistant ?? false
     
     if !isLastPage || (isLastPage && isC2C) {
-      nextButton.setTitle("NEXT", for: UIControlState.normal)
+      nextButton.setTitle("NEXT", for: UIControl.State.normal)
     } else if isLastPage && isVoiceAssistant {
-       nextButton.setTitle("I'M DONE PAIRING", for: UIControlState.normal)
+       nextButton.setTitle("I'M DONE PAIRING", for: UIControl.State.normal)
     } else if isLastPage && isBLE {
-      nextButton.setTitle("CONNECT", for: UIControlState.normal)
+      nextButton.setTitle("CONNECT", for: UIControl.State.normal)
     } else {
-      nextButton.setTitle("START SEARCHING", for: UIControlState.normal)
+      nextButton.setTitle("START SEARCHING", for: UIControl.State.normal)
     }
     
     if let step = stepViewModel as? PairingStepsStepViewModel,
       let secondaryText = step.secondaryActionText {
       secondaryActionContainer.isHidden = false
-      secondaryActionButton.setTitle(secondaryText, for: UIControlState.normal)
+      secondaryActionButton.setTitle(secondaryText, for: UIControl.State.normal)
       secondaryAction = { [step] in
         if let url = step.secondaryActionURL {
           UIApplication.shared.open(url)
@@ -248,14 +248,14 @@ class PairingStepsParentViewController: UIViewController,
     }
   }
   
-  func pageDidChange(_ index: Int, direction: UIPageViewControllerNavigationDirection) {
+  func pageDidChange(_ index: Int, direction: UIPageViewController.NavigationDirection) {
     let isCustom = viewModel?.isWiFiPairing ?? false || viewModel?.isBLEPairing ?? false
 
     if isCustom == true && direction == .reverse {
       stepsMovedBackSubject.onNext(index)
 
       // Ensure correct the Next button title.
-      nextButton.setTitle("NEXT", for: UIControlState.normal)
+      nextButton.setTitle("NEXT", for: UIControl.State.normal)
     }
   }
   
@@ -314,29 +314,29 @@ class PairingStepsParentViewController: UIViewController,
     } else if let bleErrorPopup = segue.destination as? BLEPairingDeviceNotFoundErrorViewController {
       bleErrorPopup.shortName = deviceShortName
       bleErrorPopup.ipcdDeviceType = ipcdDeviceType
-      bleErrorPopup.tryAgainHandler = { [unowned self] _ in
+      bleErrorPopup.tryAgainHandler = { [unowned self] in
         self.pagerController?.goToPageIndex(2, completion: nil)
         self.dismissPopup(nil)
       }
     } else if let bleErrorPopup = segue.destination as? BLEPairingUnableToSendInfoErrorViewController {
       bleErrorPopup.shortName = deviceShortName
       bleErrorPopup.ipcdDeviceType = ipcdDeviceType
-      bleErrorPopup.tryAgainHandler = { [unowned self] _ in
+      bleErrorPopup.tryAgainHandler = { [unowned self] in
         self.dismissPopup(nil)
       }
     } else if let bleErrorPopup = segue.destination as? BLEPairingErrorViewController {
       if segue.identifier == PairingStepSegues.segueToBLENotEnabledErrorPopOver.rawValue {
-        bleErrorPopup.tryAgainHandler = { [unowned self] _ in
+        bleErrorPopup.tryAgainHandler = { [unowned self] in
           self.pagerController?.goToPageIndex(1, completion: nil)
           self.dismissPopup(nil)
         }
       } else if segue.identifier == PairingStepSegues.segueToBLEConnectionLostErrorPopOver.rawValue {
-        bleErrorPopup.tryAgainHandler = { [unowned self] _ in
+        bleErrorPopup.tryAgainHandler = { [unowned self] in
           self.pagerController?.goToPageIndex(2, completion: nil)
           self.dismissPopup(nil)
         }
       } else {
-        bleErrorPopup.tryAgainHandler = { [unowned self] _ in
+        bleErrorPopup.tryAgainHandler = { [unowned self] in
           self.dismissPopup(nil)
         }
       }

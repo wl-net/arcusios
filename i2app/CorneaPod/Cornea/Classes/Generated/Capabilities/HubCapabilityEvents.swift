@@ -131,7 +131,7 @@ public class HubPairingRequestRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubPairingRequestResponse: SessionEvent {
+@objcMembers public class HubPairingRequestResponse: SessionEvent {
   
 }
 
@@ -216,7 +216,7 @@ public class HubUnpairingRequestRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubUnpairingRequestResponse: SessionEvent {
+@objcMembers public class HubUnpairingRequestResponse: SessionEvent {
   
 }
 
@@ -250,7 +250,7 @@ public class HubListHubsRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubListHubsResponse: SessionEvent {
+@objcMembers public class HubListHubsResponse: SessionEvent {
   
   
   /** The list of hubs associated with this account */
@@ -289,7 +289,7 @@ public class HubResetLogLevelsRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubResetLogLevelsResponse: SessionEvent {
+@objcMembers public class HubResetLogLevelsResponse: SessionEvent {
   
 }
 
@@ -363,7 +363,7 @@ public class HubSetLogLevelRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubSetLogLevelResponse: SessionEvent {
+@objcMembers public class HubSetLogLevelResponse: SessionEvent {
   
 }
 
@@ -397,7 +397,7 @@ public class HubGetLogsRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubGetLogsResponse: SessionEvent {
+@objcMembers public class HubGetLogsResponse: SessionEvent {
   
   
   /** Recent log statements from the hub, gzip compressed, and base 64 encoded. */
@@ -466,7 +466,7 @@ public class HubStreamLogsRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubStreamLogsResponse: SessionEvent {
+@objcMembers public class HubStreamLogsResponse: SessionEvent {
   
 }
 
@@ -521,7 +521,7 @@ public class HubGetConfigRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubGetConfigResponse: SessionEvent {
+@objcMembers public class HubGetConfigResponse: SessionEvent {
   
   
   /** Key/value pairs for the hub configuration. */
@@ -573,7 +573,7 @@ public class HubSetConfigRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubSetConfigResponse: SessionEvent {
+@objcMembers public class HubSetConfigResponse: SessionEvent {
   
   
   /** Key/value that could not be set. */
@@ -612,7 +612,7 @@ public class HubDeleteRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubDeleteResponse: SessionEvent {
+@objcMembers public class HubDeleteResponse: SessionEvent {
   
 }
 

@@ -61,7 +61,7 @@ public class IdentifyIdentifyRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class IdentifyIdentifyResponse: SessionEvent {
+@objcMembers public class IdentifyIdentifyResponse: SessionEvent {
   
 }
 

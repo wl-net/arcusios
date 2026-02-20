@@ -58,7 +58,7 @@ public class EasCodeServiceListEasCodesRequest: ClientMessage, ArcusClientReques
   
 }
 
-public class EasCodeServiceListEasCodesResponse: SessionEvent {
+@objcMembers public class EasCodeServiceListEasCodesResponse: SessionEvent {
   
   
   /**  */

@@ -24,7 +24,7 @@ import Foundation
 import Cornea
 import RxSwift
 
-@objc class WifiNetworkScanNotifier: NSObject {
+@objcMembers class WifiNetworkScanNotifier: NSObject {
 
   private let disposeBag: DisposeBag = DisposeBag()
 
@@ -47,7 +47,7 @@ import RxSwift
           NotificationCenter.default.post(name: noteName, object: concatenatedResults)
         }
       })
-    .addDisposableTo(disposeBag)
+    .disposed(by: disposeBag)
   }
 
 }

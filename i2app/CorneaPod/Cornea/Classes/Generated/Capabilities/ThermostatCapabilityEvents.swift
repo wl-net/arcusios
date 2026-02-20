@@ -102,7 +102,7 @@ public class ThermostatChangeFilterRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class ThermostatChangeFilterResponse: SessionEvent {
+@objcMembers public class ThermostatChangeFilterResponse: SessionEvent {
   
 }
 
@@ -149,7 +149,7 @@ public class ThermostatSetIdealTemperatureRequest: ClientMessage, ArcusClientReq
   
 }
 
-public class ThermostatSetIdealTemperatureResponse: SessionEvent {
+@objcMembers public class ThermostatSetIdealTemperatureResponse: SessionEvent {
   
   
   /** The current mode of the thermostat */
@@ -231,7 +231,7 @@ public class ThermostatIncrementIdealTemperatureRequest: ClientMessage, ArcusCli
   
 }
 
-public class ThermostatIncrementIdealTemperatureResponse: SessionEvent {
+@objcMembers public class ThermostatIncrementIdealTemperatureResponse: SessionEvent {
   
   
   /** The current mode of the thermostat */
@@ -313,7 +313,7 @@ public class ThermostatDecrementIdealTemperatureRequest: ClientMessage, ArcusCli
   
 }
 
-public class ThermostatDecrementIdealTemperatureResponse: SessionEvent {
+@objcMembers public class ThermostatDecrementIdealTemperatureResponse: SessionEvent {
   
   
   /** The current mode of the thermostat */

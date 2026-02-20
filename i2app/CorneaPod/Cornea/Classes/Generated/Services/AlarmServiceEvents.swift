@@ -89,7 +89,7 @@ public class AlarmServiceAddAlarmRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class AlarmServiceAddAlarmResponse: SessionEvent {
+@objcMembers public class AlarmServiceAddAlarmResponse: SessionEvent {
   
 }
 
@@ -149,7 +149,7 @@ public class AlarmServiceCancelAlertRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class AlarmServiceCancelAlertResponse: SessionEvent {
+@objcMembers public class AlarmServiceCancelAlertResponse: SessionEvent {
   
 }
 

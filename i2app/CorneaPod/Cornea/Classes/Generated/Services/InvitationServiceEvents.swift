@@ -81,7 +81,7 @@ public class InvitationServiceGetInvitationRequest: ClientMessage, ArcusClientRe
   
 }
 
-public class InvitationServiceGetInvitationResponse: SessionEvent {
+@objcMembers public class InvitationServiceGetInvitationResponse: SessionEvent {
   
   
   /** The invitation */
@@ -158,7 +158,7 @@ public class InvitationServiceAcceptInvitationCreateLoginRequest: ClientMessage,
   
 }
 
-public class InvitationServiceAcceptInvitationCreateLoginResponse: SessionEvent {
+@objcMembers public class InvitationServiceAcceptInvitationCreateLoginResponse: SessionEvent {
   
   
   /** The instance of the PersonModel created for the person */

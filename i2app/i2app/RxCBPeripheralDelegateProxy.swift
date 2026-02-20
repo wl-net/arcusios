@@ -24,8 +24,12 @@ import CoreBluetooth
 import RxSwift
 import RxCocoa
 
-public class RxCBPeripheralDelegateProxy: DelegateProxy, CBPeripheralDelegate, DelegateProxyType {
-  public weak fileprivate(set) var peripheral: CBPeripheral?
+public class RxCBPeripheralDelegateProxy
+  : DelegateProxy<CBPeripheral, CBPeripheralDelegate>
+  , DelegateProxyType
+  , CBPeripheralDelegate {
+
+  public weak private(set) var peripheral: CBPeripheral?
 
   var didUpdateValueForCharacteristicPublishSubject =
     PublishSubject<(peripheral: CBPeripheral, characteristic: CBCharacteristic, error: Error?)>()
@@ -39,27 +43,26 @@ public class RxCBPeripheralDelegateProxy: DelegateProxy, CBPeripheralDelegate, D
 
   // MARK: - Initialization
 
-  public required init(parentObject: AnyObject) {
-    self.peripheral = parentObject as? CBPeripheral
-    super.init(parentObject: parentObject)
+  public init(peripheral: CBPeripheral) {
+    self.peripheral = peripheral
+    super.init(parentObject: peripheral, delegateProxy: RxCBPeripheralDelegateProxy.self)
   }
 
-  // MARK: - Delegate Proxy
+  // MARK: - DelegateProxyType
 
-  public override class func createProxyForObject(_ object: AnyObject) -> AnyObject {
-    guard let peripheral: CBPeripheral = object as? CBPeripheral else { fatalError() }
-    return peripheral.rxDelegateProxy()
+  public static func registerKnownImplementations() {
+    self.register { RxCBPeripheralDelegateProxy(peripheral: $0) }
   }
 
-  public static func setCurrentDelegate(_ delegate: AnyObject?, toObject object: AnyObject) {
-    guard let central: CBPeripheral = object as? CBPeripheral else { fatalError() }
-    central.delegate = delegate as? CBPeripheralDelegate
+  public static func currentDelegate(for object: CBPeripheral) -> CBPeripheralDelegate? {
+    return object.delegate
   }
 
-  public static func currentDelegateFor(_ object: AnyObject) -> AnyObject? {
-    guard let peripheral: CBPeripheral = object as? CBPeripheral else { fatalError() }
-    return peripheral.delegate
+  public static func setCurrentDelegate(_ delegate: CBPeripheralDelegate?, to object: CBPeripheral) {
+    object.delegate = delegate
   }
+
+  // MARK: - CBPeripheralDelegate
 
   public func peripheral(_ peripheral: CBPeripheral,
                          didUpdateValueFor characteristic: CBCharacteristic,

@@ -54,7 +54,7 @@ extension BLEDeviceNetworkSettingsPresenter {
   }
 }
 
-class BLEDeviceNetworkSettingsViewController: UIViewController, StoryboardCreatable, BLEDeviceNetworkSettingsPresenter {
+@objcMembers class BLEDeviceNetworkSettingsViewController: UIViewController, StoryboardCreatable, BLEDeviceNetworkSettingsPresenter {
   @IBOutlet weak var ssidLabel: ArcusLabel!
   @IBOutlet weak var signalStrengthImageView: UIImageView!
 

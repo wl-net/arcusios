@@ -73,7 +73,7 @@ public class SubsystemServiceListSubsystemsRequest: ClientMessage, ArcusClientRe
   
 }
 
-public class SubsystemServiceListSubsystemsResponse: SessionEvent {
+@objcMembers public class SubsystemServiceListSubsystemsResponse: SessionEvent {
   
   
   /** The subsystems */
@@ -111,7 +111,7 @@ public class SubsystemServiceReloadRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class SubsystemServiceReloadResponse: SessionEvent {
+@objcMembers public class SubsystemServiceReloadResponse: SessionEvent {
   
 }
 

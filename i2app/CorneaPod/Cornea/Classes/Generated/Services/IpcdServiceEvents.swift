@@ -62,7 +62,7 @@ public class IpcdServiceListDeviceTypesRequest: ClientMessage, ArcusClientReques
   
 }
 
-public class IpcdServiceListDeviceTypesResponse: SessionEvent {
+@objcMembers public class IpcdServiceListDeviceTypesResponse: SessionEvent {
   
   
   /** List of supported IPCD device types */
@@ -121,7 +121,7 @@ public class IpcdServiceFindDeviceRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class IpcdServiceFindDeviceResponse: SessionEvent {
+@objcMembers public class IpcdServiceFindDeviceResponse: SessionEvent {
   
   
   /** A structure containing the IPCD device information */
@@ -176,7 +176,7 @@ public class IpcdServiceForceUnregisterRequest: ClientMessage, ArcusClientReques
   
 }
 
-public class IpcdServiceForceUnregisterResponse: SessionEvent {
+@objcMembers public class IpcdServiceForceUnregisterResponse: SessionEvent {
   
 }
 

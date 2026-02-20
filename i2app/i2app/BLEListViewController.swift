@@ -121,9 +121,8 @@ class BLEListViewController: UIViewController, BLEListPresenter {
   }
 
   private func bindTableView() {
-    let dataSource = RxTableViewSectionedReloadDataSource<BLESectionType>()
-
-    dataSource.configureCell = {(dataSource, tableView, indexPath, row) -> UITableViewCell in
+    let dataSource = RxTableViewSectionedReloadDataSource<BLESectionType>(
+      configureCell: {(dataSource, tableView, indexPath, row) -> UITableViewCell in
       let sectionSource = dataSource[indexPath]
       if let viewModel = sectionSource.viewModel as? ArcusBLEViewModel,
         let cell = tableView.dequeueReusableCell(withIdentifier: "cell") as? BLETableViewCell {
@@ -141,7 +140,7 @@ class BLEListViewController: UIViewController, BLEListPresenter {
         return cell
       }
       return UITableViewCell()
-    }
+    })
 
     tableDataSource()
       .bind(to: tableView.rx.items(dataSource: dataSource))
@@ -252,6 +251,6 @@ extension BLEListPresenter {
       ]
       return sections
     }
-    .shareReplay(1)
+    .share(replay: 1, scope: .whileConnected)
   }
 }

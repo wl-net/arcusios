@@ -49,6 +49,6 @@ extension RxSwiftModelCache {
         onNext: { event in
           self.processModelChangeEvent(event)
       })
-      .addDisposableTo(disposeBag)
+      .disposed(by: disposeBag)
   }
 }

@@ -75,7 +75,7 @@ public class DeviceConnectionLostDeviceRequest: ClientMessage, ArcusClientReques
   
 }
 
-public class DeviceConnectionLostDeviceResponse: SessionEvent {
+@objcMembers public class DeviceConnectionLostDeviceResponse: SessionEvent {
   
 }
 

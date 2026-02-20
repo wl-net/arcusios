@@ -212,7 +212,7 @@ public class AlarmSubsystemListIncidentsRequest: ClientMessage, ArcusClientReque
   
 }
 
-public class AlarmSubsystemListIncidentsResponse: SessionEvent {
+@objcMembers public class AlarmSubsystemListIncidentsResponse: SessionEvent {
   
   
   /**  */
@@ -265,7 +265,7 @@ public class AlarmSubsystemArmRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class AlarmSubsystemArmResponse: SessionEvent {
+@objcMembers public class AlarmSubsystemArmResponse: SessionEvent {
   
   
   /**  */
@@ -318,7 +318,7 @@ public class AlarmSubsystemArmBypassedRequest: ClientMessage, ArcusClientRequest
   
 }
 
-public class AlarmSubsystemArmBypassedResponse: SessionEvent {
+@objcMembers public class AlarmSubsystemArmBypassedResponse: SessionEvent {
   
   
   /**  */
@@ -357,7 +357,7 @@ public class AlarmSubsystemDisarmRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class AlarmSubsystemDisarmResponse: SessionEvent {
+@objcMembers public class AlarmSubsystemDisarmResponse: SessionEvent {
   
 }
 
@@ -391,7 +391,7 @@ public class AlarmSubsystemPanicRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class AlarmSubsystemPanicResponse: SessionEvent {
+@objcMembers public class AlarmSubsystemPanicResponse: SessionEvent {
   
 }
 
@@ -445,7 +445,7 @@ public class AlarmSubsystemSetProviderRequest: ClientMessage, ArcusClientRequest
   
 }
 
-public class AlarmSubsystemSetProviderResponse: SessionEvent {
+@objcMembers public class AlarmSubsystemSetProviderResponse: SessionEvent {
   
 }
 

@@ -74,7 +74,7 @@ public class RecordingViewRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class RecordingViewResponse: SessionEvent {
+@objcMembers public class RecordingViewResponse: SessionEvent {
   
   
   /** A URL that can be used to stream video using the HLS protocol. */
@@ -125,7 +125,7 @@ public class RecordingDownloadRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class RecordingDownloadResponse: SessionEvent {
+@objcMembers public class RecordingDownloadResponse: SessionEvent {
   
   
   /** A URL that can be used to download an MP4 formatted version of the recording.. */
@@ -176,7 +176,7 @@ public class RecordingDeleteRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class RecordingDeleteResponse: SessionEvent {
+@objcMembers public class RecordingDeleteResponse: SessionEvent {
   
 }
 
@@ -210,7 +210,7 @@ public class RecordingResurrectRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class RecordingResurrectResponse: SessionEvent {
+@objcMembers public class RecordingResurrectResponse: SessionEvent {
   
 }
 

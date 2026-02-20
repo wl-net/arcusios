@@ -23,7 +23,7 @@
 import Foundation
 import Cornea
 
-class DeviceDetailsViewControllerFactory: NSObject, DeviceViewControllerFactory {
+@objcMembers class DeviceDetailsViewControllerFactory: NSObject, DeviceViewControllerFactory {
   /*
    static variable that can be used specify the storyboard used by the factory.
    **/

@@ -79,7 +79,7 @@ public class SupportSessionServiceListAllActiveSessionsRequest: ClientMessage, A
   
 }
 
-public class SupportSessionServiceListAllActiveSessionsResponse: SessionEvent {
+@objcMembers public class SupportSessionServiceListAllActiveSessionsResponse: SessionEvent {
   
   
   /** The token to use for getting the next page, if null there is no next page */

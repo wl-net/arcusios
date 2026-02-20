@@ -21,7 +21,7 @@
 
 import Foundation
 
-public class ProMonitoringSettingsModel: Model, LegacyModelNotifier {
+@objcMembers public class ProMonitoringSettingsModel: Model, LegacyModelNotifier {
   // MARK: LegacyModel Methods
 
   public static func addressForId(_ modelId: String) -> String {

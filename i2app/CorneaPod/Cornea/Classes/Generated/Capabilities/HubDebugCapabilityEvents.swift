@@ -84,7 +84,7 @@ public class HubDebugGetFilesRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubDebugGetFilesResponse: SessionEvent {
+@objcMembers public class HubDebugGetFilesResponse: SessionEvent {
   
   
   /** Zip file of files, base 64 encoded. */
@@ -123,7 +123,7 @@ public class HubDebugGetAgentDbRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubDebugGetAgentDbResponse: SessionEvent {
+@objcMembers public class HubDebugGetAgentDbResponse: SessionEvent {
   
   
   /** Agent database, gzip compressed, and base 64 encoded. */
@@ -162,7 +162,7 @@ public class HubDebugGetSyslogRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubDebugGetSyslogResponse: SessionEvent {
+@objcMembers public class HubDebugGetSyslogResponse: SessionEvent {
   
   
   /** Recent syslog statements from the hub, gzip compressed, and base 64 encoded. */
@@ -201,7 +201,7 @@ public class HubDebugGetBootlogRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubDebugGetBootlogResponse: SessionEvent {
+@objcMembers public class HubDebugGetBootlogResponse: SessionEvent {
   
   
   /** Recent bootlog statements from the hub, gzip compressed, and base 64 encoded. */
@@ -240,7 +240,7 @@ public class HubDebugGetProcessesRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubDebugGetProcessesResponse: SessionEvent {
+@objcMembers public class HubDebugGetProcessesResponse: SessionEvent {
   
   
   /** Current processes from the hub, gzip compressed, and base 64 encoded. */
@@ -279,7 +279,7 @@ public class HubDebugGetLoadRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class HubDebugGetLoadResponse: SessionEvent {
+@objcMembers public class HubDebugGetLoadResponse: SessionEvent {
   
   
   /** Current process load information from the hub, gzip compressed, and base 64 encoded. */

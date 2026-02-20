@@ -78,7 +78,7 @@ public class SupportAgentListAgentsRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class SupportAgentListAgentsResponse: SessionEvent {
+@objcMembers public class SupportAgentListAgentsResponse: SessionEvent {
   
   
   /** The list of agents */
@@ -186,7 +186,7 @@ public class SupportAgentCreateSupportAgentRequest: ClientMessage, ArcusClientRe
   
 }
 
-public class SupportAgentCreateSupportAgentResponse: SessionEvent {
+@objcMembers public class SupportAgentCreateSupportAgentResponse: SessionEvent {
   
 }
 
@@ -220,7 +220,7 @@ public class SupportAgentFindAgentByIdRequest: ClientMessage, ArcusClientRequest
   
 }
 
-public class SupportAgentFindAgentByIdResponse: SessionEvent {
+@objcMembers public class SupportAgentFindAgentByIdResponse: SessionEvent {
   
 }
 
@@ -267,7 +267,7 @@ public class SupportAgentFindAgentByEmailRequest: ClientMessage, ArcusClientRequ
   
 }
 
-public class SupportAgentFindAgentByEmailResponse: SessionEvent {
+@objcMembers public class SupportAgentFindAgentByEmailResponse: SessionEvent {
   
 }
 
@@ -301,7 +301,7 @@ public class SupportAgentDeleteAgentRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class SupportAgentDeleteAgentResponse: SessionEvent {
+@objcMembers public class SupportAgentDeleteAgentResponse: SessionEvent {
   
 }
 
@@ -335,7 +335,7 @@ public class SupportAgentLockAgentRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class SupportAgentLockAgentResponse: SessionEvent {
+@objcMembers public class SupportAgentLockAgentResponse: SessionEvent {
   
 }
 
@@ -369,7 +369,7 @@ public class SupportAgentUnlockAgentRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class SupportAgentUnlockAgentResponse: SessionEvent {
+@objcMembers public class SupportAgentUnlockAgentResponse: SessionEvent {
   
 }
 
@@ -424,7 +424,7 @@ public class SupportAgentResetAgentPasswordRequest: ClientMessage, ArcusClientRe
   
 }
 
-public class SupportAgentResetAgentPasswordResponse: SessionEvent {
+@objcMembers public class SupportAgentResetAgentPasswordResponse: SessionEvent {
   
 }
 
@@ -479,7 +479,7 @@ public class SupportAgentEditPreferencesRequest: ClientMessage, ArcusClientReque
   
 }
 
-public class SupportAgentEditPreferencesResponse: SessionEvent {
+@objcMembers public class SupportAgentEditPreferencesResponse: SessionEvent {
   
 }
 

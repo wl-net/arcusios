@@ -66,7 +66,7 @@ class CameraLocalStreamingPresenter {
           if let fullPassword = response.getPassword() {
             let index = fullPassword.index(fullPassword.startIndex, offsetBy: 8)
 
-            let password = fullPassword.substring(to: index)
+            let password = String(fullPassword[..<index])
             let streamUrl = "\"/img/video.sav\""
             let ipAddress = localIp
 

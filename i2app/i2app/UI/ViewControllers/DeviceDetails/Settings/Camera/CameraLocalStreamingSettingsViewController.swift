@@ -33,7 +33,7 @@ class CameraLocalStreamingSettingsViewController: UIViewController, CameraLocalS
 
     var deviceModel: DeviceModel!
 
-    class func create(_ deviceModel: DeviceModel) -> CameraLocalStreamingSettingsViewController {
+    @objc class func create(_ deviceModel: DeviceModel) -> CameraLocalStreamingSettingsViewController {
         let storyboard: UIStoryboard = UIStoryboard(name: "DeviceDetailSetting", bundle:nil)
         let viewController = storyboard
           .instantiateViewController(withIdentifier: "CameraLocalStreamingSettingsViewController")

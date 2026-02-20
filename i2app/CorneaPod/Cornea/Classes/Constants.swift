@@ -23,7 +23,7 @@
 import Foundation
 
 // TODO: Relocate to Common
-@objc public class Constants: NSObject {}
+@objcMembers public class Constants: NSObject {}
 
 extension Constants {
   public struct Platform {
@@ -31,10 +31,10 @@ extension Constants {
     public static let httpScheme: String = "https"
     public static let wsScheme: String = "wss"
 
-    public static let host: String = ""
-    public static let devHost: String = ""
+    public static let host: String = "client.arcus.wl-net.net"
+    public static let devHost: String = "client.dev.arcus.wl-net.net"
 
-    public static let port: Int = 0
+    public static let port: Int = 443
 
     public static let retryAttempts: Int = 0
     public static let retryDelay: Double = 5.0

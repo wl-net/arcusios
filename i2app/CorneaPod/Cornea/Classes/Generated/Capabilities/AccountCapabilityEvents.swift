@@ -137,7 +137,7 @@ public class AccountListDevicesRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class AccountListDevicesResponse: SessionEvent {
+@objcMembers public class AccountListDevicesResponse: SessionEvent {
   
   
   /** The list of devices associated with this account */
@@ -176,7 +176,7 @@ public class AccountListHubsRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class AccountListHubsResponse: SessionEvent {
+@objcMembers public class AccountListHubsResponse: SessionEvent {
   
   
   /** The list of hubs associated with this account */
@@ -215,7 +215,7 @@ public class AccountListPlacesRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class AccountListPlacesResponse: SessionEvent {
+@objcMembers public class AccountListPlacesResponse: SessionEvent {
   
   
   /** The list of places associated with this account */
@@ -254,7 +254,7 @@ public class AccountListInvoicesRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class AccountListInvoicesResponse: SessionEvent {
+@objcMembers public class AccountListInvoicesResponse: SessionEvent {
   
   
   /** The list of invoices associated with this account */
@@ -293,7 +293,7 @@ public class AccountListAdjustmentsRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class AccountListAdjustmentsResponse: SessionEvent {
+@objcMembers public class AccountListAdjustmentsResponse: SessionEvent {
   
   
   /** The list of adjustments associated with this account */
@@ -345,7 +345,7 @@ public class AccountSignupTransitionRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class AccountSignupTransitionResponse: SessionEvent {
+@objcMembers public class AccountSignupTransitionResponse: SessionEvent {
   
 }
 
@@ -392,7 +392,7 @@ public class AccountUpdateBillingInfoCCRequest: ClientMessage, ArcusClientReques
   
 }
 
-public class AccountUpdateBillingInfoCCResponse: SessionEvent {
+@objcMembers public class AccountUpdateBillingInfoCCResponse: SessionEvent {
   
 }
 
@@ -426,7 +426,7 @@ public class AccountSkipPremiumTrialRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class AccountSkipPremiumTrialResponse: SessionEvent {
+@objcMembers public class AccountSkipPremiumTrialResponse: SessionEvent {
   
 }
 
@@ -481,7 +481,7 @@ public class AccountCreateBillingAccountRequest: ClientMessage, ArcusClientReque
   
 }
 
-public class AccountCreateBillingAccountResponse: SessionEvent {
+@objcMembers public class AccountCreateBillingAccountResponse: SessionEvent {
   
 }
 
@@ -553,7 +553,7 @@ public class AccountUpdateServicePlanRequest: ClientMessage, ArcusClientRequest 
   
 }
 
-public class AccountUpdateServicePlanResponse: SessionEvent {
+@objcMembers public class AccountUpdateServicePlanResponse: SessionEvent {
   
 }
 
@@ -633,7 +633,7 @@ public class AccountAddPlaceRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class AccountAddPlaceResponse: SessionEvent {
+@objcMembers public class AccountAddPlaceResponse: SessionEvent {
   
   
   /** The newly created place */
@@ -685,7 +685,7 @@ public class AccountDeleteRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class AccountDeleteResponse: SessionEvent {
+@objcMembers public class AccountDeleteResponse: SessionEvent {
   
 }
 
@@ -732,7 +732,7 @@ public class AccountDelinquentAccountEventRequest: ClientMessage, ArcusClientReq
   
 }
 
-public class AccountDelinquentAccountEventResponse: SessionEvent {
+@objcMembers public class AccountDelinquentAccountEventResponse: SessionEvent {
   
 }
 
@@ -787,7 +787,7 @@ public class AccountIssueCreditRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class AccountIssueCreditResponse: SessionEvent {
+@objcMembers public class AccountIssueCreditResponse: SessionEvent {
   
 }
 
@@ -834,7 +834,7 @@ public class AccountIssueInvoiceRefundRequest: ClientMessage, ArcusClientRequest
   
 }
 
-public class AccountIssueInvoiceRefundResponse: SessionEvent {
+@objcMembers public class AccountIssueInvoiceRefundResponse: SessionEvent {
   
 }
 
@@ -868,7 +868,7 @@ public class AccountActivateRequest: ClientMessage, ArcusClientRequest {
   
 }
 
-public class AccountActivateResponse: SessionEvent {
+@objcMembers public class AccountActivateResponse: SessionEvent {
   
 }
 
@@ -924,7 +924,7 @@ public class AccountApplyMyArcusDiscountRequest: ClientMessage, ArcusClientReque
   
 }
 
-public class AccountApplyMyArcusDiscountResponse: SessionEvent {
+@objcMembers public class AccountApplyMyArcusDiscountResponse: SessionEvent {
   
 }
 
@@ -958,7 +958,7 @@ public class AccountRemoveMyArcusDiscountRequest: ClientMessage, ArcusClientRequ
   
 }
 
-public class AccountRemoveMyArcusDiscountResponse: SessionEvent {
+@objcMembers public class AccountRemoveMyArcusDiscountResponse: SessionEvent {
   
 }
 

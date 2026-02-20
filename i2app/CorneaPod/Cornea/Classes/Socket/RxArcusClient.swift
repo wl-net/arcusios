@@ -69,7 +69,7 @@ public class RxArcusClient: ArcusClient, RxSwiftClient, ArcusClientMessageQueue,
     },
       onError: { error in
         completionHandler(nil, error)
-    }).addDisposableTo(disposeBag)
+    }).disposed(by: disposeBag)
   }
 
   /**
@@ -108,7 +108,7 @@ public class RxArcusClient: ArcusClient, RxSwiftClient, ArcusClientMessageQueue,
           self?.messageObservable.onNext(resultMessage)
         }
     })
-      .addDisposableTo(disposeBag)
+      .disposed(by: disposeBag)
   }
 
   /**

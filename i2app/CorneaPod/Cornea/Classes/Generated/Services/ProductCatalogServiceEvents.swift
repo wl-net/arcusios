@@ -85,7 +85,7 @@ public class ProductCatalogServiceGetProductCatalogRequest: ClientMessage, Arcus
   
 }
 
-public class ProductCatalogServiceGetProductCatalogResponse: SessionEvent {
+@objcMembers public class ProductCatalogServiceGetProductCatalogResponse: SessionEvent {
   
   
   /** The product catalog */
@@ -136,7 +136,7 @@ public class ProductCatalogServiceGetCategoriesRequest: ClientMessage, ArcusClie
   
 }
 
-public class ProductCatalogServiceGetCategoriesResponse: SessionEvent {
+@objcMembers public class ProductCatalogServiceGetCategoriesResponse: SessionEvent {
   
   
   /**  */
@@ -191,7 +191,7 @@ public class ProductCatalogServiceGetBrandsRequest: ClientMessage, ArcusClientRe
   
 }
 
-public class ProductCatalogServiceGetBrandsResponse: SessionEvent {
+@objcMembers public class ProductCatalogServiceGetBrandsResponse: SessionEvent {
   
   
   /**  */
@@ -262,7 +262,7 @@ public class ProductCatalogServiceGetProductsByBrandRequest: ClientMessage, Arcu
   
 }
 
-public class ProductCatalogServiceGetProductsByBrandResponse: SessionEvent {
+@objcMembers public class ProductCatalogServiceGetProductsByBrandResponse: SessionEvent {
   
   
   /**  */
@@ -321,7 +321,7 @@ public class ProductCatalogServiceGetProductsByCategoryRequest: ClientMessage, A
   
 }
 
-public class ProductCatalogServiceGetProductsByCategoryResponse: SessionEvent {
+@objcMembers public class ProductCatalogServiceGetProductsByCategoryResponse: SessionEvent {
   
   
   /**  */
@@ -394,7 +394,7 @@ public class ProductCatalogServiceGetProductsRequest: ClientMessage, ArcusClient
   
 }
 
-public class ProductCatalogServiceGetProductsResponse: SessionEvent {
+@objcMembers public class ProductCatalogServiceGetProductsResponse: SessionEvent {
   
   
   /**  */
@@ -453,7 +453,7 @@ public class ProductCatalogServiceFindProductsRequest: ClientMessage, ArcusClien
   
 }
 
-public class ProductCatalogServiceFindProductsResponse: SessionEvent {
+@objcMembers public class ProductCatalogServiceFindProductsResponse: SessionEvent {
   
   
   /**  */
@@ -512,7 +512,7 @@ public class ProductCatalogServiceGetProductRequest: ClientMessage, ArcusClientR
   
 }
 
-public class ProductCatalogServiceGetProductResponse: SessionEvent {
+@objcMembers public class ProductCatalogServiceGetProductResponse: SessionEvent {
   
   
   /**  */

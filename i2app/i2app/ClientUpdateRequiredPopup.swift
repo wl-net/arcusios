@@ -85,7 +85,7 @@ class ClientUpdateRequiredPopup: ArcusPopupViewController,
   // MARK: SKStoreProductViewControllerDelegate
 
   func productViewControllerDidFinish(_ viewController: SKStoreProductViewController) {
-    viewController.presentingViewController?.dismiss(animated: true, completion: { [weak self] _ in
+    viewController.presentingViewController?.dismiss(animated: true, completion: { [weak self] in
       self?.presentingViewController?.dismiss(animated: true, completion:nil)
     })
   }

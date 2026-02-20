@@ -708,11 +708,10 @@ extension AlarmStatusPresenter {
   }
 
   fileprivate func formatTimerText(_ seconds: Int) -> NSAttributedString {
-    let attributes: [String: AnyObject] = [
-      NSFontAttributeName: UIFont(name: "Avenir Next", size: 17)!,
-      NSForegroundColorAttributeName: UIColor(
-        red: 255, green: 255, blue: 255, alpha: 0.7),
-      NSBaselineOffsetAttributeName: 7.0 as AnyObject
+    let attributes: [NSAttributedString.Key: Any] = [
+      .font: UIFont(name: "Avenir Next", size: 17)!,
+      .foregroundColor: UIColor(red: 255, green: 255, blue: 255, alpha: 0.7),
+      .baselineOffset: 7.0
     ]
 
     let time = NSMutableAttributedString(string: "\(seconds)")
